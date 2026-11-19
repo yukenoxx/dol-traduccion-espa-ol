@@ -1,0 +1,7072 @@
+{
+ "metal earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "shiny metal earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "drop metal earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "flower metal earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "jewelled flower metal earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "gold stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "shiny gold earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "drop gold earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "flower gold earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "silver stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "shiny silver earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "drop silver earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "flower silver earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "jewelled flower silver earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "round earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "oval earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "cross earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "upside-down cross earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "elf ears": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "snake earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "graphic earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "jewelled flower gold earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "small diamond stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "diamond stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "ruby stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "sapphire stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "emerald stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "tanzanite stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "aquamarine stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "spinel stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "topaz stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "amethyst stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "pearl stud earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "diamond drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "ruby drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "sapphire drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "emerald drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "tanzanite drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "aquamarine drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "spinel drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "topaz drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "amethyst drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "pearl drop earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "diamond halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "ruby halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "sapphire halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "emerald halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "tanzanite halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "aquamarine halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "spinel halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "topaz halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "amethyst halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "pearl halo earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "diamond cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "ruby cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "sapphire cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "emerald cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "tanzanite cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "aquamarine cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "spinel cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "topaz cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "amethyst cocktail earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "lilac earrings": {
+  "slot": "earrings",
+  "plural": 1,
+  "es": null
+ },
+ "glasses": {
+  "slot": "face",
+  "plural": 1,
+  "es": "gafas"
+ },
+ "cool shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "surgical mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "gag": {
+  "slot": "face",
+  "plural": 0,
+  "es": "Mordaza"
+ },
+ "blindfold": {
+  "slot": "face",
+  "plural": 0,
+  "es": "Ojos vendados"
+ },
+ "gag and blindfold": {
+  "slot": "face",
+  "plural": 1,
+  "es": "Mordaza y vendado los ojos"
+ },
+ "skulduggery mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "low frame glasses": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "half moon glasses": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "deep frame glasses": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "square shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "round shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "shield shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "cat eye shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "aviators": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "punk shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "muzzle": {
+  "slot": "face",
+  "plural": 0,
+  "es": "bozal"
+ },
+ "mummy facewrap": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "swimming goggles": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "belly dancer's veil": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "bit gag": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "wolf muzzle": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "kitty muzzle": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "cloth gag": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "panty gag": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "tape gag": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "penis gag": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "skeleton mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "esoteric spectacles": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "gas mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "eyepatch": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "medical eyepatch": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "doggy muzzle": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "wood muzzle": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "monocle": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "islander mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "reading glasses": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "bandanna": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "heart sunglasses": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "fox mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "futuristic shades": {
+  "slot": "face",
+  "plural": 1,
+  "es": null
+ },
+ "plaster": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "butterfly eyepatch": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "rose eyepatch": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "sleeping mask": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "swirly glasses": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "teardrop glasses": {
+  "slot": "face",
+  "plural": 0,
+  "es": null
+ },
+ "school shoes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "tuxedo shoes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ankle cuffs": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "sandals": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "dress sandals": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "trainers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "witch shoes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "wellies": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "platform heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "kitten heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "wedge sandals": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "court heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "heeled boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "stripper heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "horsebit loafers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "cordovan loafers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "animal slippers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "combat boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "field boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "paddock boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "work boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "flippers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ice skates": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "long boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "light-up trainers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ball and chain": {
+  "slot": "feet",
+  "plural": 1,
+  "es": "bola y cadena"
+ },
+ "cowboy boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "high top trainers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "belly dancer's shoes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "canvas loafers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "thigh-high heeled boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "fur boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "mary janes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "platform mary janes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "geta": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "zori": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ribbon platform heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "penny loafers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "wingtips": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "laced-up heeled boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "belted boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "basketball sneakers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "chain boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ropes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "reindeer slippers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "gift wrap footwrap": {
+  "slot": "feet",
+  "plural": 0,
+  "es": null
+ },
+ "ballet shoes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "succubus heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "christmas boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "vines": {
+  "slot": "feet",
+  "plural": 1,
+  "es": "enredaderas"
+ },
+ "ankle strap sandals": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ankle strap sneakers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ankle trainers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "ballet pumps": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "butterfly heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "clogs": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "double strap sandals": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "flat sandals": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "floral rain boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "floral ribbon trainers": {
+  "slot": "feet",
+  "plural": 0,
+  "es": null
+ },
+ "fuzzy-bow boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "heeled trainers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "high heel ankle boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "knee fur boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "knit cuff ankle boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "lace up heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "lace up mary janes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "long puff boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "mary jane heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "over-the-knee boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "platform ankle boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "platform clogs with fur": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "platform loafers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "polka dot rain boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "puff boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "rose platform heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "rose pumps": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "satin ribbon heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "shark slippers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "snowball heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "bow snow boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "soft slippers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "strawberry slippers": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "suede pumps": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "t-strap heels": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "wrinkled long boots": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "spat shoes": {
+  "slot": "feet",
+  "plural": 1,
+  "es": null
+ },
+ "chastity belt": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": "cinturón de castidad"
+ },
+ "chastity cage": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": null
+ },
+ "gold chastity belt": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": "cinturón de castidad de oro"
+ },
+ "fetish chastity belt": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": null
+ },
+ "fetish chastity cage": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": null
+ },
+ "small chastity cage": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": null
+ },
+ "flat chastity cage": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": null
+ },
+ "chastity parasite": {
+  "slot": "genitals",
+  "plural": 0,
+  "es": "parásito de castidad"
+ },
+ "umbrella": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": "paraguas"
+ },
+ "parasol": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "sweet lolita parasol": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "paper parasol": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "purse": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": "bolso"
+ },
+ "heart purse": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "messenger bag": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "backpack": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "paper fan": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "feather duster": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": "Plumero de plumas"
+ },
+ "pom poms": {
+  "slot": "handheld",
+  "plural": 1,
+  "es": null
+ },
+ "balloon": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": "globo"
+ },
+ "heart balloon": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "gym bag": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "cane": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "forearm crutch": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "broomstick": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "glowstick": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "pinwheel": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "heart hand warmer": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "floral parasol": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "regal parasol": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "clock purse": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "cloud purse": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "teddy backpack": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "star purse": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "candy cane": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "tote bag": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "luggage": {
+  "slot": "handheld",
+  "plural": 1,
+  "es": null
+ },
+ "vintage suitcase": {
+  "slot": "handheld",
+  "plural": 1,
+  "es": null
+ },
+ "clear umbrella": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "fishing rod": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "honey pouch": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "bear backpack": {
+  "slot": "handheld",
+  "plural": 0,
+  "es": null
+ },
+ "fingerless gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "mittens": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "arm warmers": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "lace arm warmers": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "long leather gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "cheerleader gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "gold bracelets": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "cow sleeves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "work gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "sexy nun's gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "wrist cuffs": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "gold shackles": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "belted gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "succubus gloves": {
+  "slot": "hands",
+  "plural": 1,
+  "es": null
+ },
+ "thin metal bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "simple metal bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "metal bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "thick metal bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "tiny faux jewel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "small faux jewel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "medium faux jewel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "big faux jewel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct diamond bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct diamond bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct diamond bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct diamond bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct ruby bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct ruby bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct ruby bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct ruby bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct emerald bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct emerald bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct emerald bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct emerald bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct sapphire bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct sapphire bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct sapphire bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct sapphire bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct aquamarine bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct aquamarine bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct aquamarine bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct aquamarine bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct tanzanite bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct tanzanite bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct tanzanite bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct tanzanite bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct topaz bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct topaz bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct topaz bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct topaz bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct amethyst bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct amethyst bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct amethyst bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct amethyst bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "2ct spinel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "5ct spinel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "10ct spinel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "20ct spinel bracelet": {
+  "slot": "hands",
+  "plural": 0,
+  "es": null
+ },
+ "hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "beanie": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bunny ears": {
+  "slot": "head",
+  "plural": 1,
+  "es": null
+ },
+ "nun's veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bow": {
+  "slot": "head",
+  "plural": 0,
+  "es": "arco"
+ },
+ "cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": "cap"
+ },
+ "witch hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": "sombrero de bruja"
+ },
+ "christmas hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "chef hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "cowboy hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fedora": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "beatnik hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "sou'wester": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "flower crown": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "backwards cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "alice band": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "straw hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "straw flower hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "maid band": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bun covers": {
+  "slot": "head",
+  "plural": 1,
+  "es": null
+ },
+ "headband": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "feathered cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "large sailor's hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "small sailor's hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "foreign football helmet": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "big bow": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "riding helmet": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "top hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "umbrella hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "racing helmet": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "feathered hair clip": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "hoodie hood": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "tam o' shanter": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "cat hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "monster hood": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "kitty ears": {
+  "slot": "head",
+  "plural": 1,
+  "es": null
+ },
+ "mini snowman": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "cow onesie hood": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "baseball cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "rose": {
+  "slot": "head",
+  "plural": 0,
+  "es": "Rosa"
+ },
+ "scarecrow hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fish hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "nurse hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "plastic nurse hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "transparent nurse hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bunny headband": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "daisy": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "spirit mask": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "raccoon cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fur cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "conical hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "cat hoodie hood": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bat beanie": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "mini pumpkin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "butterfly hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "star hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "durag": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "kittycat hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "sexy nun's veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "sexy nun's ornate veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "newsboy cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "visor": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "lolita headband": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "gold hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "classic lolita headband": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "pimp hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "traditional maid band": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "Victorian maid cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bowler hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "military beret": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "cake hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "long nun's veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "novice nun's veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "lolita nun's veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "avowed nun's veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "gothic witch hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "starry witch hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "pumpkin hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "rose wedding veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "long rose wedding veil": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "gift wrap bow": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "gothic crown": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "swan feathers": {
+  "slot": "head",
+  "plural": 1,
+  "es": null
+ },
+ "swan tiara": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "butterfly bow": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "sage witch hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "hair clips": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "flower hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "oversized hoodie hood": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bear hood": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "apple hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bandana hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "doggy sou'wester": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bear sou'wester": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bunny earmuffs": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bunny hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "bunny sou'wester": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "froggy sou'wester": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fur beret": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fur beret with pompom": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "green apple hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "heart hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "kitty sou'wester": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "large beret": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "large bow beret": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "large lace bow": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "wide brim sun hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "tulip hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "small tulip hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "small heart hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "small bunny hairpin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "lolita bonnet": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "lolita maid headband": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "lolita night cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "night cap": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "silky hair bow": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "badge hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "hat with pompom": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "placeholder": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "aviator hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "sun hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "loose beanie": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fish hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fish embroidery hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "fish want me hat": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "honey hair clip": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "carrot pin": {
+  "slot": "head",
+  "plural": 0,
+  "es": null
+ },
+ "tights": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "boy's gym socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "girl's gym socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "fishnet stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "fishnet tights": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "garter stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "legwarmers": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "christmas leg warmers": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "gold anklets": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "striped thighhighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "ankle socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "plain thighhighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "cow socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "nurse socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "ribbon stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "patterned dress socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "polka dot socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "sports socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "knee-high sports socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "rib-knit socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "rib-knit ankle socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "striped kneehighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "sheer leggings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "mismatched socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "loose socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "sexy nun's stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "fishnet garter stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "men's garter socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "ruffled socks": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "ruffled kneehighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "ruffled thighhighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "tabi": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "mismatched thighhighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "sheer stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "belted thighhighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "leather thighhighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "chain leggings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "knee plaster": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "ripped tights": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "floral socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "lace over-the-knee socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "lace socks with ribbons": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "lace socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "lace socks with bows": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "elegant knee-high socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "elegant socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "striped leg warmers": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "mischievous socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "fishnet ankle socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "plain over-the-knee socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "lace tights": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "asymmetrical garter stockings": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "asymmetrical loose socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "asymmetrical striped garters": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "fuzzy knee socks": {
+  "slot": "legs",
+  "plural": 0,
+  "es": null
+ },
+ "fishnet kneehighs": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "harness garter stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "striped garter stockings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "patterned leggings": {
+  "slot": "legs",
+  "plural": 1,
+  "es": null
+ },
+ "sundress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "pyjama bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "towel skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "waist apron": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": "pantalones cortos"
+ },
+ "school shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "school skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "plant skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "evening gown skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "ballgown skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "kimono skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "mini kimono skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "maid skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "nun's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "large towel bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "tuxedo trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "board shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": "pantalones cortos"
+ },
+ "breeches": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "long cut skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "short cut skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cycle shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "jeans": {
+  "slot": "lower",
+  "plural": 1,
+  "es": "vaqueros"
+ },
+ "trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": "pantalones"
+ },
+ "long skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "miniskirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "long school skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "short school skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "school trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "oversized sweater bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "witch skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "denim shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "girl's oversized sweater bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "christmas trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "christmas skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "monk's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cowboy chaps": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "belly dancer's bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "straightjacket bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "khakis": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "patterned skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "overall bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "cheongsam skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "short cheongsam skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "micro pleated skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "chinos": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "gothic skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "gothic trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "waiter's trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "lederhosen bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "karate trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "sailor trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "sailor shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "foreign football shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "gym bloomers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "chapette breeches": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "cheerleading skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "mummy skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "diving suit bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "classic sundress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "classic school shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "classic school skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "classic gothic skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "scout shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "football shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "star pyjama shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "moon pyjama bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "sweatpants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": "pantalones de chándal"
+ },
+ "catsuit bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "kilt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "bathrobe bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "rag skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "retro trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "retro shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "monster skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "keyhole skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "booty jorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "prison trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "prison jumpsuit trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "patient gown skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cow onesie bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "cow print chaps": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "baseball shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "scarecrow skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "waitress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "split dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "skimpy lolita skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "short ballgown skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "slacks": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "nurse skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "plastic nurse skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "transparent nurse skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "hanfu skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "open shoulder sweater bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cocoon bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "skeleton bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "futuristic bodysuit pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "pencil miniskirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "lace nightgown skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "ao dai trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "traditional maid skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "Victorian maid skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "shrine maiden skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "plaid school skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "plaid school trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "plaid school shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "school pinafore": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "plaid school pinafore": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "wide leg trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "straight leg trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "yoga pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "virgin killer skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "halter sundress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "leather skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "jean miniskirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "dolphin shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "simple school skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "lolita skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "gym shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "shortalls": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "jingle-bell skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "sleeveless jingle-bell skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "leather miniskirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "leather pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "leather shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "sexy nun's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "sexy priest's shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "oversized button-down bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "suit trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "puffy shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "bloomers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "harem pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "sexy butler shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "sarong": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cargo pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "high-waisted skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "classic lolita skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "jumpsuit trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "ragged dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "bedsheet skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "pimp suit trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "loose pyjama bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "pleated joggers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "baggy pleated joggers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "short keyhole cheongsam skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cut skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "pencil skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "seaweed skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "open-side skort": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "slim-fit cargo pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "camo cargo shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "low rise jeans": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "tracksuit bottoms": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "belted shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "baggy shorts": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "twill joggers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "vintage skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "vintage pants": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "chain tunic skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "initiate's robe skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "long nun's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "novice nun's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "lolita nun's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "avowed nun's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "evangelist's bloomers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "confessor's robe skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "confessor's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "exorcist's cassock trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "exorcist's habit skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "monk's sparring loincloth": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "nun's sparring skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "gothic witch skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "pumpkin skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "gift wrap bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "unbound straightjacket bottom": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "serafuku dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "janet dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "swan lake skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "fancy swan lake skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "butterfly dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "succubus lower back wings": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "rose wedding dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "mini rose wedding dress skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "rose wedding suit trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "frilly rose wedding suit trousers": {
+  "slot": "lower",
+  "plural": 1,
+  "es": null
+ },
+ "ruffled long skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "preppy skirt uniform": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "preppy shorts uniform": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "lolita maid": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "ribbon nightgown": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "mermaid dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "nightgown": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "princess dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "puff sleeve a-line dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "rococo midi dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "cardigan sailor uniform": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "sheer lace pyjama": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "tie front dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "big bow skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "checkered lace skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "checkered skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "dirndl skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "dirndl skirt with apron": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "layered skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "lolita lace nightgown": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "suspender long lace skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "suspender skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "striped sweater": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "milkmaid dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "off-shoulder sweater dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "lolita dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "ruffled nightgown": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "chain-belt skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "collar dress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "floral sundress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "frilled sundress": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "denim pinafore": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "denim skirt": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "unbuttoned shorts": {
+  "slot": "lower",
+  "plural": 0,
+  "es": null
+ },
+ "collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "collar"
+ },
+ "bunny collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "holy pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "colgante santo"
+ },
+ "dark pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "stone pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "gold choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "cat bell collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "cow bell": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "lace choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "spiked collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "ringed collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "necktie": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "suspenders": {
+  "slot": "neck",
+  "plural": 1,
+  "es": null
+ },
+ "cloth choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "bufanda"
+ },
+ "gold chain": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "iron chain": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "holy stole": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "free use collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "collar with leash": {
+  "slot": "neck",
+  "plural": 1,
+  "es": "cuello con correa"
+ },
+ "free use collar with leash": {
+  "slot": "neck",
+  "plural": 1,
+  "es": "collar de uso libre con correa"
+ },
+ "ivory necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "Collar de marfil"
+ },
+ "leather collar with leash": {
+  "slot": "neck",
+  "plural": 1,
+  "es": "cuello de cuero con correa"
+ },
+ "leather collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "spiked collar with leash": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "cuello con cremallera"
+ },
+ "short tie": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fur boa": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "sailor ribbon": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "love locket": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "classic lace choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bowtie": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "ribbon tie": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "whistle": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "silbato"
+ },
+ "large ribbon tie": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bolo tie": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "long holy stole": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "feather necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "jasper pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "jaspe colgante"
+ },
+ "familiar collar": {
+  "slot": "neck",
+  "plural": 0,
+  "es": "collar familiar"
+ },
+ "wool scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "flannel scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fox scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "pompom scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "ribbon scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "cashmere scarf": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bow brooch": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "gothic choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "kitty neck cushion": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "puppy neck cushion": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "gemstone necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Whitney's collar": {
+  "slot": "neck",
+  "plural": 1,
+  "es": null
+ },
+ "Whitney's collar with leash": {
+  "slot": "neck",
+  "plural": 1,
+  "es": "Collar de Whitney con correa"
+ },
+ "harness": {
+  "slot": "neck",
+  "plural": 1,
+  "es": null
+ },
+ "harness with leash": {
+  "slot": "neck",
+  "plural": 1,
+  "es": null
+ },
+ "metal chain": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "metal choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart jewel choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "small solitaire faux jewel pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire faux jewel pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone faux jewel pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe faux jewel necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière faux jewel necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib faux jewel strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full faux jewel strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart diamond choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "small solitaire diamond pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire diamond pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone diamond pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe diamond necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière diamond necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib diamond strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full diamond strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart ruby choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire ruby pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone ruby pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe ruby necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière ruby necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib ruby strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full ruby strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart emerald choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire emerald pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone emerald pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe emerald necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière emerald necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib emerald strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full emerald strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart sapphire choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire sapphire pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone sapphire pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe sapphire necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière sapphire necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib sapphire strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full sapphire strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart aquamarine choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire aquamarine pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone aquamarine pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe aquamarine necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière aquamarine necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib aquamarine strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full aquamarine strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart tanzanite choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire tanzanite pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone tanzanite pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe tanzanite necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière tanzanite necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib tanzanite strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full tanzanite strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart topaz choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "small solitaire topaz pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire topaz pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone topaz pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe topaz necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière topaz necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib topaz strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full topaz strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart amethyst choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "small solitaire amethyst pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire amethyst pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone amethyst pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe amethyst necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière amethyst necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib amethyst strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full amethyst strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "heart spinel choker": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "small solitaire spinel pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "Classic solitaire spinel pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "multistone spinel pendant": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "fringe spinel necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "rivière spinel necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "bib spinel strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "full spinel strand": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "antique gold amulet": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "antique gold necklace": {
+  "slot": "neck",
+  "plural": 0,
+  "es": null
+ },
+ "froggy hood": {
+  "slot": "over_head",
+  "plural": 0,
+  "es": null
+ },
+ "kaiju hood": {
+  "slot": "over_head",
+  "plural": 0,
+  "es": null
+ },
+ "froggy skirt": {
+  "slot": "over_lower",
+  "plural": 0,
+  "es": null
+ },
+ "cream": {
+  "slot": "over_lower",
+  "plural": 0,
+  "es": "crema"
+ },
+ "kaiju bottoms": {
+  "slot": "over_lower",
+  "plural": 0,
+  "es": null
+ },
+ "froggy coat": {
+  "slot": "over_upper",
+  "plural": 0,
+  "es": null
+ },
+ "barber chair": {
+  "slot": "over_upper",
+  "plural": 0,
+  "es": null
+ },
+ "kaiju costume": {
+  "slot": "over_upper",
+  "plural": 0,
+  "es": null
+ },
+ "metal band": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "silver band": {
+  "slot": "rings",
+  "plural": 0,
+  "es": "Aro de plata"
+ },
+ "gold band": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "faux jewel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct spinel ri ng": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7c t tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct spinel ring": {
+  "slot": "ri ngs",
+  "plural": 0,
+  "es": null
+ },
+ "7ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct topaz ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct spinel ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct black diamond ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct ruby ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct emerald ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct sapphire ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct aquamarine ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct tanzanite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct topaz  ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct spinel ring": {
+  "slot": "r ings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct morganite ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.1ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.15ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.2ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.25ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.3ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.5ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "0.75ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "1.5ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "2.5ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "3ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "4ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "5ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "7ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "8ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "10ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "15ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "20ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "25ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct amethyst ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "30ct opal ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "big faux jeweg": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "ancient coral ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "antique copper ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "ancient gold ring": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "antique silver band": {
+  "slot": "rings",
+  "plural": 0,
+  "es": null
+ },
+ "metal rings": {
+  "slot": "rings",
+  "plural": 1,
+  "es": null
+ },
+ "mixed rings": {
+  "slot": "rings",
+  "plural": 1,
+  "es": null
+ },
+ "jewelled rings": {
+  "slot": "rings",
+  "plural": 1,
+  "es": null
+ },
+ "nail armour rings": {
+  "slot": "rings",
+  "plural": 1,
+  "es": null
+ },
+ "plain panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": "bragas lisas"
+ },
+ "bikini bottoms": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": "pantalones de bikini"
+ },
+ "lace panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": "bragas de encaje"
+ },
+ "briefs": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": "calzoncillos"
+ },
+ "school swimsuit bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "school swim shorts": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "leotard bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "unitard bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "skimpy leotard bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "foreign school swimsuit bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "swimsuit bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "bunny leotard bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "boyshorts": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": "pantalones cortos"
+ },
+ "catgirl panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "G-string": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "cordón g"
+ },
+ "crotchless panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "microkini bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "speedo": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "speedo"
+ },
+ "striped panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "loincloth": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "thong": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "tanga"
+ },
+ "classic plain panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "classic bikini bottoms": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "classic lace panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "classic briefs": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "classic school swimsuit bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "jockstrap": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "jockstrap"
+ },
+ "boxers": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": "boxeadores"
+ },
+ "long johns": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "school swim bottoms": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "cow panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "strap-on": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "arnés con pene"
+ },
+ "strap-on horse cock": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "pene de caballo"
+ },
+ "strap-on knotted cock": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "pene anudado con correa"
+ },
+ "strap-on studded cock": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "see-through swim bottoms": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "shibari ropes bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "highwaisted microkini bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "turtleneck leotard bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "tie side bikini bottoms": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "vintage lace panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "denim panties": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "denim thong": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "latex leotard bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "leather leggings": {
+  "slot": "under_lower",
+  "plural": 1,
+  "es": null
+ },
+ "gift wrapping bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "strap-on dolphin cock": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "pene de delfín con correa"
+ },
+ "strap-on tentacle": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": "tentáculo de correa"
+ },
+ "harness panties": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "ruffled swimsuit": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "shell bikini bottom": {
+  "slot": "under_lower",
+  "plural": 0,
+  "es": null
+ },
+ "bikini top": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "school swimsuit": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": "traje de baño de la escuela"
+ },
+ "leotard": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "unitard": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "skimpy leotard": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "foreign school swimsuit": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "swimsuit": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": "traje de baño"
+ },
+ "bunny leotard": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "catgirl bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "lace bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "microkini top": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "plain bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "sports bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "mesh shirt": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "corset": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "striped bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "chest wrap": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "arm sleeves": {
+  "slot": "under_upper",
+  "plural": 1,
+  "es": null
+ },
+ "classic bikini top": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "classic school swimsuit": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "swim shirt": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "vest": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "strapless bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "school swim top": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "tape": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "cow bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "chest binder": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "undershirt": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "see-through swimsuit": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "push up bra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "shibari ropes": {
+  "slot": "under_upper",
+  "plural": 1,
+  "es": null
+ },
+ "turtleneck leotard": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "camisole": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "latex leotard": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "bunny-tie bikini top": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "nipple pasties": {
+  "slot": "under_upper",
+  "plural": 1,
+  "es": null
+ },
+ "gift wrappings": {
+  "slot": "under_upper",
+  "plural": 1,
+  "es": null
+ },
+ "harnessbra": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "shell bikini top": {
+  "slot": "under_upper",
+  "plural": 0,
+  "es": null
+ },
+ "sundress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "pyjama shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "towel top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "t-shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": "camiseta"
+ },
+ "school shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "plant top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "evening gown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": "vestido de noche"
+ },
+ "tank top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "ballgown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "kimono": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "mini kimono": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "maid dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "nun's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "large towel": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "tuxedo jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "blouse": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "babydoll": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "babydoll lingerie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": "lencería de muñecas"
+ },
+ "crop top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "classic serafuku": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "tube top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "turtleneck": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sweater": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "oversized sweater": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "witch dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "vampire jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "slut shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "girl's sweater": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "girl's oversized sweater": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "christmas shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "christmas dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "monk's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "checkered shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "belly dancer's top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "straightjacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "argyle sweater vest": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "dress shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "patterned dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "overalls": {
+  "slot": "upper",
+  "plural": 1,
+  "es": "Monos"
+ },
+ "punk leather jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "leather jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "beatnik shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cable knit turtleneck": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "v neck": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "turtleneck jumper": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cheongsam": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "short cheongsam": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "tie-front top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "peacoat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "gothic gown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": "vestido gótico"
+ },
+ "gothic jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "swim shirt_old": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "waiter's shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "lederhosen": {
+  "slot": "upper",
+  "plural": 1,
+  "es": null
+ },
+ "karate jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sailor shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "short sailor shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "foreign football shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "gym shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cheerleading top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "hunting coat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "letterman jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "racing silks": {
+  "slot": "upper",
+  "plural": 1,
+  "es": null
+ },
+ "shadbelly coat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "mummy top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "diving suit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "classic sundress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "classic gothic gown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "scout shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "football shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "puffer jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "camo shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "star pyjama shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "moon pyjama shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "catsuit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": "traje de gato"
+ },
+ "open shoulders crop top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "hoodie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "bathrobe": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "rag top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "retro top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "utility vest": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "utility vest with shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "monster hoodie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "keyhole dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "prison shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "prison jumpsuit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "patient gown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cropped hoodie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cow onesie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "baseball shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "scarecrow shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "waitress uniform": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "split dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "skimpy lolita dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "short ballgown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "single breasted jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "double breasted jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "nurse dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "plastic nurse dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "transparent nurse dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "hanfu": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "open shoulder sweater": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "winter jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cocoon": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "skeleton outfit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "classy vampire jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "virgin killer": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "futuristic bodysuit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "lace nightgown": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cat hoodie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "ao dai": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "school cardigan": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "school blouse": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "traditional maid dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "Victorian maid dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "shrine maiden robes": {
+  "slot": "upper",
+  "plural": 1,
+  "es": null
+ },
+ "polo shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "colour block crop top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "band t-shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "boxy t-shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "virgin killer dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "gakuran": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "halter sundress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "leather dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "serafuku": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cable knit cardigan": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "open shoulder lolita dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "school sweater vest": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "jingle-bell dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sleeveless jingle-bell dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "jumper": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "festive jumper": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "ghost jumper": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "heart jumper": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "skull jumper": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "leather crop top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "zipped leather crop top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "leather top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "zipped leather top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cropped leather jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sexy nun's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sexy priest's vestments": {
+  "slot": "upper",
+  "plural": 1,
+  "es": null
+ },
+ "waistcoat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "lapelled waistcoat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "long waistcoat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "long lapelled waistcoat": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "shirt and blazer": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "oversized button-down": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "button-down": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "life vest": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "harem vest": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "long-sleeved shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sexy butler top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "classic open shoulder lolita dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "jumpsuit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "ragged dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "bedsheet": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "pimp suit jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "graphic tee": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cropped graphic tee": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "oversized graphic tee": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "short keyhole cheongsam": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "seaweed top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "tracksuit jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "belted vest": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "layered shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "drop arm tank top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "vintage skirtsuit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "vintage pantsuit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "chain tunic": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "initiate's robe": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "long nun's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "novice nun's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "lolita nun's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "avowed nun's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "evangelist's uniform": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "confessor's robe": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "confessor's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "exorcist's cassock": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "exorcist's habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "monk's sparring habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "nun's sparring habit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "gothic witch dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "pumpkin dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "gift wrap top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "chef jacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "unbound straightjacket": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "serafuku dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "janet dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "swan lake dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "fancy swan lake dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "butterfly dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "succubus top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "rose wedding dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "mini rose wedding dress": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "rose wedding suit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "frilly rose wedding suit": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "ruffled blouse": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "oversized hoodie": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "oversized t-shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "short sleeve button up": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "classic blouse": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "cut-out shoulder top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "open-shoulders top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "dirndl blouse": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "plunging neckline shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "off-shoulder lace top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "one-shoulder top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "flowy sleeve top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "babydoll top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "long sheer shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "jersey shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "off-shoulder puff sleeve top": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "sheer puff sleeve cardigan": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ },
+ "flannel shirt": {
+  "slot": "upper",
+  "plural": 0,
+  "es": null
+ }
+}

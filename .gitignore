@@ -1,0 +1,15 @@
+# juego original y archivos armados (van en Releases, no en el repositorio)
+Degrees of Lewdity/*.html
+Degrees of Lewdity/img/
+*.zip
+# archivos de trabajo
+__pycache__/
+*.pyc
+*.tmp
+*.log
+*.hecho
+motor_nuevo/salida/auditoria/
+motor_nuevo/salida/*.ok
+motor_nuevo/salida/revision_total.json
+motor_nuevo/salida/lineas_es_antes_*.json
+*.bak*

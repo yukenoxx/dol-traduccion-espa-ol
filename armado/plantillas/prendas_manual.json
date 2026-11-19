@@ -1,0 +1,482 @@
+{
+  "kitten heels": [
+    "tacones bajos",
+    "m",
+    "p"
+  ],
+  "flippers": [
+    "aletas",
+    "f",
+    "p"
+  ],
+  "broomstick": [
+    "escoba",
+    "f",
+    "s"
+  ],
+  "belted boots": [
+    "botas con hebillas",
+    "f",
+    "p"
+  ],
+  "cordovan loafers": [
+    "mocasines de cordobán",
+    "m",
+    "p"
+  ],
+  "platform mary janes": [
+    "zapatos Mary Jane con plataforma",
+    "m",
+    "p"
+  ],
+  "cow sleeves": [
+    "mangas de vaca",
+    "f",
+    "p"
+  ],
+  "honey pouch": [
+    "bolsita de miel",
+    "f",
+    "s"
+  ],
+  "plaster": [
+    "curita",
+    "f",
+    "s"
+  ],
+  "heart purse": [
+    "bolso de corazón",
+    "m",
+    "s"
+  ],
+  "snowball heels": [
+    "tacones de bola de nieve",
+    "m",
+    "p"
+  ],
+  "wedge sandals": [
+    "sandalias de cuña",
+    "f",
+    "p"
+  ],
+  "heeled trainers": [
+    "tenis con tacón",
+    "m",
+    "p"
+  ],
+  "hoodie": [
+    "sudadera con capucha",
+    "f",
+    "s"
+  ],
+  "tracksuit bottoms": [
+    "pantalones deportivos",
+    "m",
+    "p"
+  ],
+  "swim shirt": [
+    "camiseta de natación",
+    "f",
+    "s"
+  ],
+  "swirly glasses": [
+    "lentes de espiral",
+    "m",
+    "p"
+  ],
+  "plain panties": [
+    "calzones lisos",
+    "m",
+    "p"
+  ],
+  "plain bra": [
+    "sostén liso",
+    "m",
+    "s"
+  ],
+  "school shirt": [
+    "camisa escolar",
+    "f",
+    "s"
+  ],
+  "school skirt": [
+    "falda escolar",
+    "f",
+    "s"
+  ],
+  "school shorts": [
+    "shorts escolares",
+    "m",
+    "p"
+  ],
+  "school trousers": [
+    "pantalones escolares",
+    "m",
+    "p"
+  ],
+  "pyjama shirt": [
+    "camisa de pijama",
+    "f",
+    "s"
+  ],
+  "pyjama bottoms": [
+    "pantalones de pijama",
+    "m",
+    "p"
+  ],
+  "sundress": [
+    "vestido de verano",
+    "m",
+    "s"
+  ],
+  "trainers": [
+    "tenis",
+    "m",
+    "p"
+  ],
+  "swimming goggles": [
+    "goggles de natación",
+    "m",
+    "p"
+  ],
+  "loincloth": [
+    "taparrabos",
+    "m",
+    "s"
+  ],
+  "jockstrap": [
+    "suspensorio",
+    "m",
+    "s"
+  ],
+  "long johns": [
+    "calzoncillos largos",
+    "m",
+    "p"
+  ],
+  "tank top": [
+    "camiseta sin mangas",
+    "f",
+    "s"
+  ],
+  "khakis": [
+    "pantalones caqui",
+    "m",
+    "p"
+  ],
+  "chinos": [
+    "pantalones chinos",
+    "m",
+    "p"
+  ],
+  "shortalls": [
+    "overol corto",
+    "m",
+    "s"
+  ],
+  "pom poms": [
+    "pompones",
+    "m",
+    "p"
+  ],
+  "wingtips": [
+    "zapatos Oxford",
+    "m",
+    "p"
+  ],
+  "jeans": [
+    "jeans",
+    "m",
+    "p"
+  ],
+  "cheerleading skirt": [
+    "falda de porrista",
+    "f",
+    "s"
+  ],
+  "cheerleading top": [
+    "top de porrista",
+    "m",
+    "s"
+  ],
+  "oversized sweater": [
+    "suéter holgado",
+    "m",
+    "s"
+  ],
+  "oversized hoodie": [
+    "sudadera con capucha holgada",
+    "f",
+    "s"
+  ],
+  "oversized t-shirt": [
+    "playera holgada",
+    "f",
+    "s"
+  ],
+  "oversized graphic tee": [
+    "playera estampada holgada",
+    "f",
+    "s"
+  ],
+  "oversized button-down": [
+    "camisa de botones holgada",
+    "f",
+    "s"
+  ],
+  "oversized button-down bottom": [
+    "faldón de camisa holgada",
+    "m",
+    "s"
+  ],
+  "parasol": [
+    "sombrilla",
+    "f",
+    "s"
+  ],
+  "visor": [
+    "visera",
+    "f",
+    "s"
+  ],
+  "babydoll": [
+    "babydoll",
+    "m",
+    "s"
+  ],
+  "unitard": [
+    "malla enteriza",
+    "f",
+    "s"
+  ],
+  "sarong": [
+    "pareo",
+    "m",
+    "s"
+  ],
+  "breeches": [
+    "pantalones de montar",
+    "m",
+    "p"
+  ],
+  "belly dancer's bottoms": [
+    "parte de abajo de bailarina de vientre",
+    "f",
+    "s"
+  ],
+  "overall bottoms": [
+    "pantalón de overol",
+    "m",
+    "s"
+  ],
+  "gym bloomers": [
+    "shorts de gimnasia",
+    "m",
+    "p"
+  ],
+  "bloomers": [
+    "bombachos",
+    "m",
+    "p"
+  ],
+  "evangelist's bloomers": [
+    "bombachos de evangelista",
+    "m",
+    "p"
+  ],
+  "straightjacket bottom": [
+    "parte inferior de camisa de fuerza",
+    "f",
+    "s"
+  ],
+  "unbound straightjacket bottom": [
+    "parte inferior de camisa de fuerza suelta",
+    "f",
+    "s"
+  ],
+  "straightjacket": [
+    "camisa de fuerza",
+    "f",
+    "s"
+  ],
+  "unbound straightjacket": [
+    "camisa de fuerza desatada",
+    "f",
+    "s"
+  ],
+  "panty gag": [
+    "mordaza de calzones",
+    "f",
+    "s"
+  ],
+  "jean miniskirt": [
+    "minifalda de mezclilla",
+    "f",
+    "s"
+  ],
+  "denim pinafore": [
+    "jumper de mezclilla",
+    "m",
+    "s"
+  ],
+  "bikini bottoms": [
+    "parte de abajo del bikini",
+    "f",
+    "s"
+  ],
+  "classic bikini bottoms": [
+    "parte de abajo de bikini clásica",
+    "f",
+    "s"
+  ],
+  "tie side bikini bottoms": [
+    "parte de abajo de bikini con lazos",
+    "f",
+    "s"
+  ],
+  "catgirl panties": [
+    "calzones de chica gato",
+    "m",
+    "p"
+  ],
+  "crotchless panties": [
+    "calzones sin entrepierna",
+    "m",
+    "p"
+  ],
+  "classic plain panties": [
+    "calzones lisos clásicos",
+    "m",
+    "p"
+  ],
+  "lace panties": [
+    "calzones de encaje",
+    "m",
+    "p"
+  ],
+  "classic lace panties": [
+    "calzones de encaje clásicos",
+    "m",
+    "p"
+  ],
+  "striped panties": [
+    "calzones a rayas",
+    "m",
+    "p"
+  ],
+  "cow panties": [
+    "calzones de vaca",
+    "m",
+    "p"
+  ],
+  "vintage lace panties": [
+    "calzones de encaje vintage",
+    "m",
+    "p"
+  ],
+  "denim panties": [
+    "calzones de mezclilla",
+    "m",
+    "p"
+  ],
+  "harness panties": [
+    "calzones con arnés",
+    "m",
+    "p"
+  ],
+  "school swim bottoms": [
+    "parte de abajo del traje de baño escolar",
+    "f",
+    "s"
+  ],
+  "classic school swimsuit bottom": [
+    "parte de abajo del traje de baño escolar clásico",
+    "f",
+    "s"
+  ],
+  "see-through swim bottoms": [
+    "parte de abajo de traje de baño transparente",
+    "f",
+    "s"
+  ],
+  "ruffled swimsuit": [
+    "traje de baño con volantes",
+    "m",
+    "s"
+  ],
+  "catgirl bra": [
+    "sostén de chica gato",
+    "m",
+    "s"
+  ],
+  "lace bra": [
+    "sostén de encaje",
+    "m",
+    "s"
+  ],
+  "sports bra": [
+    "sostén deportivo",
+    "m",
+    "s"
+  ],
+  "striped bra": [
+    "sostén a rayas",
+    "m",
+    "s"
+  ],
+  "strapless bra": [
+    "sostén sin tirantes",
+    "m",
+    "s"
+  ],
+  "cow bra": [
+    "sostén de vaca",
+    "m",
+    "s"
+  ],
+  "push up bra": [
+    "sostén push-up",
+    "m",
+    "s"
+  ],
+  "boxers": [
+    "bóxers",
+    "m",
+    "p"
+  ],
+  "classic briefs": [
+    "calzoncillos clásicos",
+    "m",
+    "p"
+  ],
+  "fishnet garter stockings": [
+    "medias de red con liguero",
+    "f",
+    "p"
+  ],
+  "men's garter socks": [
+    "calcetines con liguero para hombre",
+    "m",
+    "p"
+  ],
+  "asymmetrical garter stockings": [
+    "medias con liguero asimétricas",
+    "f",
+    "p"
+  ],
+  "harness garter stockings": [
+    "medias con liguero tipo arnés",
+    "f",
+    "p"
+  ],
+  "zipped leather crop top": [
+    "top corto de cuero con cierre",
+    "m",
+    "s"
+  ],
+  "zipped leather top": [
+    "top de cuero con cierre",
+    "m",
+    "s"
+  ]
+}

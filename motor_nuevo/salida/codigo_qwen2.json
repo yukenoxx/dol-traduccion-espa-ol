@@ -1,0 +1,4016 @@
+[
+{
+"p": "[JavaScript del juego]",
+"en": "Trash Compare Wrap It Up",
+"es": "Trash Compare Wrap It Up",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s say you create <div id=\"myDiv\"></div> in a widget. And you want to use $(",
+"es": "s say you create <div id=\"myDiv\"></div> in a widget. And you want to use $(",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "${sperm}, lewd fluids and milk",
+"es": "${sperm}, lewd fluids and milk",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "get sperm into your {orifice}",
+"es": "get sperm into your {orifice}",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": " is undefined for pregnancy compatibility check.",
+"es": " is undefined for pregnancy compatibility check.",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t take its conception roll until it",
+"es": "t take its conception roll until it",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s two tiers. They read the day",
+"es": "s two tiers. They read the day",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s length, because the next cycle",
+"es": "s length, because the next cycle",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s reading. It averages over the load",
+"es": "s reading. It averages over the load",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s risky and dangerous days this cycle as calendar dates, in the player",
+"es": "s risky and dangerous days this cycle as calendar dates, in the player",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s birth (not the pc",
+"es": "s birth (not the pc",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": " parameter, but maybe it will some day (in which case remove check for ",
+"es": " parameter, but maybe it will some day (in which case remove check for ",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "this pill is green.",
+"es": "this pill is green.",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You swallow the green pill.",
+"es": "You swallow the green pill.",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "bad conditional expression in <<condition \"${widgetName}\">>: ${typeof ex === \"object\" ? ex.message : ex}",
+"es": "bad conditional expression in <<condition \"${widgetName}\">>: ${typeof ex === \"object\" ? ex.message : ex}",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "(Each npc needs to be enabled for pregnancy in setup)\\n",
+"es": "(Each npc needs to be enabled for pregnancy in setup)\\n",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span style=\"color: #5eac5e;\">Event Added<br>Click any blue regular link in-game<br>for changes to apply.<br>(No reload, No links in debug menu)</span>",
+"es": "<span style=\"color: #5eac5e;\">Event Added<br>Click any blue regular link in-game<br>for changes to apply.<br>(No reload, No links in debug menu)</span>",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span style=\"color: #5eac5e;\">Event Removed<br>Click any blue regular link in-game<br>for changes to apply.<br>(No reload, No links in debug menu)</span>",
+"es": "<span style=\"color: #5eac5e;\">Event Removed<br>Click any blue regular link in-game<br>for changes to apply.<br>(No reload, No links in debug menu)</span>",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "is being used more than once. Existing NPCs should be disposed before using their slot.",
+"es": "is being used more than once. Existing NPCs should be disposed before using their slot.",
+"falta": 15
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s hole card is included in the depth. This means that if the depth is 3, then it calculates the chance the player will either see one of the top 2 cards or the dealer",
+"es": "s hole card is included in the depth. This means that if the depth is 3, then it calculates the chance the player will either see one of the top 2 cards or the dealer",
+"falta": 33
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s hole card) (to identify if they",
+"es": "s hole card) (to identify if they",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "DEPTH=${depth} cards can be placed in front of the deck from a deck of ${deckCount} cards in ${deckCount}c${depth} = ${totalEvents} ways.",
+"es": "DEPTH=${depth} cards can be placed in front of the deck from a deck of ${deckCount} cards in ${deckCount}c${depth} = ${totalEvents} ways.",
+"falta": 23
+},
+{
+"p": "[JavaScript del juego]",
+"en": "doesn't exist in wardrobe.",
+"es": "doesn't exist in wardrobe.",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "doesn't exist in wardrobe:",
+"es": "doesn't exist in wardrobe:",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s friends are hanging out at Whitney",
+"es": "s friends are hanging out at Whitney",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t worry about cleaning up this variable as it",
+"es": "t worry about cleaning up this variable as it",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t return the 0/100 when it",
+"es": "t return the 0/100 when it",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "variable name \"${this.args[0]}\" is missing its sigil ($ or _)",
+"es": "variable name \"${this.args[0]}\" is missing its sigil ($ or _)",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "step value (${this.args[4]}) is not a number greater than zero",
+"es": "step value (${this.args[4]}) is not a number greater than zero",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "need at least one argument; the passage to display",
+"es": "need at least one argument; the passage to display",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Minimum variable name (${this.args[0]}) is missing its sigil ($ or _).",
+"es": "Minimum variable name (${this.args[0]}) is missing its sigil ($ or _).",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Maximum variable name (${this.args[1]}) is missing its sigil ($ or _).",
+"es": "Maximum variable name (${this.args[1]}) is missing its sigil ($ or _).",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "lowerBound (${this.args[4]}) is not a number.",
+"es": "lowerBound (${this.args[4]}) is not a number.",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "upperBound (${this.args[5]}) is not a number.",
+"es": "upperBound (${this.args[5]}) is not a number.",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s cost to the node",
+"es": "s cost to the node",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "m afraid. I only needed it to work for this specific thing, so that",
+"es": "m afraid. I only needed it to work for this specific thing, so that",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s genitals do not align with their chosen gender, but they",
+"es": "s genitals do not align with their chosen gender, but they",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t judge gender based on genitals so it",
+"es": "t judge gender based on genitals so it",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s genitals to be different from their gender, such as scenes where a crossdressing or hermaphrodite PC",
+"es": "s genitals to be different from their gender, such as scenes where a crossdressing or hermaphrodite PC",
+"falta": 17
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s row, so default to safe empties and don",
+"es": "s row, so default to safe empties and don",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Bought!/Buy it",
+"es": "Bought!/Buy it",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "5 hours and 29 minutes",
+"es": "5 hours and 29 minutes",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t be always false. keep in mind when thinking about opening hours advertised as 8:00 to 21:00 - they are not actually open at 21:00, it",
+"es": "t be always false. keep in mind when thinking about opening hours advertised as 8:00 to 21:00 - they are not actually open at 21:00, it",
+"falta": 22
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t need to check frequently if it",
+"es": "t need to check frequently if it",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "m not sure it",
+"es": "m not sure it",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "The animals are plotting.",
+"es": "The animals are plotting.",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You hear singing in the barn +Stress",
+"es": "You hear singing in the barn +Stress",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Error drawing effect in layer '${this.name}':",
+"es": "Error drawing effect in layer '${this.name}':",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Effect with name '${params.name}', already exists and will be overwritten.",
+"es": "Effect with name '${params.name}', already exists and will be overwritten.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Bound Avery in <<nnpc_his 'Avery'>> dungeon.",
+"es": "Bound Avery in <<nnpc_his 'Avery'>> dungeon.",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<<nnpc_He 'Sydney'>> gave <<nnpc_his 'Sydney'>> virginity to you.",
+"es": "<<nnpc_He 'Sydney'>> dado <<nnpc_his 'Sydney'>> virginity to you.",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Show them the stolen card",
+"es": "Muéstrales la tarjeta robada",
+"falta": 0
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Helps you succeed at housekeeping skill checks.",
+"es": "Helps you succeed at housekeeping skill checks.",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t be talked about unless all of its subsets are talked about first. Example: the \"halloween\" set can",
+"es": "t be talked about unless all of its subsets are talked about first. Example: the \"halloween\" set can",
+"falta": 18
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s slot and setup index, as well as desired colour. Yes I know it",
+"es": "s slot and setup index, as well as desired colour. Yes I know it",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": " now available at the forest shop!</span><br><br>",
+"es": " now available at the forest shop!</span><br><br>",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": " costume</span> <span class=\"gold\">is now available at the forest shop!</span><br><br>",
+"es": " costume</span> <span class=\"gold\">¡ya está disponible en la tienda del bosque!</span><br><br>",
+"falta": 1
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"blue\">Foreign school clothes</span> <span class=\"gold\">are now available at the forest shop!</span><br><br>",
+"es": "<span class=\"blue\">Foreign school clothes</span> <span class=\"gold\">¡ya están disponibles en la tienda del bosque!</span><br><br>",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"lewd\">The belly dancer's set and harem set</span> <span class=\"gold\">are now available at the forest shop!</span><br><br>",
+"es": "<span class=\"lewd\">The belly dancer's set and harem set</span> <span class=\"gold\">¡ya están disponibles en la tienda del bosque!</span><br><br>",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t-shirt and shorts",
+"es": "t-shirt and shorts",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "shirt and shorts",
+"es": "shirt and shorts",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s safe to regenerate it",
+"es": "s safe to regenerate it",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s paired reply to one of the PC",
+"es": "s paired reply to one of the PC",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s pool if it doesn",
+"es": "s pool if it doesn",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "the second argument can only be \"noMouthAction\", got \"${passOption}\"",
+"es": "the second argument can only be \"noMouthAction\", got \"${passOption}\"",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "unknown speech category \"${category}\", add it to setup.speechCategories",
+"es": "unknown speech category \"${category}\", add it to setup.speechCategories",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "the weight must be a number above 0, got \"${weight}\"",
+"es": "the weight must be a number above 0, got \"${weight}\"",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "needs <<pcLine>> and then <<npcLine>>",
+"es": "necesita <<pcLine>> y luego <<npcLine>>",
+"falta": 0
+},
+{
+"p": "[JavaScript del juego]",
+"en": "needs the name of the NNPC who replies, got \"${replier}\"",
+"es": "needs the name of the NNPC who replies, got \"${replier}\"",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">Your Hypnotic ${trait === \"insight\" && V.awareness >= 300 ? \"Ignorance\" : trait.toUpperFirst()} has faded.</span>",
+"es": "<span class=\"purple\">Your Hypnotic ${trait === \"insight\" && V.awareness >= 300 ? \"Ignorance\" : trait.toUpperFirst()} has faded.</span>",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You feel more confident at ${subject}. <<${subject}_skill_up_text>>",
+"es": "You feel more confident at ${subject}. <<${subject}_skill_up_text>>",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">Your <<breasts>> feel heavy and sensitive.</span>",
+"es": "<span class=\"purple\">Tu <<breasts>> feel heavy and sensitive.</span>",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"lblue\">Your <<breasts>> feel light. They are no longer so sensitive.</span>",
+"es": "<span class=\"lblue\">Tu <<breasts>> feel light. They are no longer so sensitive.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your penis has grown to an unremarkable size.",
+"es": "Your penis has grown to an unremarkable size.",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your penis has grown, though it's still small.",
+"es": "Your penis has grown, though it's still small.",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your penis looks like it's recovering.",
+"es": "Your penis looks like it's recovering.",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You are no longer so masochistic and can only be considered a",
+"es": "You are no longer so masochistic and can only be considered a",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You are no longer so sadistic and can only be considered a",
+"es": "You are no longer so sadistic and can only be considered a",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You find yourself craving more sweet nectar. You've gained the \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" and",
+"es": "You find yourself craving more sweet nectar. You've gained the \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" and",
+"falta": 16
+},
+{
+"p": "[JavaScript del juego]",
+"en": "The cravings for nectar finally subside. You've lost the \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" and",
+"es": "The cravings for nectar finally subside. You've lost the \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" and",
+"falta": 15
+},
+{
+"p": "[JavaScript del juego]",
+"en": "A new parasite forms around your ${V.player.breastsize >= 1 ? \"breasts\" : \"chest\"}",
+"es": "A new parasite forms around your ${V.player.breastsize >= 1 ? \"breasts\" : \"chest\"}",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "A new parasite forms around the base of your penis",
+"es": "A new parasite forms around the base of your penis",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your lower back itches.",
+"es": "Your lower back itches.",
+"falta": 4
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You have missed <<print Object.keys(V.daily.school.attended).length === 4 ? 'a lesson' : ('<<number ' + (5 - Object.keys(V.daily.school.attended).length) + '>> lessons')>> today.",
+"es": "You have missed <<print Object.keys(V.daily.school.attended).length === 4 ? 'a lesson' : ('<<number ' + (5 - Object.keys(V.daily.school.attended).length) + '>> lessons')>> hoy.",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t apply if the player",
+"es": "t apply if the player",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Expected values include \"upper\", \"lower\", \"under_upper\" and \"under_lower\"",
+"es": "Expected values include \"upper\", \"lower\", \"under_upper\" and \"under_lower\"",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Expected values include \"hard\" and \"soft\"",
+"es": "Expected values include \"hard\" and \"soft\"",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Dynamic.bind('Any sugarcube content can go here and will be manually be evaluated. <<myDynamicContent>>')></div>",
+"es": "Dynamic.bind('Any sugarcube content can go here and will be manually be evaluated. <<myDynamicContent>>')></div>",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "trying to force an erection",
+"es": "trying to force an erection",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t cover under_upper and doesn",
+"es": "t cover under_upper and doesn",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "line of sight",
+"es": "line of sight",
+"falta": 3
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t that bad if it",
+"es": "t that bad if it",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "t want athletics to play such a huge roll in the fishing minigame checks. High athletics shouldn",
+"es": "t want athletics to play such a huge roll in the fishing minigame checks. High athletics shouldn",
+"falta": 17
+},
+{
+"p": "[JavaScript del juego]",
+"en": "s uninteresting. Though better athletics should help a bit, so it can",
+"es": "s uninteresting. Though better athletics should help a bit, so it can",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${V.worn.genitals.name} is in the way.",
+"es": "Your ${V.worn.genitals.name} is in the way.",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You fuck your pussy with the ${toyDisplay(selectedToy(arm))} in your ${arm} hand.",
+"es": "You fuck your pussy with the ${toyDisplay(selectedToy(arm))} in your ${arm} hand.",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You hold your ${toyDisplay(selectedToy(arm))} against your <<breasts>>.",
+"es": "You hold your ${toyDisplay(selectedToy(arm))} against your <<breasts>>.",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand hovers over your <<breasts>>.",
+"es": "Your ${arm} hand hovers over your <<breasts>>.",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand hovers over your <<penis>>.",
+"es": "Your ${arm} hand hovers over your <<penis>>.",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand hovers over your <<pussy>>.",
+"es": "Your ${arm} hand hovers over your <<pussy>>.",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Focus on the clitoral ${V.parasite.clit.name}",
+"es": "Focus on the clitoral ${V.parasite.clit.name}",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Move your ${genitalsExposed() ? \"pussy\" : \"crotch\"} away",
+"es": "Move your ${genitalsExposed() ? \"pussy\" : \"crotch\"} away",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Move your ${genitalsExposed() ? \"anus\" : \"ass\"} away",
+"es": "Move your ${genitalsExposed() ? \"anus\" : \"ass\"} away",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"lewd\"><<person${npc}>>You can feel the ${V.masturbationAudience > 4 ? \"many \" : \"\"}eyes watching you.</span>",
+"es": "<span class=\"lewd\"><<person${npc}>>You can feel the ${V.masturbationAudience > 4 ? \"many \" : \"\"}eyes watching you.</span>",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Is that all ${V.masturbationAudience > 1 ? ",
+"es": "Is that all ${V.masturbationAudience > 1 ? ",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "\"We can hear all the lewd sounds coming from your pussy, <<girl>>.",
+"es": "\"We can hear all the lewd sounds coming from your pussy, <<girl>>.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull down your ${V.worn.over_upper.name}, <span class=\"lewd\">exposing your <<breastsaside>>.</span>",
+"es": "You pull down your ${V.worn.over_upper.name}, <span class=\"lewd\">exponiendo tu <<breastsaside>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull up your ${V.worn.over_upper.name}, <span class=\"lewd\">exposing your <<breastsaside>>.</span>",
+"es": "You pull up your ${V.worn.over_upper.name}, <span class=\"lewd\">exponiendo tu <<breastsaside>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull up your ${V.worn.upper.name}, <span class=\"lewd\">exposing your <<breastsaside>>.</span>",
+"es": "You pull up your ${V.worn.upper.name}, <span class=\"lewd\">exponiendo tu <<breastsaside>>.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull down your ${V.worn.under_upper.name} <span class=\"lewd\">and your <<breasts>> flop out.</span>",
+"es": "You pull down your ${V.worn.under_upper.name} <span class=\"lewd\">y tu <<breasts>> se cae.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull down your ${V.worn.under_upper.name}, <span class=\"lewd\">exposing your <<breasts>>.</span>",
+"es": "You pull down your ${V.worn.under_upper.name}, <span class=\"lewd\">exponiendo tu <<breasts>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull up your ${V.worn.under_upper.name} <span class=\"lewd\">and your <<breasts>> flop out.</span>",
+"es": "You pull up your ${V.worn.under_upper.name} <span class=\"lewd\">y tu <<breasts>> se cae.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull up your ${V.worn.under_upper.name}, <span class=\"lewd\">exposing your <<breasts>>.</span>",
+"es": "You pull up your ${V.worn.under_upper.name}, <span class=\"lewd\">exponiendo tu <<breasts>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You lift up your ${V.worn.over_lower.name}, <span class=\"lewd\">exposing your <<exposedlower>>.</span>",
+"es": "You lift up your ${V.worn.over_lower.name}, <span class=\"lewd\">exponiendo tu <<exposedlower>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull down your ${V.worn.over_lower.name}, <span class=\"lewd\">exposing your <<exposedlower>>.</span>",
+"es": "You pull down your ${V.worn.over_lower.name}, <span class=\"lewd\">exponiendo tu <<exposedlower>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You lift up your ${V.worn.lower.name}, <span class=\"lewd\">exposing your <<undies>>.</span>",
+"es": "You lift up your ${V.worn.lower.name}, <span class=\"lewd\">exponiendo tu <<undies>>.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull down your ${V.worn.lower.name}, <span class=\"lewd\">exposing your <<undies>>.</span>",
+"es": "You pull down your ${V.worn.lower.name}, <span class=\"lewd\">exponiendo tu <<undies>>.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pull down your ${V.worn.under_lower.name}, <span class=\"lewd\">exposing your <<genitals>>.</span>",
+"es": "You pull down your ${V.worn.under_lower.name}, <span class=\"lewd\">exponiendo tu <<genitals>>.</span>",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Milk leaks from your buds, flowing into your top.",
+"es": "Milk leaks from your buds, flowing into your top.",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": " You should remove your top if you want to gather any.",
+"es": " You should remove your top if you want to gather any.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You pinch the ${V.parasite.nipples.name} attached to your nipple${handsOn > 1 ? \"s\" : \"\"} as much as you can stand.",
+"es": "You pinch the ${V.parasite.nipples.name} attached to your nipple${handsOn > 1 ? \"s\" : \"\"} as much as you can stand.",
+"falta": 19
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You lightly pinch the ${V.parasite.nipples.name} attached to your nipple${handsOn > 1 ? \"s\" : \"\"}.",
+"es": "You lightly pinch the ${V.parasite.nipples.name} attached to your nipple${handsOn > 1 ? \"s\" : \"\"}.",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You let go of both of your breasts.",
+"es": "You let go of both of your breasts.",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You let go of your ${arm} breast.",
+"es": "You let go of your ${arm} breast.",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You try to dig your fingers beneath your ${V.worn.genitals.name}, but to no avail. Your ${altText.target} aches for your touch, but there's nothing you can do.<<gstress>>",
+"es": "You try to dig your fingers beneath your ${V.worn.genitals.name}, but to no avail. Your ${altText.target} aches for your touch, but there's nothing you can do.<<gstress>>",
+"falta": 29
+},
+{
+"p": "[JavaScript del juego]",
+"en": " <span class=\"lewd\">It starts to softly pulsate round your <<penis>>.</span>",
+"es": " <span class=\"lewd\">It starts to softly pulsate round your <<penis>>.</span>",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You hold your precum covered <<penis>> in your palm and rub your foreskin against your glans.",
+"es": "You hold your precum covered <<penis>> in your palm and rub your foreskin against your glans.",
+"falta": 15
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You squeeze the parasite, squeezing your ${V.player.virginity.penile === true ? \"virgin penis\" : \"penis\"} at the same time.",
+"es": "You squeeze the parasite, squeezing your ${V.player.virginity.penile === true ? \"virgin penis\" : \"penis\"} at the same time.",
+"falta": 18
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You gently squeeze the parasite, feeling your ${V.player.virginity.penile === true ? \"virgin penis\" : \"penis\"} through it's walls.",
+"es": "You gently squeeze the parasite, feeling your ${V.player.virginity.penile === true ? \"virgin penis\" : \"penis\"} through it's walls.",
+"falta": 18
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You grope your ${balls} with both of your hands and enjoy the feeling of tightness as they clench up against the base of your penis.",
+"es": "You grope your ${balls} with both of your hands and enjoy the feeling of tightness as they clench up against the base of your penis.",
+"falta": 25
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You take ${altText.oneOfYour} in your ${arm} hand.",
+"es": "You take ${altText.oneOfYour} in your ${arm} hand.",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You take ${altText.oneOfYour} in your ${arm} hand. It fills your palm nicely.",
+"es": "You take ${altText.oneOfYour} in your ${arm} hand. It fills your palm nicely.",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You take ${altText.oneOfYour} in your ${arm} hand. You can barely get your hand around it.",
+"es": "You take ${altText.oneOfYour} in your ${arm} hand. You can barely get your hand around it.",
+"falta": 16
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You easily grab both of your ${balls} with your ${arm} hand.",
+"es": "You easily grab both of your ${balls} with your ${arm} hand.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand wildly pumps up and down the length of your <<penis>>.",
+"es": "Your ${arm} hand wildly pumps up and down the length of your <<penis>>.",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand runs fingers up and down your shaft, tickling slightly and generating a lewd warmth.",
+"es": "Your ${arm} hand runs fingers up and down your shaft, tickling slightly and generating a lewd warmth.",
+"falta": 17
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your hands caress the length of your <<penis>> with jerky motions.",
+"es": "Your hands caress the length of your <<penis>> with jerky motions.",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand caresses the length of your <<penis>> with jerky motions.",
+"es": "Your ${arm} hand caresses the length of your <<penis>> with jerky motions.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your hands fondle your <<breasts>> while circling your fingers around the areola, occasionally giving your nipples a little tweak.",
+"es": "Your hands fondle your <<breasts>> while circling your fingers around the areola, occasionally giving your nipples a little tweak.",
+"falta": 18
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} hand fondles your <<breasts>> while circling your fingers around the areola, occasionally giving your nipples a little tweak.",
+"es": "Your ${arm} hand fondles your <<breasts>> while circling your fingers around the areola, occasionally giving your nipples a little tweak.",
+"falta": 19
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your arms stroke your <<breasts>> and rub your nipples between your fingers, making a lewd warmth grow.",
+"es": "Your arms stroke your <<breasts>> and rub your nipples between your fingers, making a lewd warmth grow.",
+"falta": 16
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your ${arm} arm strokes your <<breasts>> and rubs your nipples between your fingers, making a lewd warmth grow.",
+"es": "Your ${arm} arm strokes your <<breasts>> and rubs your nipples between your fingers, making a lewd warmth grow.",
+"falta": 17
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Your hands cup your <<breasts>> and tease your sensitive nipples more than you can stand, each brush of your fingers sending jolts of excitement through you.",
+"es": "Your hands cup your <<breasts>> and tease your sensitive nipples more than you can stand, each brush of your fingers sending jolts of excitement through you.",
+"falta": 25
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy, altText.selectedOtherToy)} away from your <<breasts>>.</span>",
+"es": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy, altText.selectedOtherToy)} away from your <<breasts>>.</span>",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy)} in your ${arm} hand away from your <<breasts>>.</span>",
+"es": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy)} in your ${arm} hand away from your <<breasts>>.</span>",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You rub your ${altText.toyDisplay} against your hardening nipples with ${altText.hands}.",
+"es": "You rub your ${altText.toyDisplay} against your hardening nipples with ${altText.hands}.",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You press your ${altText.toyDisplay} against your nipples with ${altText.hands}, feeling the lewd warmth grow as it continues to vibrate.",
+"es": "You press your ${altText.toyDisplay} against your nipples with ${altText.hands}, feeling the lewd warmth grow as it continues to vibrate.",
+"falta": 21
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You rub your ${altText.toyDisplay} against your hardening nipples through your <<topaside>> with ${altText.hands}.",
+"es": "You rub your ${altText.toyDisplay} against your hardening nipples through your <<topaside>> with ${altText.hands}.",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You gently hold your ${altText.toyDisplay} against the underside of your <<penis>>, enjoying the sensation despite your <<bottomaside>> being in the way.",
+"es": "You gently hold your ${altText.toyDisplay} against the underside of your <<penis>>, enjoying the sensation despite your <<bottomaside>> being in the way.",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"blue\">You gently press your ${altText.toyDisplay} against your <<clit>>, the vibrations combined with the sensation of the insects crawling around within you making your toes curl.</span>",
+"es": "<span class=\"blue\">You gently press your ${altText.toyDisplay} against your <<clit>>, the vibrations combined with the sensation of the insects crawling around within you making your toes curl.</span>",
+"falta": 25
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You gently press your ${altText.toyDisplay} against your <<clit>>,",
+"es": "You gently press your ${altText.toyDisplay} against your <<clit>>,",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"blue\">You press your ${altText.toyDisplay} against your <<clit>> through your <<exposedlower>>, enjoying the way it feels even through the fabric.</span>",
+"es": "<span class=\"blue\">You press your ${altText.toyDisplay} against your <<clit>> a través de tu <<exposedlower>>, enjoying the way it feels even through the fabric.</span>",
+"falta": 16
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"blue\">You gently press your ${altText.toyDisplay} against the ${V.parasite.clit.name} on your <<clit>>, the vibrations combined with the sucking and sensations of the insects crawling around within you making your toes curl.</span>",
+"es": "<span class=\"blue\">You gently press your ${altText.toyDisplay} against the ${V.parasite.clit.name} on your <<clit>>, the vibrations combined with the sucking and sensations of the insects crawling around within you making your toes curl.</span>",
+"falta": 33
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You gently press your ${altText.toyDisplay} against ${V.parasite.clit.name} on your <<clit>>,",
+"es": "You gently press your ${altText.toyDisplay} against ${V.parasite.clit.name} on your <<clit>>,",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"blue\">You press your ${altText.toyDisplay} against the ${V.parasite.clit.name} on your <<clit>> through your <<exposedlower>>, enjoying the way it reacts by sucking on you more.</span>",
+"es": "<span class=\"blue\">You press your ${altText.toyDisplay} against the ${V.parasite.clit.name} on your <<clit>> a través de tu <<exposedlower>>, enjoying the way it reacts by sucking on you more.</span>",
+"falta": 23
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You squeeze the ${V.parasite.clit.name} on your clit, feeling your arousal build as it more aggressively pleasures you.",
+"es": "You squeeze the ${V.parasite.clit.name} on your clit, feeling your arousal build as it more aggressively pleasures you.",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You tease the ${V.parasite.clit.name} on your clit with your ${altText.fingers}.",
+"es": "You tease the ${V.parasite.clit.name} on your clit with your ${altText.fingers}.",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You rub the ${V.parasite.clit.name} with your ${altText.fingers}, developing a lewd feeling as it responds in kind.",
+"es": "You rub the ${V.parasite.clit.name} with your ${altText.fingers}, developing a lewd feeling as it responds in kind.",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You push two ${altText.lubricated} fingers into your <<bottom>>.</span>",
+"es": "<span class=\"purple\">You push two ${altText.lubricated} fingers into your <<bottom>>.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You push a ${altText.lubricated} finger into your <<bottom>>.</span>",
+"es": "<span class=\"purple\">You push a ${altText.lubricated} finger into your <<bottom>>.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You keep your ${altText.fingers} pressed between your <<bottom>> cheeks and gently prod your anus.",
+"es": "You keep your ${altText.fingers} pressed between your <<bottom>> cheeks and gently prod your anus.",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You gently explore inside your <<bottom>> with your ${altText.fingers}.",
+"es": "You gently explore inside your <<bottom>> with your ${altText.fingers}.",
+"falta": 9
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You fuck your <<bottom>> with your ${altText.fingers}. You feel naughty about playing with such a place.",
+"es": "Te jodes tu <<bottom>> with your ${altText.fingers}. You feel naughty about playing with such a place.",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You move your hands away from your <<bottom>>.</span>",
+"es": "<span class=\"purple\">You move your hands away from your <<bottom>>.</span>",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You move your ${arm} hand away from your <<bottom>>.</span>",
+"es": "<span class=\"purple\">You move your ${arm} hand away from your <<bottom>>.</span>",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You fuck your <<bottom>> with your ${altText.toyDisplay}. You feel naughty about playing with such a place.",
+"es": "Te jodes tu <<bottom>> with your ${altText.toyDisplay}. You feel naughty about playing with such a place.",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You gently explore inside your <<bottom>> with your ${toyDisplay(altText.selectedToy)}.",
+"es": "You gently explore inside your <<bottom>> with your ${toyDisplay(altText.selectedToy)}.",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You slowly push your ${toyDisplay(altText.selectedToy)} into and out of your <<bottom>>.",
+"es": "You slowly push your ${toyDisplay(altText.selectedToy)} into and out of your <<bottom>>.",
+"falta": 12
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You fuck your <<bottom>> with your ${toyDisplay(altText.selectedToy)}. You feel naughty about playing with such a place.",
+"es": "Te jodes tu <<bottom>> with your ${toyDisplay(altText.selectedToy)}. You feel naughty about playing with such a place.",
+"falta": 14
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy, altText.selectedOtherToy)} away from your <<bottom>>.</span>",
+"es": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy, altText.selectedOtherToy)} away from your <<bottom>>.</span>",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy)} in your ${arm} hand away from your <<bottom>>.</span>",
+"es": "<span class=\"purple\">You move your ${toyDisplay(altText.selectedToy)} in your ${arm} hand away from your <<bottom>>.</span>",
+"falta": 13
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You ${breastsFondle ? \"briefly stop fondling your breasts and lift them\" : \"lift both of your <<breasts>>\"} up to your mouth.",
+"es": "You ${breastsFondle ? \"briefly stop fondling your breasts and lift them\" : \"lift both of your <<breasts>>\"} up to your mouth.",
+"falta": 18
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You lick your exposed ${breastsHeld > 1 ? \"<<nipples>>\" : \"<<nipple>>\"}.",
+"es": "You lick your exposed ${breastsHeld > 1 ? \"<<nipples>>\" : \"<<nipple>>\"}.",
+"falta": 5
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Milk leaks from your buds. It tastes sweet.",
+"es": "Milk leaks from your buds. It tastes sweet.",
+"falta": 8
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You suck on your exposed ${breastsHeld > 1 ? \"<<nipples>>\" : \"<<nipple>>\"}.",
+"es": "You suck on your exposed ${breastsHeld > 1 ? \"<<nipples>>\" : \"<<nipple>>\"}.",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "It's tough to swallow all of it, but you barely manage to get it down.",
+"es": "It's tough to swallow all of it, but you barely manage to get it down.",
+"falta": 15
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You ${altText.eagerly} suck on your <<penis>> while licking the base.",
+"es": "You ${altText.eagerly} suck on your <<penis>> while licking the base.",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You ${altText.eagerly} suck on your <<penis>> while licking along the shaft.",
+"es": "You ${altText.eagerly} suck on your <<penis>> while licking along the shaft.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You ${altText.eagerly} suck on your <<penis>> while licking around the tip.",
+"es": "You ${altText.eagerly} suck on your <<penis>> while licking around the tip.",
+"falta": 11
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You drink down precum as it flows into your mouth while you move your head back and forth on your <<penis>>.",
+"es": "You drink down precum as it flows into your mouth while you move your head back and forth on your <<penis>>.",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "Precum flows down your throat as you move your head back and forth on your <<penis>>.",
+"es": "Precum flows down your throat as you move your head back and forth on your <<penis>>.",
+"falta": 15
+},
+{
+"p": "[JavaScript del juego]",
+"en": "<span class=\"lblue\">You move your mouth away from your <<penis>>.</span>",
+"es": "<span class=\"lblue\">You move your mouth away from your <<penis>>.</span>",
+"falta": 7
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You ${altText.eagerly} to lick the parasite, for each one, <span class=\"lewd\">the parasite sends a wave of pleasure through your <<penis>>.</span>",
+"es": "You ${altText.eagerly} to lick the parasite, for each one, <span class=\"lewd\">the parasite sends a wave of pleasure through your <<penis>>.</span>",
+"falta": 19
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You ${altText.eagerly} to lick the parasite, for each one, <span class=\"lewd\">the parasite sends a small wave of pleasure through your <<penis>>.</span>",
+"es": "You ${altText.eagerly} to lick the parasite, for each one, <span class=\"lewd\">the parasite sends a small wave of pleasure through your <<penis>>.</span>",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You shiver in anticipation as you suck and gently rub the ${V.parasite.clit.name} on your clit against your teeth, enjoying how it sucks on you in response.",
+"es": "You shiver in anticipation as you suck and gently rub the ${V.parasite.clit.name} on your clit against your teeth, enjoying how it sucks on you in response.",
+"falta": 29
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You lick and suck on the ${V.parasite.clit.name} on your clit, enjoying how it pleasures you in kind.",
+"es": "You lick and suck on the ${V.parasite.clit.name} on your clit, enjoying how it pleasures you in kind.",
+"falta": 20
+},
+{
+"p": "[JavaScript del juego]",
+"en": "You lick the ${V.parasite.clit.name} on your clit.",
+"es": "You lick the ${V.parasite.clit.name} on your clit.",
+"falta": 10
+},
+{
+"p": "[JavaScript del juego]",
+"en": "exposed breasts and your visible penis",
+"es": "exposed breasts and your visible penis",
+"falta": 6
+},
+{
+"p": "[JavaScript del juego]",
+"en": "visible nipples and school swimsuit bottom",
+"es": "visible nipples and school swimsuit bottom",
+"falta": 6
+},
+{
+"p": "Widgets variablesStatic",
+"en": "wearing clothes of mixed fabrics, you sick fuck",
+"es": "wearing clothes of mixed fabrics, you sick fuck",
+"falta": 8
+},
+{
+"p": "Widgets variablesVersionUpdate",
+"en": "Fix to freezePlayerStats being used in the Corrupt Temple scene",
+"es": "Fix to freezePlayerStats being used in the Corrupt Temple scene",
+"falta": 10
+},
+{
+"p": "Widgets Clothing caption text",
+"en": "<<possessedWord 'Your' $_textCol>> complete lack of clothing makes <<possessedWord 'your' $_textCol>> <<bellyDescription \"pc\">> more obvious.",
+"es": "<<possessedWord 'Your' $_textCol>> la falta total de ropa hace <<possessedWord 'your' $_textCol>> <<bellyDescription \"pc\">> más obvio.",
+"falta": 0
+},
+{
+"p": "Widgets Clothing caption text",
+"en": "<<possessedWord 'Your' $_textCol>> $worn.under_upper.name does nothing to conceal <<possessedWord 'your' $_textCol>> <<bellyDescription \"pc\">>.",
+"es": "<<possessedWord 'Your' $_textCol>> $worn.under_upper.name no hace nada para ocultar <<possessedWord 'your' $_textCol>> <<bellyDescription \"pc\">>.",
+"falta": 0
+},
+{
+"p": "Widgets Outfits",
+"en": " to replace what you're already wearing.",
+"es": " to replace what you're already wearing.",
+"falta": 6
+},
+{
+"p": "Widgets Ejaculation",
+"en": "\"Do you feel full enough with both of us inside?\"",
+"es": "\"Do you feel full enough with both of us inside?\"",
+"falta": 10
+},
+{
+"p": "Widgets End Event",
+"en": " and destroyed on passage: ",
+"es": " and destroyed on passage: ",
+"falta": 4
+},
+{
+"p": "Widgets End Event",
+"en": ". magicLeash was last seen in passage: ",
+"es": ". magicLeash was last seen in passage: ",
+"falta": 6
+},
+{
+"p": "Widgets End Event",
+"en": " with the previous passage: ",
+"es": " with the previous passage: ",
+"falta": 4
+},
+{
+"p": "Widgets speech-Avery",
+"en": "ve done it before.\" : \"Or else I",
+"es": "ve done it before.\" : \"Or else I",
+"falta": 7
+},
+{
+"p": "Widgets Attitudes",
+"en": "s no point in highlighting that you can assign the second LI if you",
+"es": "s no point in highlighting that you can assign the second LI if you",
+"falta": 14
+},
+{
+"p": "Widgets Named Npcs",
+"en": "] generated with area-appropriate clothes due to a lack of outfits.",
+"es": "] generated with area-appropriate clothes due to a lack of outfits.",
+"falta": 11
+},
+{
+"p": "Statistics",
+"en": "Given to <<nnpc_his _args[1]>> promised",
+"es": "Dado a <<nnpc_his _args[1]>> prometido",
+"falta": 0
+},
+{
+"p": "Widgets Settings",
+"en": "female and give them all vaginas",
+"es": "female and give them all vaginas",
+"falta": 6
+},
+{
+"p": "Widgets Tending",
+"en": "Till and apply fertiliser (_timeString)",
+"es": "Labrar y aplicar fertilizante (_timeString)",
+"falta": 0
+},
+{
+"p": "Widgets Text",
+"en": "peaches to accept such an offer",
+"es": "peaches to accept such an offer",
+"falta": 6
+},
+{
+"p": "Widgets Text",
+"en": "buckets of animal fluid to satisfy Gwylan :P",
+"es": "buckets of animal fluid to satisfy Gwylan :P",
+"falta": 8
+},
+{
+"p": "Widgets Text",
+"en": "beauty, allure, or skill to be noticed",
+"es": "beauty, allure, or skill to be noticed",
+"falta": 7
+},
+{
+"p": "Widgets Text",
+"en": "to do as you were told",
+"es": "to do as you were told",
+"falta": 6
+},
+{
+"p": "Widgets Text",
+"en": "to be worthy",
+"es": "to be worthy",
+"falta": 3
+},
+{
+"p": "Widgets Text",
+"en": "to be noticed",
+"es": "to be noticed",
+"falta": 3
+},
+{
+"p": "Widgets",
+"en": "' still active in safehouse ",
+"es": "' still active in safehouse ",
+"falta": 4
+},
+{
+"p": "Widgets",
+"en": "s time for some ",
+"es": "s time for some ",
+"falta": 4
+},
+{
+"p": "Widgets",
+"en": ".\",\"Remember what you said about ",
+"es": ".\",\"Remember what you said about ",
+"falta": 5
+},
+{
+"p": "Asylum Socialise",
+"en": ">> live on a farm or something!?",
+"es": ">> live on a farm or something!?",
+"falta": 6
+},
+{
+"p": "Forest Gwylan Stalk Finish",
+"en": "<<His>> sweet voice silences your thoughts, and you're no longer where you once were.",
+"es": "<<His>> sweet voice silences your thoughts, and you're no longer where you once were.",
+"falta": 13
+},
+{
+"p": "Gwylan Promenade Walk Chat 2",
+"en": "|Gwylan Promenade Walk Love Interest]]>><<set $phase to ",
+"es": "|Gwylan Promenade Walk Love Interest]]>><<set $phase to ",
+"falta": 5
+},
+{
+"p": "Gwylan Chastity Removal Gold 5",
+"en": ">>. We have work to do.",
+"es": ">>. We have work to do.",
+"falta": 5
+},
+{
+"p": "Gwylan Chastity Removal Sex Refuse",
+"en": "<span class='red'>but the muscles in your neck tense up painfully.",
+"es": "<span class='red'>but the muscles in your neck tense up painfully.",
+"falta": 9
+},
+{
+"p": "Gwylan Ritual Wash",
+"en": "You instinctively open your mouth before Gwylan can ask, which makes <<him>> smile.",
+"es": "You instinctively open your mouth before Gwylan can ask, which makes <<him>> sonríe.",
+"falta": 11
+},
+{
+"p": "Gwylan Ritual Rose",
+"en": "You automatically bend your knees and elbows up like a dog on its back, exposing your <<bellyDescription 'pc'>> to Gwylan.",
+"es": "You automatically bend your knees and elbows up like a dog on its back, exposing your <<bellyDescription 'pc'>> to Gwylan.",
+"falta": 18
+},
+{
+"p": "Gwylan Ritual Sex Select",
+"en": "Continuing to act the part, you start to pant.",
+"es": "Continuing to act the part, you start to pant.",
+"falta": 9
+},
+{
+"p": "Gwylan Ritual Sex Top Attempt",
+"en": "<span class='red'>Your arms and legs go limp and stop responding to you.</span>",
+"es": "<span class='red'>Your arms and legs go limp and stop responding to you.</span>",
+"falta": 11
+},
+{
+"p": "Gwylan Ritual Sex Widgets",
+"en": "You bark again, sticking your tongue out and showing off your belly in submission.",
+"es": "You bark again, sticking your tongue out and showing off your belly in submission.",
+"falta": 14
+},
+{
+"p": "Gwylan Ritual Sex Widgets",
+"en": "You open your mouth to speak, <span class='lewd'>and involuntarily bark.</span> You try again, this time letting out a dog-like whine.",
+"es": "abres la boca para hablar, <span class='lewd'>and involuntarily bark.</span> You try again, this time letting out a dog-like whine.",
+"falta": 14
+},
+{
+"p": "Gwylan Ritual Sex Widgets",
+"en": "<span class='red'>Resisting Gwylan is impossible.</span>",
+"es": "<span class='red'>Resisting Gwylan is impossible.</span>",
+"falta": 4
+},
+{
+"p": "Forest Shop Hunt Widgets",
+"en": "Your mind accepts <<shopHuntPronoun 'his'>> words.",
+"es": "Your mind accepts <<shopHuntPronoun 'his'>> palabras.",
+"falta": 3
+},
+{
+"p": "Forest Shop Hunt Widgets",
+"en": "Your will falters before <<shopHuntPronoun 'his'>>.",
+"es": "Your will falters before <<shopHuntPronoun 'his'>>.",
+"falta": 4
+},
+{
+"p": "Forest Shop Hunt Widgets",
+"en": ") moving to player's last known location in state ",
+"es": ") moving to player's last known location in state ",
+"falta": 8
+},
+{
+"p": "Forest Shop Hunt Widgets",
+"en": ") moving to player's location in state ",
+"es": ") moving to player's location in state ",
+"falta": 6
+},
+{
+"p": "Gwylan Widgets",
+"en": "to lick the ",
+"es": "to lick the ",
+"falta": 3
+},
+{
+"p": "Gwylan Widgets",
+"en": " directly off of Gwylan's <<npcGenitals 0>>",
+"es": " directly off of Gwylan's <<npcGenitals 0>>",
+"falta": 4
+},
+{
+"p": "Widgets Wraith",
+"en": "You would be nothing.",
+"es": "You would be nothing.",
+"falta": 4
+},
+{
+"p": "Widgets Wraith",
+"en": "I was <<nnpc_his \\\"Sydney\\\">> only friend, in that dark place beyond the trees.",
+"es": "I was <<nnpc_his \\\"Sydney\\\">> only friend, in that dark place beyond the trees.",
+"falta": 2
+},
+{
+"p": "Widgets Wraith",
+"en": "Under bloody moon, under faithless sun. Dancing to my tune, standing here <span class=\\\"tentacle\\\">As One</span>.",
+"es": "Under bloody moon, under faithless sun. Dancing to my tune, standing here <span class=\\\"tentacle\\\">Como Uno</span>.",
+"falta": 12
+},
+{
+"p": "Widgets Wraith",
+"en": "Behind silver masks, a thief on a string. Beside the Elk basks, <span class=\\\"tentacle\\\">As One</span> broken wing.",
+"es": "Behind silver masks, a thief on a string. Beside the Elk basks, <span class=\\\"tentacle\\\">Como Uno</span> broken wing.",
+"falta": 14
+},
+{
+"p": "Widgets Wraith",
+"en": "You've made <<nnpc_his 'Avery'>> bed. You will die in it.",
+"es": "Has hecho <<nnpc_his 'Avery'>> bed. You will die in it.",
+"falta": 6
+},
+{
+"p": "Widgets Wraith",
+"en": "All the gold in the world only made <<nnpc_him 'Avery'>> fall faster.",
+"es": "All the gold in the world only made <<nnpc_him 'Avery'>> fall faster.",
+"falta": 10
+},
+{
+"p": "Widgets Wraith",
+"en": "It was a virtue to cast <<nnpc_him 'Avery'>> to the bottom.",
+"es": "It was a virtue to cast <<nnpc_him 'Avery'>> to the bottom.",
+"falta": 9
+},
+{
+"p": "Widgets Wraith",
+"en": "Beings thrice damned, you dance on their strings. Two rotten black hearts, birds of a feather. One still missing, plucked from great beast's wings. As Three. As Two. <span class=\\\"tentacle\\\">As One.</span> Forever.",
+"es": "Beings thrice damned, you dance on their strings. Two rotten black hearts, birds of a feather. One still missing, plucked from great beast's wings. As Three. As Two. <span class=\\\"tentacle\\\">Como uno.</span> Para siempre.",
+"falta": 28
+},
+{
+"p": "Bird Hunt Chick Approach",
+"en": "Try to calm <<orphanHawkhim>> down",
+"es": "Trata de calmarle <<orphanHawkhim>> abajo",
+"falta": 0
+},
+{
+"p": "Bird Tower Sing",
+"en": "Your voice clashes with <<bhis>> propio. <<bHe>> continues unabated.",
+"es": "Tu voz choca con <<bhis>> propio. <<bHe>> sigue sin parar.",
+"falta": 1
+},
+{
+"p": "Widgets Bird",
+"en": ", defaulting to piece of fabric",
+"es": ", defaulting to piece of fabric",
+"falta": 5
+},
+{
+"p": "Farm Alex Admin Oral",
+"en": "ll get back to you on that\", \"Y-you won",
+"es": "ll get back to you on that\", \"Y-you won",
+"falta": 10
+},
+{
+"p": "Moor Widgets",
+"en": "to give a \\'reward\\'",
+"es": "to give a \\'reward\\'",
+"falta": 4
+},
+{
+"p": "Adult Shop Dildo Lesson Seduction",
+"en": " Freak!\\\" <<He>> storms out of the store.",
+"es": " Freak!\\\" <<He>> tormentas fuera de la tienda.",
+"falta": 1
+},
+{
+"p": "Adult Shop Widgets",
+"en": "glares and rolls <<his>> eyes",
+"es": "glares and rolls <<his>> ojos",
+"falta": 3
+},
+{
+"p": "Adult Shop Widgets",
+"en": "glares and rolls <<nnpc_his Sydney>> eyes",
+"es": "glares and rolls <<nnpc_his Sydney>> ojos",
+"falta": 3
+},
+{
+"p": "Adult Shop Widgets",
+"en": "covers <<nnpc_his Sydney>> face and retreats behind the counter",
+"es": "cubre <<nnpc_his Sydney>> face and retreats behind the counter",
+"falta": 6
+},
+{
+"p": "Balloon Partner",
+"en": " : Time.season is ",
+"es": " : Time.season is ",
+"falta": 3
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "m sorry...\" : $speech_attitude is \"bratty\" ? \"My bad, alright? I was just trying to help,\" : \"I messed up. I",
+"es": "m sorry...\" : $speech_attitude is \"bratty\" ? \"My bad, alright? I was just trying to help,\" : \"I messed up. I",
+"falta": 17
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "hangs <<his head as you lay into <<him>>. When you're finished, <<he>> looks up",
+"es": "cuelga <<his head as you lay into <<him>>. When you're finished, <<he>> looks up",
+"falta": 0
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "m sorry...\" : $speech_attitude is \"bratty\" ? \"My bad, alright?\" : \"I",
+"es": "m sorry...\" : $speech_attitude is \"bratty\" ? \"My bad, alright?\" : \"I",
+"falta": 8
+},
+{
+"p": "Balloon Widgets",
+"en": "Customers mill around you. You glance over at the spot where Robin normally set up shop. You can't help but feel responsible for <<nnpc_his Robin>> absence.",
+"es": "Los clientes se agolpan a tu alrededor. Echas un vistazo al lugar donde Robin normalmente monta su puesto. No puedes evitar sentirte responsable de <<nnpc_his Robin>> ausencia.",
+"falta": 0
+},
+{
+"p": "Widgets Beach",
+"en": "\\\"Excuse me,\\\" you say.",
+"es": "\\\"Excuse me,\\\" you say.",
+"falta": 4
+},
+{
+"p": "Chef Opening 10",
+"en": ">> hard work protecting and caring for the town's most vulnerable has allowed our young prodigy to flourish.",
+"es": ">> hard work protecting and caring for the town's most vulnerable has allowed our young prodigy to flourish.",
+"falta": 17
+},
+{
+"p": "Docks Lunch Flirt",
+"en": "m busy?\")>>\" <<he>> dice. \"<<print either(\"You",
+"es": "m busy?\")>>\" <<he>> dice. \"<<print either(\"You",
+"falta": 3
+},
+{
+"p": "Domus House Dog",
+"en": "<span class=\"red\"><<person2>>The <<person>> laughs. \"What\\'s the matter, <<bitch>>? <<person1>>Is <<bhe>> too big for you?\"</span><<person1>>",
+"es": "<span class=\"red\"><<person2>>Los <<person>> laughs. \"What\\'s the matter, <<bitch>>? <<person1>>Es <<bhe>> too big for you?\"</span><<person1>>",
+"falta": 9
+},
+{
+"p": "Hospital Foyer",
+"en": "If Doctor Harper sees you like this, you fear <<nnpc_he 'Harper'>> may intervene",
+"es": "If Doctor Harper sees you like this, you fear <<nnpc_he 'Harper'>> may intervene",
+"falta": 11
+},
+{
+"p": "Robin Chocolate Help",
+"en": "<<link [[Offer to pay for the hot chocolate (£",
+"es": "<<link [[Offer to pay for the hot chocolate (£",
+"falta": 0
+},
+{
+"p": "Widgets Park",
+"en": "s cute. But it",
+"es": "s cute. But it",
+"falta": 4
+},
+{
+"p": "Prison Shower Apologise",
+"en": "I-I'm very sorry for taking your place, <<sir>>,",
+"es": "I-I'm very sorry for taking your place, <<sir>>,",
+"falta": 8
+},
+{
+"p": "Prison Shower Intervene",
+"en": "You've fucked <<him>> up enough.",
+"es": "You've fucked <<him>> up enough.",
+"falta": 4
+},
+{
+"p": "Pub Brown Fox Task",
+"en": ">> wasn't happy about it.",
+"es": ">> wasn't happy about it.",
+"falta": 4
+},
+{
+"p": "Pub Brown Fox Task",
+"en": ">> wasn't too much to handle?",
+"es": ">> wasn't too much to handle?",
+"falta": 5
+},
+{
+"p": "Events Swimming Tail",
+"en": "strains against the front of <<his>> swimsuit",
+"es": "contra el frente de la ropa interior de <<his>> traje de baño",
+"falta": 0
+},
+{
+"p": "Hallways Transformation Petting Agree",
+"en": "to let <<him>> go further",
+"es": "para dejar <<him>> ir más lejos",
+"falta": 0
+},
+{
+"p": "Domus Street",
+"en": ">>. It would be a shame if you made enemies of those you shouldn't because of ill-bred brats like <<nnpc_him ",
+"es": ">>. It would be a shame if you made enemies of those you shouldn't because of ill-bred brats like <<nnpc_him ",
+"falta": 19
+},
+{
+"p": "Domus Street",
+"en": ">> ought to watch <<nnpc_his ",
+"es": ">> ought to watch <<nnpc_his ",
+"falta": 3
+},
+{
+"p": "Domus Street",
+"en": ">> step going forward—for <<nnpc_his ",
+"es": ">> step going forward—for <<nnpc_his ",
+"falta": 4
+},
+{
+"p": "Street Car Sex Pay",
+"en": "\\\"Need a ride somewhere? No need to walk, \\\"",
+"es": "\\\"Need a ride somewhere? No need to walk, \\\"",
+"falta": 8
+},
+{
+"p": "Street Car Sex Pay",
+"en": "\\\"I'm happy to have you if you need to go somewhere, \\\"",
+"es": "\\\"I'm happy to have you if you need to go somewhere, \\\"",
+"falta": 11
+},
+{
+"p": "Avery Helicopter Gossip",
+"en": "tell you all about",
+"es": "tell you all about",
+"falta": 4
+},
+{
+"p": "Mansion Talk Ask",
+"en": " ? `science fair` : $avery_ask is ",
+"es": " ? `science fair` : $avery_ask es ",
+"falta": 2
+},
+{
+"p": "Mansion Talk Ask",
+"en": " ? `mine ought to be the only one you're 'studying,'",
+"es": " ? `mine ought to be the only one you're 'studying,'",
+"falta": 9
+},
+{
+"p": "Mansion Talk Chat 2",
+"en": ") and $hairlength gte 400 ? `neater than this when I get home—and shorter, too` : $hairtype isnot ",
+"es": ") and $hairlength gte 400 ? `neater than this when I get home—and shorter, too` : $hairtype isnot ",
+"falta": 13
+},
+{
+"p": "Mansion Talk Chat 2",
+"en": " ? `prepared a different dish than the one I'd expected` : `weren't here for dinner`>>.",
+"es": " ? `prepared a different dish than the one I'd expected` : `weren't here for dinner`>>.",
+"falta": 13
+},
+{
+"p": "Avery Valentines Intervene",
+"en": "stiffens up, and shakes <<his>> head",
+"es": "se endurece y se sacude <<his>> cabeza",
+"falta": 0
+},
+{
+"p": "Widgets Avery Mansion",
+"en": "You hear Avery in the hallway outside, scraping <<his>> walks.",
+"es": "Oyes a Avery en el pasillo exterior, raspando <<his>> camina.",
+"falta": 0
+},
+{
+"p": "Widgets Avery Mansion",
+"en": "You hear Avery in the hallway outside, tapping the wall as <<he>> walks.",
+"es": "Oyes a Avery en el pasillo exterior, golpeando la pared mientras <<he>> camina.",
+"falta": 0
+},
+{
+"p": "Widgets Avery Mansion",
+"en": "You hear Avery in the atrium, <<his>> shoes tapping on the hard floor.",
+"es": "Se oye a Avery en el atrio, <<his>> zapatos golpeando en el piso duro.",
+"falta": 0
+},
+{
+"p": "Kylar Tease",
+"en": "re so lewd,\",\"I can make that happen,\",\"I think I can make that happen,\",\"You what?\",\"That",
+"es": "re so lewd,\",\"I can make that happen,\",\"I think I can make that happen,\",\"You what?\",\"That",
+"falta": 18
+},
+{
+"p": "Widgets Robin",
+"en": "hugs you, though <<he>> looks upset",
+"es": "te abraza, aunque <<he>> se ve afligido",
+"falta": 0
+},
+{
+"p": "Widgets Robin",
+"en": "s past my bed time,\" : \"I-I should probably go to sleep,\">>\" <<he>> dice. \"<<print $robin.timer.hurt gte 1 ? \"I",
+"es": "s past my bed time,\" : \"I-I should probably go to sleep,\">>\" <<he>> dice. \"<<print $robin.timer.hurt gte 1 ? \"I",
+"falta": 13
+},
+{
+"p": "Fishing Forest Lake Minigame Loop",
+"en": "Fishing Forest Lake Pulled In",
+"es": "Fishing Forest Lake Pulled In",
+"falta": 5
+},
+{
+"p": "Fishing Pier Minigame Loop",
+"en": "Fishing Pier Pulled In",
+"es": "Fishing Pier Pulled In",
+"falta": 4
+},
+{
+"p": "PassageFooter",
+"en": "\\n\\nCurrent passage is: '",
+"es": "\\n\\nCurrent passage is: '",
+"falta": 4
+},
+{
+"p": "PassageFooter",
+"en": "'\\nPlease report this to the DoL Discord #bug-reports.",
+"es": "'\\nPlease report this to the DoL Discord #bug-reports.",
+"falta": 9
+},
+{
+"p": "Widgets VersionCheck",
+"en": "t alter which events are picked, don",
+"es": "t alter which events are picked, don",
+"falta": 7
+},
+{
+"p": "Widgets variablesStatic",
+"en": "Hunted and submitted to Eden",
+"es": "Hunted and submitted to Eden",
+"falta": 5
+},
+{
+"p": "Widgets variablesStatic",
+"en": "Outran the hunters with Robin",
+"es": "Outran the hunters with Robin",
+"falta": 5
+},
+{
+"p": "Widgets Outfits",
+"en": "Your pregnant body is too sensitive to wear your ",
+"es": "Tu cuerpo embarazado es demasiado sensible para usar tu ",
+"falta": 0
+},
+{
+"p": "Widgets Outfits",
+"en": "You were unable to equip your ",
+"es": "No pudiste equipar tu ",
+"falta": 0
+},
+{
+"p": "Widgets Outfits",
+"en": " as the slime in your ear did not permit it.",
+"es": " como el fango en tu oído no lo permitió.",
+"falta": 0
+},
+{
+"p": "Widgets Outfits",
+"en": " as the slime in your ear is forcing you to go commando.",
+"es": " as the slime in your ear is forcing you to go commando.",
+"falta": 12
+},
+{
+"p": "Widgets Outfits",
+"en": " as the slime in your ear is only permitting more ${$earSlime.forcedDressing.type is \"f\" ? \"feminine\" : \"masculine\"} clothing.",
+"es": " as the slime in your ear is only permitting more ${$earSlime.forcedDressing.type is \"f\" ? \"feminine\" : \"masculine\"} clothing.",
+"falta": 15
+},
+{
+"p": "Widgets Outfits",
+"en": " due to not being able to remove what you're already wearing.",
+"es": " due to not being able to remove what you're already wearing.",
+"falta": 11
+},
+{
+"p": "Widgets Outfits",
+"en": "You were unable to unequip your ",
+"es": "You were unable to unequip your ",
+"falta": 6
+},
+{
+"p": "Widgets Outfits",
+"en": " due to not being able to remove it on your own.",
+"es": " due to not being able to remove it on your own.",
+"falta": 11
+},
+{
+"p": "Widgets Outfits",
+"en": "You were unable to fully equip your ",
+"es": "You were unable to fully equip your ",
+"falta": 7
+},
+{
+"p": "Widgets Outfits",
+"en": " due to an unexpected issue (Error in save most likely). Discarding and replacing related items should deal with the issue.",
+"es": " due to an unexpected issue (Error in save most likely). Discarding and replacing related items should deal with the issue.",
+"falta": 20
+},
+{
+"p": "Widgets Outfits",
+"en": "You were unable to find a matching ",
+"es": "You were unable to find a matching ",
+"falta": 7
+},
+{
+"p": "Widgets Outfits",
+"en": " in your sex toy inventory.",
+"es": " in your sex toy inventory.",
+"falta": 5
+},
+{
+"p": "Widgets Actions Text",
+"en": "You tear at su hand with your fangs.",
+"es": "You tear at su hand with your fangs.",
+"falta": 8
+},
+{
+"p": "Widgets Actions Text",
+"en": "You sink your fangs into su hand.",
+"es": "You sink your fangs into su hand.",
+"falta": 7
+},
+{
+"p": "Widgets Actions Text",
+"en": "You puncture su hand with your fangs.",
+"es": "You puncture su hand with your fangs.",
+"falta": 7
+},
+{
+"p": "Widgets Actions Text",
+"en": "You sink your teeth into su hand.",
+"es": "You sink your teeth into su hand.",
+"falta": 7
+},
+{
+"p": "Widgets Actions Text",
+"en": "You crunch su hand with your teeth.",
+"es": "You crunch su hand with your teeth.",
+"falta": 7
+},
+{
+"p": "Widgets Audience",
+"en": "\\\"We deserve to see your face during such an original Valentine's kiss.\\\"",
+"es": "\\\"We deserve to see your face during such an original Valentine's kiss.\\\"",
+"falta": 12
+},
+{
+"p": "Widgets speech-Avery",
+"en": "How well-behaved of you, <<pcpetname ",
+"es": "How well-behaved of you, <<pcpetname ",
+"falta": 5
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "Seriously?! What the hell is <<nnpc_he ",
+"es": "Seriously?! What the hell is <<nnpc_he ",
+"falta": 5
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "Oh, slut. You know you can't do anything to me by now, right?!",
+"es": "Oh, slut. You know you can't do anything to me by now, right?!",
+"falta": 13
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "When I'm done, you'll be dripping with cum.",
+"es": "When I'm done, you'll be dripping with cum.",
+"falta": 8
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "For a slut, you don't have much to grab down here.",
+"es": "For a slut, you don't have much to grab down here.",
+"falta": 11
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "You better not tear something, or there'll be hell to pay.",
+"es": "You better not tear something, or there'll be hell to pay.",
+"falta": 11
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "I'm gonna make sure you get every fucking inch in, you understand?",
+"es": "I'm gonna make sure you get every fucking inch in, you understand?",
+"falta": 12
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "Can't wait to use your <<= either(",
+"es": "Can't wait to use your <<= either(",
+"falta": 5
+},
+{
+"p": "Widgets speech-Whitney",
+"en": "Let's see. Are you gonna squeal, or scream?",
+"es": "Let's see. Are you gonna squeal, or scream?",
+"falta": 8
+},
+{
+"p": "Widgets Speech",
+"en": "<<He>> speaks. \\\"Make my ass feel good with your mouth.\\\"",
+"es": "<<He>> speaks. \\\"Make my ass feel good with your mouth.\\\"",
+"falta": 9
+},
+{
+"p": "Widgets Speech",
+"en": "<<He>> speaks. \\\"Go on, be good to my ass.\\\"",
+"es": "<<He>> speaks. \\\"Go on, be good to my ass.\\\"",
+"falta": 8
+},
+{
+"p": "Widgets Stalk",
+"en": "You crash down on top of the <<person>>, purposefully planting your <<bottom>> against su face. You playfully wiggle against su mouth and nose, hearing <<him>> struggle to breathe. After a few moments of this, you're satisfied and leap off <<him>> to flee the scene. <<arousal 1000>><<ggarousal>><br>",
+"es": "Te estrella encima del <<person>>, plantando a propósito tu <<bottom>> against su face. You playfully wiggle against su mouth and nose, hearing <<him>> lucha por respirar. Después de unos momentos de esto, estás satisfecho y saltas <<him>> para huir de la escena. <<arousal 1000>><<ggarousal>><br>",
+"falta": 12
+},
+{
+"p": "Widgets Named Npcs",
+"en": "NPC (${_nam}) ${\"is\"} invalid (Must be a named NPC. check for typos!). Please inform PurityGuy.",
+"es": "NPC (${_nam}) ${\"is\"} invalid (Must be a named NPC. check for typos!). Please inform PurityGuy.",
+"falta": 14
+},
+{
+"p": "Widgets Named Npcs",
+"en": "NPC (${_nam}) ${\"is\"} invalid (Must be a named NPC. Check for typos!). Please inform PurityGuy.",
+"es": "NPC (${_nam}) ${\"is\"} invalid (Must be a named NPC. Check for typos!). Please inform PurityGuy.",
+"falta": 14
+},
+{
+"p": "Characteristics",
+"en": " hair passes your chin, <<fringedescription>>",
+"es": " pasa de tu barbilla, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair comes down to your shoulders, <<fringedescription>>",
+"es": " llega hasta tus hombros, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair is quite long and comes down to the top of your chest, <<fringedescription>>",
+"es": " es bastante largo y llega hasta la parte alta de tu pecho, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair hangs down to your nipples, <<fringedescription>>",
+"es": " cuelga hasta tus pezones, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair reaches the top of your tummy, <<fringedescription>>",
+"es": " llega hasta la parte alta de tu vientre, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair reaches your navel, <<fringedescription>>",
+"es": " llega hasta tu ombligo, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair reaches your thighs, <<fringedescription>>",
+"es": " llega hasta tus muslos, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair reaches your knees, <<fringedescription>>",
+"es": " llega hasta tus rodillas, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair reaches your ankles, <<fringedescription>>",
+"es": " llega hasta tus tobillos, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": " hair is so long you need be careful lest you trip on it, <<fringedescription>>",
+"es": " es tan largo que debes tener cuidado de no tropezar con él, <<fringedescription>>",
+"falta": 0
+},
+{
+"p": "Characteristics",
+"en": "and you\\'ve ",
+"es": "and you\\'ve ",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "and you\\'re ",
+"es": "and you\\'re ",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You have a normal understanding of sexuality.",
+"es": "You have a normal understanding of sexuality.",
+"falta": 7
+},
+{
+"p": "Characteristics",
+"en": "You are fainthearted.",
+"es": "You are fainthearted.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are resolved.",
+"es": "You are resolved.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are tenacious.",
+"es": "You are tenacious.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are ravishing.",
+"es": "You are ravishing.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are prudish.",
+"es": "You are prudish.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are coy.",
+"es": "You are coy.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are squeamish.",
+"es": "You are squeamish.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You are conventional.",
+"es": "You are conventional.",
+"falta": 3
+},
+{
+"p": "Characteristics",
+"en": "You crave acts others wouldn\\'t conceive of.",
+"es": "You crave acts others wouldn\\'t conceive of.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You've been bound to another member of the temple. Sex with this person will not break your vows.",
+"es": "You've been bound to another member of the temple. Sex with this person will not break your vows.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "You are carrying part of the world's corruption within yourself. Physique, willpower, athletics, dancing, skulduggery, swimming, tending, housekeeping, and English skill checks have a $temple_burden% chance to automatically fail.",
+"es": "You are carrying part of the world's corruption within yourself. Physique, willpower, athletics, dancing, skulduggery, swimming, tending, housekeeping, and English skill checks have a $temple_burden% chance to automatically fail.",
+"falta": 28
+},
+{
+"p": "Traits",
+"en": "You are gaining purity daily.",
+"es": "You are gaining purity daily.",
+"falta": 5
+},
+{
+"p": "Traits",
+"en": "You are not losing purity daily.",
+"es": "You are not losing purity daily.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You are losing less purity daily.",
+"es": "You are losing less purity daily.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You are gaining less purity daily.",
+"es": "You are gaining less purity daily.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You are not gaining purity daily.",
+"es": "You are not gaining purity daily.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You are losing purity daily.",
+"es": "You are losing purity daily.",
+"falta": 5
+},
+{
+"p": "Traits",
+"en": "Arousal increases over time and needs to be managed.",
+"es": "Arousal increases over time and needs to be managed.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Plants are everything to you. Plantpeople and plant-based tentacles no longer require hallucinations to encounter. You get a bonus to tending as your trauma increases.",
+"es": "Plants are everything to you. Plantpeople and plant-based tentacles no longer require hallucinations to encounter. You get a bonus to tending as your trauma increases.",
+"falta": 26
+},
+{
+"p": "Traits",
+"en": " Its parasites cover your ${formatList(parasites, \"and\", true)} like clothing.",
+"es": " Its parasites cover your ${formatList(parasites, \"and\", true)} like clothing.",
+"falta": 10
+},
+{
+"p": "Traits",
+"en": "You are with child. Some skills will suffer as your belly grows.",
+"es": "You are with child. Some skills will suffer as your belly grows.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "You have given birth to your first child. Reduces the physical penalties for being pregnant.",
+"es": "You have given birth to your first child. Reduces the physical penalties for being pregnant.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "You have given birth to children two times now. Reduces the physical penalties for being pregnant.",
+"es": "You have given birth to children two times now. Reduces the physical penalties for being pregnant.",
+"falta": 16
+},
+{
+"p": "Traits",
+"en": "You have some good experiences of being a mother. Moderately reduces the physical penalties for being pregnant.",
+"es": "You have some good experiences of being a mother. Moderately reduces the physical penalties for being pregnant.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "You have given birth to many, many children. Greatly reduces the physical penalties for being pregnant.",
+"es": "You have given birth to many, many children. Greatly reduces the physical penalties for being pregnant.",
+"falta": 16
+},
+{
+"p": "Traits",
+"en": "You have given birth to a veritable dynasty of children. No physical penalties for being pregnant.",
+"es": "You have given birth to a veritable dynasty of children. No physical penalties for being pregnant.",
+"falta": 16
+},
+{
+"p": "Traits",
+"en": "You have given birth to little critters<<if $sexStats.anus.pregnancy.motherStatus is 1 and $sexStats.vagina.pregnancy.motherStatus is 1>> <span class='lewd'>in multiple places in your body</span><</if>><span class='hidden'></span>.",
+"es": "You have given birth to little critters<<if $sexStats.anus.pregnancy.motherStatus is 1 and $sexStats.vagina.pregnancy.motherStatus is 1>> <span class='lewd'>in multiple places in your body</span><</if>><span class='hidden'></span>.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "Your breasts are ready to be milked.",
+"es": "Your breasts are ready to be milked.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "Your breasts are able to hold a tremendous amount of milk.",
+"es": "Your breasts are able to hold a tremendous amount of milk.",
+"falta": 11
+},
+{
+"p": "Traits",
+"en": "You carry a tremendous amount of semen.",
+"es": "You carry a tremendous amount of semen.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "The spirit of the wild lives within you. Defiant options and the \"Demand\" action are always available, reducing stress. When too submissive, acting defiant is traumatic and lowers control. Your ears and tail make you more conspicuous.",
+"es": "The spirit of the wild lives within you. Defiant options and the \"Demand\" action are always available, reducing stress. When too submissive, acting defiant is traumatic and lowers control. Your ears and tail make you more conspicuous.",
+"falta": 37
+},
+{
+"p": "Traits",
+"en": "You have an urge to lap up cream. Unlocks the \"groom\" action while dancing with lewd fluid on your person. Your ears and tail make you more conspicuous.",
+"es": "You have an urge to lap up cream. Unlocks the \"groom\" action while dancing with lewd fluid on your person. Your ears and tail make you more conspicuous.",
+"falta": 28
+},
+{
+"p": "Traits",
+"en": "You yearn to be milked. Milk and semen volume is increased. Certain body parts might grow. Your horns, ears and tail make you more conspicuous.",
+"es": "You yearn to be milked. Milk and semen volume is increased. Certain body parts might grow. Your horns, ears and tail make you more conspicuous.",
+"falta": 25
+},
+{
+"p": "Traits",
+"en": "You have the urge to keep what's not yours. Your ears and tail make you more alluring and attractive.",
+"es": "You have the urge to keep what's not yours. Your ears and tail make you more alluring and attractive.",
+"falta": 19
+},
+{
+"p": "Traits",
+"en": "Your eyes are two different colours.",
+"es": "Your eyes are two different colours.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "Gain bonuses when sleeping or copulating with your Love Interest. Changing Love Interests causes stress and trauma.",
+"es": "Gain bonuses when sleeping or copulating with your Love Interest. Changing Love Interests causes stress and trauma.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "Thrill of the Chase",
+"es": "Thrill of the Chase",
+"falta": 4
+},
+{
+"p": "Traits",
+"en": "Gain a bonus to athletics and unlocks the \"ambush\" action in stalking encounters. Escaping your pursuers reduces stress.",
+"es": "Gain a bonus to athletics and unlocks the \"ambush\" action in stalking encounters. Escaping your pursuers reduces stress.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "The world is so cruel. Though you feel less pure by the day, you will not relinquish yourself. Unlocks the \"disparage\" action.",
+"es": "The world is so cruel. Though you feel less pure by the day, you will not relinquish yourself. Unlocks the \"disparage\" action.",
+"falta": 22
+},
+{
+"p": "Traits",
+"en": "The world is so cruel. You feel less pure by the day.",
+"es": "The world is so cruel. You feel less pure by the day.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "The weight of the world is heavy, but you're strong enough to carry it. Willpower no longer decays.",
+"es": "The weight of the world is heavy, but you're strong enough to carry it. Willpower no longer decays.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "You radiate purity. Unlocks the \"forgive\" action once per encounter, removing any trauma gained so far. Beware, losing your virginity will remove this trait and leave you broken.",
+"es": "You radiate purity. Unlocks the \"forgive\" action once per encounter, removing any trauma gained so far. Beware, losing your virginity will remove this trait and leave you broken.",
+"falta": 28
+},
+{
+"p": "Traits",
+"en": "You're devoid of purity. You lose trauma when something cums inside you, or you cum inside something else. Tentacles reduce stress and pain instead of trauma. Beware, ending a day with anything but minimum purity will be very stressful.",
+"es": "You're devoid of purity. You lose trauma when something cums inside you, or you cum inside something else. Tentacles reduce stress and pain instead of trauma. Beware, ending a day with anything but minimum purity will be very stressful.",
+"falta": 39
+},
+{
+"p": "Traits",
+"en": "You are pure. Unlocks the \"banish\" action a number of times per day based on your angelicness, dealing heavy damage to a tentacle. Its strength is greatly increased while at maximum purity. Uses remaining today: ($angelBanish / $angelBanishMax)",
+"es": "You are pure. Unlocks the \"banish\" action a number of times per day based on your angelicness, dealing heavy damage to a tentacle. Its strength is greatly increased while at maximum purity. Uses remaining today: ($angelBanish / $angelBanishMax)",
+"falta": 35
+},
+{
+"p": "Traits",
+"en": "Your headbutts are vicious. Headbutts are twice as powerful and no longer hurt you.",
+"es": "Your headbutts are vicious. Headbutts are twice as powerful and no longer hurt you.",
+"falta": 14
+},
+{
+"p": "Traits",
+"en": "Can glide from high locations. Can fly where the wind is willing.",
+"es": "Can glide from high locations. Can fly where the wind is willing.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "You're flattered that so many people want to spend time with you. This trait will disappear should you run out of innocence, and any trauma you've accumulated will be applied. Being attacked and low control will reduce innocence.",
+"es": "You're flattered that so many people want to spend time with you. This trait will disappear should you run out of innocence, and any trauma you've accumulated will be applied. Being attacked and low control will reduce innocence.",
+"falta": 38
+},
+{
+"p": "Traits",
+"en": "Provides a small resistance to most sources of pain. Those sources increase arousal instead.",
+"es": "Provides a small resistance to most sources of pain. Those sources increase arousal instead.",
+"falta": 14
+},
+{
+"p": "Traits",
+"en": "Provides resistance to most sources of pain. Those sources increase arousal instead.",
+"es": "Provides resistance to most sources of pain. Those sources increase arousal instead.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "Provides strong resistance to most sources of pain. Those sources increase arousal instead.",
+"es": "Provides strong resistance to most sources of pain. Those sources increase arousal instead.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "Provides incredible resistance to most sources of pain. Those sources increase arousal instead.",
+"es": "Provides incredible resistance to most sources of pain. Those sources increase arousal instead.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "Your defiant acts are far more dangerous. Inflicting pain increases arousal.",
+"es": "Your defiant acts are far more dangerous. Inflicting pain increases arousal.",
+"falta": 11
+},
+{
+"p": "Traits",
+"en": "Looking in a mirror lowers awareness and trauma once a day. Only active at low awareness.",
+"es": "Looking in a mirror lowers awareness and trauma once a day. Only active at low awareness.",
+"falta": 16
+},
+{
+"p": "Traits",
+"en": "Lower allure in the forest at night.",
+"es": "Lower allure in the forest at night.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "A hair growth formula has been applied, to encourage faster hair growth. ${_pills[\"Hair Growth Formula\"].doseTaken} day${_pills[\"Hair Growth Formula\"].doseTaken is 1 ? \"\" : \"s\"} remaining.",
+"es": "A hair growth formula has been applied, to encourage faster hair growth. ${_pills[\"Hair Growth Formula\"].doseTaken} day${_pills[\"Hair Growth Formula\"].doseTaken is 1 ? \"\" : \"s\"} remaining.",
+"falta": 24
+},
+{
+"p": "Traits",
+"en": "You have ${_pills[\"fertility booster\"].doseTaken gte 2 ? \"overdosed on pills\" : \"taken a pill\"} that ",
+"es": "You have ${_pills[\"fertility booster\"].doseTaken gte 2 ? \"overdosed on pills\" : \"taken a pill\"} that ",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "You have ${_pills[\"contraceptive\"].doseTaken gte 2 ? \"overdosed on pills\" : \"taken a pill\"} that ",
+"es": "You have ${_pills[\"contraceptive\"].doseTaken gte 2 ? \"overdosed on pills\" : \"taken a pill\"} that ",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "You have ${_pills[\"penis growth\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} pills that ",
+"es": "You have ${_pills[\"penis growth\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} pills that ",
+"falta": 11
+},
+{
+"p": "Traits",
+"en": "You have ${_pills[\"penis reduction\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} pills that ",
+"es": "You have ${_pills[\"penis reduction\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} pills that ",
+"falta": 11
+},
+{
+"p": "Traits",
+"en": "You have taken a pill that prevents the re-sizing of your breasts.",
+"es": "You have taken a pill that prevents the re-sizing of your breasts.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "You have ${_pills and _pills[\"breast growth\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the growth of your breasts.",
+"es": "You have ${_pills y _pills[\"breast growth\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the growth of your breasts.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "You have ${_pills and _pills[\"breast reduction\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the shrinking of your breasts.",
+"es": "You have ${_pills y _pills[\"breast reduction\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the shrinking of your breasts.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "You have taken a pill that prevents the re-sizing of your bottom.",
+"es": "You have taken a pill that prevents the re-sizing of your bottom.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "You have ${_pills and _pills[\"bottom growth\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the growth of your bottom.",
+"es": "You have ${_pills y _pills[\"bottom growth\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the growth of your bottom.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "You have ${_pills and _pills[\"bottom reduction\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the shrinking of your bottom.",
+"es": "You have ${_pills y _pills[\"bottom reduction\"].doseTaken gte 2 ? \"overdosed on\" : \"taken\"} a pill that encourages the shrinking of your bottom.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "The number of orgasms you have had has left a lasting physiological effect. Climaxing is more difficult but pleasurable orgasms relieve more stress and painful orgasms no longer increase stress.",
+"es": "The number of orgasms you have had has left a lasting physiological effect. Climaxing is more difficult but pleasurable orgasms relieve more stress and painful orgasms no longer increase stress.",
+"falta": 30
+},
+{
+"p": "Traits",
+"en": "You've come to love the feeling of lack of oxygen. Getting choked makes sex more pleasurable.",
+"es": "You've come to love the feeling of lack of oxygen. Getting choked makes sex more pleasurable.",
+"falta": 16
+},
+{
+"p": "Traits",
+"en": "You've become accustomed to the scent of ejaculate and can take advantage of its calming effect. Your stress is reduced hourly depending on how much slime and semen covers you.",
+"es": "You've become accustomed to the scent of ejaculate and can take advantage of its calming effect. Your stress is reduced hourly depending on how much slime and semen covers you.",
+"falta": 30
+},
+{
+"p": "Traits",
+"en": "You've learned to better cope with psychological trauma. Being molested no longer removes your sense of control (rape still does).",
+"es": "You've learned to better cope with psychological trauma. Being molested no longer removes your sense of control (rape still does).",
+"falta": 20
+},
+{
+"p": "Traits",
+"en": "You've been raped so much that you've learned how to cope. Trauma increases more slowly.",
+"es": "You've been raped so much that you've learned how to cope. Trauma increases more slowly.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "Many tentacles have had their way with your body. Trauma increases more slowly when attacked by tentacles.",
+"es": "Many tentacles have had their way with your body. Trauma increases more slowly when attacked by tentacles.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "You've found your way into the belly of many a creature. They'll have a harder time swallowing you as they savour your taste.",
+"es": "You've found your way into the belly of many a creature. They'll have a harder time swallowing you as they savour your taste.",
+"falta": 23
+},
+{
+"p": "Traits",
+"en": "You take full advantage of the nutrition in fresh breast milk. Drinking it invigorates your body, improving physique.",
+"es": "You take full advantage of the nutrition in fresh breast milk. Drinking it invigorates your body, improving physique.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "Pain is slightly easier to cope with.",
+"es": "Pain is slightly easier to cope with.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "Pain is moderately easier to cope with.",
+"es": "Pain is moderately easier to cope with.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "Pain is easier to cope with.",
+"es": "Pain is easier to cope with.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "Pain is much easier to cope with.",
+"es": "Pain is much easier to cope with.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "You make 25% more from tips and negotiated fees.",
+"es": "You make 25% more from tips and negotiated fees.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You make 50% more from tips and negotiated fees.",
+"es": "You make 50% more from tips and negotiated fees.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You make 75% more from tips and negotiated fees.",
+"es": "You make 75% more from tips and negotiated fees.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You make 100% more from tips and negotiated fees.",
+"es": "You make 100% more from tips and negotiated fees.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are twice as effective.",
+"es": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are twice as effective.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are three times as effective.",
+"es": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are three times as effective.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are four times as effective.",
+"es": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are four times as effective.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are five times as effective.",
+"es": "Speech actions (plead, moan, demand, apologise, mock, tease, ask to be more rough) are five times as effective.",
+"falta": 18
+},
+{
+"p": "Traits",
+"en": "You know there are secret paths around town.",
+"es": "You know there are secret paths around town.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You know of a few secret paths around town.",
+"es": "You know of a few secret paths around town.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "You know of several secret paths around town.",
+"es": "You know of several secret paths around town.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You know of many secret paths around town.",
+"es": "You know of many secret paths around town.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "Your performance at school has improved your self-esteem, slightly increasing your daily trauma decay.",
+"es": "Your performance at school has improved your self-esteem, slightly increasing your daily trauma decay.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "Your performance at school has improved your self-esteem, moderately increasing your daily trauma decay.",
+"es": "Your performance at school has improved your self-esteem, moderately increasing your daily trauma decay.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "Your performance at school has improved your self-esteem, increasing your daily trauma decay.",
+"es": "Your performance at school has improved your self-esteem, increasing your daily trauma decay.",
+"falta": 14
+},
+{
+"p": "Traits",
+"en": "Your performance at school has improved your self-esteem, greatly increasing your daily trauma decay.",
+"es": "Your performance at school has improved your self-esteem, greatly increasing your daily trauma decay.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "You have been publicly recognised for your detailed and informative science project.",
+"es": "You have been publicly recognised for your detailed and informative science project.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "You have been publicly recognised for your insightful solution to such a challenging mathematics problem.",
+"es": "You have been publicly recognised for your insightful solution to such a challenging mathematics problem.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "Your star performance during the student stage play elevated the production to great heights and much acclaim.",
+"es": "Your star performance during the student stage play elevated the production to great heights and much acclaim.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "You've learned techniques lost to the past. An extension of your body, your arm and whip move as one.",
+"es": "You've learned techniques lost to the past. An extension of your body, your arm and whip move as one.",
+"falta": 19
+},
+{
+"p": "Traits",
+"en": "You can understand and speak the tongue of the islanders.",
+"es": "You can understand and speak the tongue of the islanders.",
+"falta": 10
+},
+{
+"p": "Traits",
+"en": "Cheating on exams is twice as effective.",
+"es": "Cheating on exams is twice as effective.",
+"falta": 7
+},
+{
+"p": "Traits",
+"en": "You know your way around a barn. Your physique is easier to maintain.",
+"es": "You know your way around a barn. Your physique is easier to maintain.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "You know how to react when stuck in the stuff.",
+"es": "You know how to react when stuck in the stuff.",
+"falta": 10
+},
+{
+"p": "Traits",
+"en": "There's something wrong with you, and people can tell.",
+"es": "There's something wrong with you, and people can tell.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Robin is dependent on you. You need to be strong. Increases daily trauma decay.",
+"es": "Robin is dependent on you. You need to be strong. Increases daily trauma decay.",
+"falta": 14
+},
+{
+"p": "Traits",
+"en": "It must be lonely living on your own in the woods.",
+"es": "It must be lonely living on your own in the woods.",
+"falta": 11
+},
+{
+"p": "Traits",
+"en": "Doctor Harper told you to do something, but it's a bit hazy.",
+"es": "Doctor Harper told you to do something, but it's a bit hazy.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "Doctor Harper told you to do something, but you have trouble remembering what.",
+"es": "Doctor Harper told you to do something, but you have trouble remembering what.",
+"falta": 13
+},
+{
+"p": "Traits",
+"en": "Doctor Harper told you to do something, but you can't remember what.",
+"es": "Doctor Harper told you to do something, but you can't remember what.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "Doctor Harper told you to do something, but your mind is blank.",
+"es": "Doctor Harper told you to do something, but your mind is blank.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "Doctor Harper told you to do something, but you can't remember anything at all.",
+"es": "Doctor Harper told you to do something, but you can't remember anything at all.",
+"falta": 14
+},
+{
+"p": "Traits",
+"en": "May beg for rougher treatment instead of screaming.",
+"es": "May beg for rougher treatment instead of screaming.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "Will sometimes beg for rougher treatment instead of screaming.",
+"es": "Will sometimes beg for rougher treatment instead of screaming.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will usually beg for rougher treatment instead of screaming.",
+"es": "Will usually beg for rougher treatment instead of screaming.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will often beg for rougher treatment instead of screaming.",
+"es": "Will often beg for rougher treatment instead of screaming.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will beg for rougher treatment instead of screaming.",
+"es": "Will beg for rougher treatment instead of screaming.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "May flaunt your body parts instead of covering them.",
+"es": "May flaunt your body parts instead of covering them.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will sometimes flaunt your body parts instead of covering them.",
+"es": "Will sometimes flaunt your body parts instead of covering them.",
+"falta": 10
+},
+{
+"p": "Traits",
+"en": "Will usually flaunt your body parts instead of covering them.",
+"es": "Will usually flaunt your body parts instead of covering them.",
+"falta": 10
+},
+{
+"p": "Traits",
+"en": "Will often flaunt your body parts instead of covering them.",
+"es": "Will often flaunt your body parts instead of covering them.",
+"falta": 10
+},
+{
+"p": "Traits",
+"en": "Will flaunt your body parts instead of covering them.",
+"es": "Will flaunt your body parts instead of covering them.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "May provoke beasts at the start of encounters.",
+"es": "May provoke beasts at the start of encounters.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "Will sometimes provoke beasts at the start of encounters.",
+"es": "Will sometimes provoke beasts at the start of encounters.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will usually provoke beasts at the start of encounters.",
+"es": "Will usually provoke beasts at the start of encounters.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will often provoke beasts at the start of encounters.",
+"es": "Will often provoke beasts at the start of encounters.",
+"falta": 9
+},
+{
+"p": "Traits",
+"en": "Will provoke beasts at the start of encounters.",
+"es": "Will provoke beasts at the start of encounters.",
+"falta": 8
+},
+{
+"p": "Traits",
+"en": "You find your mind wandering to the forest every now and then. Gwylan's requests feel strangely compelling.",
+"es": "You find your mind wandering to the forest every now and then. Gwylan's requests feel strangely compelling.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "Gwylan's presence makes you feel safe. Sus requests are hard to resist. Beneficial hypnosis traits last longer.",
+"es": "Gwylan's presence makes you feel safe. Sus requests are hard to resist. Beneficial hypnosis traits last longer.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "You are at peace with your inner self. Hiding transformation parts no longer inflicts trauma.",
+"es": "You are at peace with your inner self. Hiding transformation parts no longer inflicts trauma.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "Your thoughts are solitary and tranquil. Ear slimes are temporarily silenced.",
+"es": "Your thoughts are solitary and tranquil. Ear slimes are temporarily silenced.",
+"falta": 11
+},
+{
+"p": "Traits",
+"en": "Sleep is more restful when traumatised, and the 'insomnia' trait is suppressed, if present.",
+"es": "Sleep is more restful when traumatised, and the 'insomnia' trait is suppressed, if present.",
+"falta": 14
+},
+{
+"p": "Traits",
+"en": "You're proud of your small penis.",
+"es": "You're proud of your small penis.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You're proud of becoming a tomgirl.",
+"es": "You're proud of becoming a tomgirl.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You're proud of your enormous penis.",
+"es": "You're proud of your enormous penis.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You're proud of your flat chest.",
+"es": "You're proud of your flat chest.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You're proud of your small breasts.",
+"es": "You're proud of your small breasts.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You're proud of your huge breasts.",
+"es": "You're proud of your huge breasts.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "You're proud of your large belly.",
+"es": "You're proud of your large belly.",
+"falta": 6
+},
+{
+"p": "Traits",
+"en": "An invisible wound hangs over your heart. Trauma and awareness increase over time. Purity decreases over time.",
+"es": "An invisible wound hangs over your heart. Trauma and awareness increase over time. Purity decreases over time.",
+"falta": 17
+},
+{
+"p": "Traits",
+"en": "A crackling wound surrounds your heart. You're harder to notice, and to recognise as human.",
+"es": "A crackling wound surrounds your heart. You're harder to notice, and to recognise as human.",
+"falta": 15
+},
+{
+"p": "Traits",
+"en": "A hole threatens to swallow your black heart. Something seeks to escape.",
+"es": "A hole threatens to swallow your black heart. Something seeks to escape.",
+"falta": 12
+},
+{
+"p": "Traits",
+"en": "A rupture severs your black, unbeating heart. Damnation is imminent.",
+"es": "A rupture severs your black, unbeating heart. Damnation is imminent.",
+"falta": 10
+},
+{
+"p": "Pregnancy ultrasound 2",
+"en": "Your baby is healthy,",
+"es": "Your baby is healthy,",
+"falta": 4
+},
+{
+"p": "Pregnancy ultrasound 2",
+"en": "There's responsiveness, with plenty of activity. There's ample fluid as well, so it should be a normal pregnancy.",
+"es": "There's responsiveness, with plenty of activity. There's ample fluid as well, so it should be a normal pregnancy.",
+"falta": 18
+},
+{
+"p": "Pregnancy ultrasound 2",
+"en": "Can you see the toes?",
+"es": "Can you see the toes?",
+"falta": 5
+},
+{
+"p": "Pregnancy ultrasound 2",
+"en": "Your child is growing well,",
+"es": "Your child is growing well,",
+"falta": 5
+},
+{
+"p": "Pregnancy ultrasound 2",
+"en": "Make sure to take healthy choices right now. The baby's growth depends entirely on your body, and taking care of it will assure a healthy development. It's especially important that you take care with such an unusual pregnancy.",
+"es": "Make sure to take healthy choices right now. The baby's growth depends entirely on your body, and taking care of it will assure a healthy development. It's especially important that you take care with such an unusual pregnancy.",
+"falta": 38
+},
+{
+"p": "Widgets Text",
+"en": "Do you want to be raped that badly, <<girl>>?",
+"es": "¿Quieres ser violada tan mal como eso, <<girl>>?",
+"falta": 0
+},
+{
+"p": "Widgets Text",
+"en": "Turn around and make it clap, <<girl>>.",
+"es": "Gírate y haz que se aplaudan. <<girl>>.",
+"falta": 0
+},
+{
+"p": "Passout Beach Hypothermia Robin End",
+"en": "I... I need to get back to it. Stay dry and warm. I'll see you soon, right?",
+"es": "I... I need to get back to it. Stay dry and warm. I'll see you soon, right?",
+"falta": 17
+},
+{
+"p": "Asylum Socialise",
+"en": "That young doctor smelled like cow manure the other afternoon,",
+"es": "That young doctor smelled like cow manure the other afternoon,",
+"falta": 10
+},
+{
+"p": "Eden Caged",
+"en": "ll need to wait until Eden",
+"es": "ll need to wait until Eden",
+"falta": 6
+},
+{
+"p": "Forest Gwylan Ritual Forced",
+"en": "t know when <<he>> started swinging a small red pendant in front of you. It",
+"es": "t know when <<he>> started swinging a small red pendant in front of you. It",
+"falta": 14
+},
+{
+"p": "Gwylan Chastity Removal Gold 5",
+"en": "You're not going anywhere, <<pcpetname ",
+"es": "You're not going anywhere, <<pcpetname ",
+"falta": 4
+},
+{
+"p": "Gwylan Forest Journey 3",
+"en": "Foxes it is.",
+"es": "Foxes it is.",
+"falta": 3
+},
+{
+"p": "Forest Shop Sex Toys Intro 2",
+"en": "You're welcome to purchase them, if you like,",
+"es": "You're welcome to purchase them, if you like,",
+"falta": 8
+},
+{
+"p": "Forest Shop Sex Toys Intro 2",
+"en": "The shop showed them to you for a reason, after all.<<if $adultshopunlocked>> Sirris runs a good business, but it's a wide world of adult merchandise, and I'm sure there's holes in <<nnpc_his ",
+"es": "The shop showed them to you for a reason, after all.<<if $adultshopunlocked>> Sirris tiene un buen negocio, pero es un mundo amplio de mercancía para adultos, y estoy seguro de que hay huecos en <<nnpc_his ",
+"falta": 11
+},
+{
+"p": "Widgets Wraith",
+"en": "The light will consume you, slowly, painfully.",
+"es": "The light will consume you, slowly, painfully.",
+"falta": 7
+},
+{
+"p": "Widgets Wraith",
+"en": "We're glad to see you again. We missed you, you know.",
+"es": "We're glad to see you again. We missed you, you know.",
+"falta": 11
+},
+{
+"p": "Widgets Wraith",
+"en": "Do you remember? Of course you do. Of course you don't.",
+"es": "Do you remember? Of course you do. Of course you don't.",
+"falta": 11
+},
+{
+"p": "Widgets Wraith",
+"en": "What a terrible song, and you're not the one playing it.",
+"es": "What a terrible song, and you're not the one playing it.",
+"falta": 11
+},
+{
+"p": "Widgets Wraith",
+"en": "The pure and the corrupt are at ends, but the end itself remains the same.",
+"es": "The pure and the corrupt are at ends, but the end itself remains the same.",
+"falta": 15
+},
+{
+"p": "Widgets Wraith",
+"en": "Bereft of name. Bereft of hope.",
+"es": "Bereft of name. Bereft of hope.",
+"falta": 6
+},
+{
+"p": "Widgets Wraith",
+"en": "Love will grind hearts of stone to dust.",
+"es": "Love will grind hearts of stone to dust.",
+"falta": 8
+},
+{
+"p": "Widgets Wraith",
+"en": "The chains tighten as the tide rolls in.",
+"es": "The chains tighten as the tide rolls in.",
+"falta": 8
+},
+{
+"p": "Widgets Wraith",
+"en": "You're so afraid to say you love <<phim>>. You may never get the chance.",
+"es": "You're so afraid to say you love <<phim>>. You may never get the chance.",
+"falta": 13
+},
+{
+"p": "Widgets Wraith",
+"en": "Again. And again. And again. And again. And again. And again. And again. And again. And...",
+"es": "Again. And again. And again. And again. And again. And again. And again. And again. And...",
+"falta": 16
+},
+{
+"p": "Widgets Wraith",
+"en": "Your balance is imperfect.",
+"es": "Your balance is imperfect.",
+"falta": 4
+},
+{
+"p": "Widgets Wraith",
+"en": "<<He>> barely manages to speak. \\\"If... if you... I'm going to...\\\"",
+"es": "<<He>> barely manages to speak. \\\"If... if you... I'm going to...\\\"",
+"falta": 10
+},
+{
+"p": "Widgets Wraith",
+"en": "<<He>> laughs. \\\"I love it when you're rough!\\\"",
+"es": "<<He>> laughs. \\\"I love it when you're rough!\\\"",
+"falta": 7
+},
+{
+"p": "Widgets Wraith",
+"en": "<<He>> lets out a clearly fake yawn. \\\"Already bored of the foreplay.\\\"",
+"es": "<<He>> lets out a clearly fake yawn. \\\"Already bored of the foreplay.\\\"",
+"falta": 11
+},
+{
+"p": "Widgets Wraith",
+"en": "<<He>> speaks. \\\"Just relax, and let me take care of this.\\\"",
+"es": "<<He>> speaks. \\\"Just relax, and let me take care of this.\\\"",
+"falta": 10
+},
+{
+"p": "Widgets Wraith",
+"en": "<<He>> freezes. \\\"Wh... who? Who is it?!\\\"",
+"es": "<<He>> freezes. \\\"Wh... who? Who is it?!\\\"",
+"falta": 6
+},
+{
+"p": "Widgets Wraith",
+"en": "And you are wedded to calamity.",
+"es": "And you are wedded to calamity.",
+"falta": 6
+},
+{
+"p": "Widgets Wraith",
+"en": "You think you can trust <<nnpc_him \\\"Sydney\\\">>. That's hilarious, but no one's laughing.",
+"es": "You think you can trust <<nnpc_him \\\"Sydney\\\">>. That's hilarious, but no one's laughing.",
+"falta": 5
+},
+{
+"p": "Widgets Wraith",
+"en": "Close your eyes and sleep, and only then will you truly see. I learned that from <<nnpc_him \\\"Sydney\\\">>.",
+"es": "Close your eyes and sleep, and only then will you truly see. I learned that from <<nnpc_him \\\"Sydney\\\">>.",
+"falta": 16
+},
+{
+"p": "Widgets Wraith",
+"en": "The Elk fancies itself the predator.",
+"es": "The Elk fancies itself the predator.",
+"falta": 6
+},
+{
+"p": "Widgets Wraith",
+"en": "All the world's to defile.",
+"es": "All the world's to defile.",
+"falta": 5
+},
+{
+"p": "Widgets Wraith",
+"en": "The fox feeds the elk willingly.",
+"es": "The fox feeds the elk willingly.",
+"falta": 6
+},
+{
+"p": "Widgets Wraith",
+"en": "You won't rise with <<nnpc_him 'Avery'>> in rapture. You will be left behind.",
+"es": "You won't rise with <<nnpc_him 'Avery'>> in rapture. You will be left behind.",
+"falta": 11
+},
+{
+"p": "Widgets Wraith",
+"en": "You understand. To succumb to the weight of the world is the only justice.",
+"es": "You understand. To succumb to the weight of the world is the only justice.",
+"falta": 14
+},
+{
+"p": "Wolf Cave Bear Fight",
+"en": "<span class=\"red\">The <<wolf_cave_plural>> aren\\'t willing to join the fray.</span>",
+"es": "<span class=\"red\">Los <<wolf_cave_plural>> aren\\'t willing to join the fray.</span>",
+"falta": 7
+},
+{
+"p": "Bird Tower Sing",
+"en": "<<bHe>> gives you an encouraging nudge as you sing.",
+"es": "<<bHe>> te da un empujón alentador mientras cantas.",
+"falta": 0
+},
+{
+"p": "Bird Tower Build Nest 2",
+"en": "C-can we make it softer? It's kind of... rough,",
+"es": "C-can we make it softer? It's kind of... rough,",
+"falta": 10
+},
+{
+"p": "Bird Tower Forcefeed Refuse",
+"en": ". <<bHe>> can't reach you this far in, but that doesn't give you much comfort when you see the deep grooves <<bhis>> talons leave in the stone.",
+"es": ". <<bHe>> no puede alcanzarte tan lejos, pero eso no te da mucha comodidad cuando ves los surcos profundos <<bhis>> las garras se quedan en la piedra.",
+"falta": 0
+},
+{
+"p": "Farm Guard Sex Finish",
+"en": "It was <<pher>> idea,",
+"es": "Fue <<pher>> idea,",
+"falta": 0
+},
+{
+"p": "Alex Gifts",
+"en": "I hope it's really hot.",
+"es": "I hope it's really hot.",
+"falta": 5
+},
+{
+"p": "Farm Woodland Pigs Reward Finish",
+"en": "Ask to stop",
+"es": "Pedir parar",
+"falta": 0
+},
+{
+"p": "Livestock Job Harper 2 Obey 2",
+"en": "You might be wondering,",
+"es": "You might be wondering,",
+"falta": 4
+},
+{
+"p": "Livestock Job Harper 2 Obey 2",
+"en": "If all the livestock here are blessed with both male and female genitalia. They are not. This specimen is unique.",
+"es": "If all the livestock here are blessed with both male and female genitalia. They are not. This specimen is unique.",
+"falta": 20
+},
+{
+"p": "Adult Shop Widgets",
+"en": "\\\"Hey baby, care to show us how to use this device?\\\"",
+"es": "\\\"Hey baby, care to show us how to use this device?\\\"",
+"falta": 11
+},
+{
+"p": "Park Pumpkin Competition 3",
+"en": "That's the most beautiful pumpkin I've ever seen,",
+"es": "That's the most beautiful pumpkin I've ever seen,",
+"falta": 8
+},
+{
+"p": "Park Pumpkin Competition 3",
+"en": "You're sure to win.",
+"es": "You're sure to win.",
+"falta": 4
+},
+{
+"p": "Balloon Partner",
+"en": "<<print Time.season is ",
+"es": "<<print Time.season is ",
+"falta": 0
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "I know it's not your fault,",
+"es": "I know it's not your fault,",
+"falta": 6
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "Thank you for trying, but <<print C.npc.Robin.dom gte 50 ? ",
+"es": "Thank you for trying, but <<print C.npc.Robin.dom gte 50 ? ",
+"falta": 5
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "I just wanted to help.",
+"es": "I just wanted to help.",
+"falta": 5
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "If you wanted to help me, you should have told <<person1>><<him>> to send people to me for drinks, not to sell <<his>> own.",
+"es": "If you wanted to help me, you should have told <<person1>><<him>> para enviarme gente a tomar bebidas, no para vender <<his>> propio.",
+"falta": 10
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "You're right, I shouldn't have done that. I thought maybe...",
+"es": "You're right, I shouldn't have done that. I thought maybe...",
+"falta": 10
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "I didn't mean to hurt you.",
+"es": "I didn't mean to hurt you.",
+"falta": 6
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "Thank you for wanting to help.",
+"es": "Thank you for wanting to help.",
+"falta": 6
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "so you don't have to keep supporting me...",
+"es": "so you don't have to keep supporting me...",
+"falta": 8
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "You can't even tell me why?",
+"es": "You can't even tell me why?",
+"falta": 6
+},
+{
+"p": "Balloon Robin Check-In 2",
+"en": "I just... want to be alone right now.",
+"es": "I just... want to be alone right now.",
+"falta": 8
+},
+{
+"p": "Widgets Beach",
+"en": "\\\"I-is it okay if I use this tape to measure your <<personpenis>>?\\\" you ask.",
+"es": "\\\"I-is it okay if I use this tape to measure your <<personpenis>>?\\\" you ask.",
+"falta": 14
+},
+{
+"p": "Widgets Beach",
+"en": "\\\"I'm gonna measure your <<personpenis>>,\\\" you say.",
+"es": "\\\"I'm gonna measure your <<personpenis>>,\\\" you say.",
+"falta": 6
+},
+{
+"p": "Widgets Beach",
+"en": "\\\"Would you be willing to let me measure your <<personpenis>>? I'm doing a science project.\\\"",
+"es": "\\\"Would you be willing to let me measure your <<personpenis>>? I'm doing a science project.\\\"",
+"falta": 14
+},
+{
+"p": "Widgets Beach",
+"en": "How romantic. If I lived here, I'd come to look at this sight every time.",
+"es": "How romantic. If I lived here, I'd come to look at this sight every time.",
+"falta": 15
+},
+{
+"p": "Widgets Beach",
+"en": "You'd probably get sick of it rather quickly.",
+"es": "You'd probably get sick of it rather quickly.",
+"falta": 8
+},
+{
+"p": "Widgets Beach",
+"en": "Do you have any romantic bone in your body?",
+"es": "Do you have any romantic bone in your body?",
+"falta": 9
+},
+{
+"p": "Widgets Beach",
+"en": "Oh, what the hell is that-",
+"es": "Oh, what the hell is that-",
+"falta": 6
+},
+{
+"p": "Bus Thug Inspection Hide Rape Finish",
+"en": "That was great. Too bad my stop's coming up. Hopefully I'll see you again.",
+"es": "That was great. Too bad my stop's coming up. Hopefully I'll see you again.",
+"falta": 14
+},
+{
+"p": "Elk Compound Flirt",
+"en": "D-don't joke around like that. You're in big trouble.",
+"es": "D-don't joke around like that. You're in big trouble.",
+"falta": 10
+},
+{
+"p": "Widgets Rent",
+"en": "Looks like you had some difficulties returning,",
+"es": "Looks like you had some difficulties returning,",
+"falta": 7
+},
+{
+"p": "Widgets Rent",
+"en": "A good tool to keep a brat in check,",
+"es": "A good tool to keep a brat in check,",
+"falta": 9
+},
+{
+"p": "Widgets Rent",
+"en": "but it's not needed anymore.",
+"es": "but it's not needed anymore.",
+"falta": 5
+},
+{
+"p": "Orphanage Ward Halloween Enter",
+"en": "<<He>> almost ate one of the decorations! That cobweb would definitely have made <<him>> sick. I'm glad I was able to stop <<him>>!",
+"es": "<<He>> ¡Casi se comió una de las decoraciones! Esa telaraña definitivamente habría hecho <<him>> enfermo. Me alegro de haber podido parar <<him>>!",
+"falta": 0
+},
+{
+"p": "Island Explore",
+"en": "No island home was set when checked in ${$passage}. Please report this to Vrelnir.",
+"es": "No island home was set when checked in ${$passage}. Please report this to Vrelnir.",
+"falta": 13
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A jewellery case. People around here used to keep their valuables in ornate boxes, sculpted of the finest ivory and hewn from wood found right outside town. I'd imagine they don't look like anything you'd find today. If you had paid attention in my class, you might know what to look for.\"",
+"es": "«Un joyero. La gente de aquí guardaba sus objetos valiosos en cajas ornamentadas, talladas en el mejor marfil y madera de las afueras. Imagino que no se parecen a los objetos actuales. Si hubieras prestado atención en mi clase, sabrías qué buscar.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A simple silver band. Silver was common in jewellery like this. Hardy enough to outlive its owner, so it was often buried with them. Silver is even known to hold up well underwater, compared to most other metals.\"",
+"es": "«Un aro de plata sencillo. La plata era habitual en estas joyas. Resistía más que su propietario, por lo que solían enterrarla con él. Incluso se conserva bien bajo el agua, comparada con otros metales.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A gold necklace. This would be quite the rare find. Usually worn by people of a higher class. Did you know that Gold never rusts? You could keep it submerged until the end of time.\"",
+"es": "«Un collar de oro. Sería un hallazgo muy raro. Solían llevarlo personas de clase alta. ¿Sabías que el oro nunca se oxida? Podrías dejarlo sumergido hasta el fin de los tiempos.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An ivory necklace. I'm not certain that this one exists, there's an old poem mentioning something like it. 'Great beast's tusks, carved anew. Starlight sapphire, midnight blue. Cut to perfection, lustre and hue. Immaculate vanity, known by the few. Locked away forever, the writhing ensue. Locked away forever, in lake creature's slew. Cast away forever, the waves to chew. Cast away forever, to be found by...' You. You would most likely find something like this surrounded by lesser jewellery. Good luck.\"",
+"es": "«Un collar de marfil. No estoy seguro de si existe; hay un viejo poema que menciona algo así: \"Colmillos de gran bestia, tallados de nuevo. Zafiro de luz estelar, azul de medianoche. Cortado con perfección, brillo y color. Vanidad inmaculada, conocida por pocos. Encerrado para siempre, empiezan las contorsiones. Encerrado para siempre, en la guarida lacustre. Desechado para siempre, roído por las olas. Desechado para siempre, para que lo encuentre...\" Tú. Lo más probable es que lo encuentres rodeado de joyas menores. Buena suerte.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"I received a call about the object meant for this one,\" Winter says while gesturing at an empty pedestal. \"A small pinkish crystal with an engraving. How unusual.\"<br><br><<He>> turns away. \"Whoever called about it mentioned losing something down a drainage pipe.\"",
+"es": "\"Recibí una llamada sobre el objeto destinado a esto,\" dice Winter mientras gesticula hacia un pedestal vacío. \"Un pequeño cristal rosado con un grabado. Qué inusual.\"<br><br><<He>> se aleja. \"Quienquiera que llamó al respecto mencionó haber perdido algo por una tubería de drenaje.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"I received a call about the object meant for this one, a small pinkish crystal with an engraving. How unusual. Whoever called about it mentioned losing something down a drainage pipe.\"",
+"es": "\"Recibí una llamada sobre el objeto destinado a este lugar: un pequeño cristal rosado con un grabado. Qué extraño. Quien llamó mencionó haber perdido algo por una tubería de desagüe.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"Old clockwork of some sort, you'd be surprised how valuable a simple wristwatch could be. Sometimes they were even locked in specialised safe boxes with a matching timer.\"",
+"es": "\"Algún mecanismo de relojería antiguo. Te sorprendería lo valioso que puede ser un simple reloj de pulsera. A veces los encerraban en cajas fuertes especiales con un temporizador sincronizado.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A humble candle, turned into a symbol of power for a house of nobles. With how many were made, there must be some still around. The old sewers are the most likely place to find one.\"",
+"es": "«Una humilde vela convertida en símbolo de poder de una casa noble. Fabricaron tantos que aún deben quedar algunos. Las antiguas alcantarillas son el lugar más probable.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An arrowhead. A very common find, little more than a curiosity, but having one to display would be valued nonetheless. They're strewn about everywhere just outside of town.\"",
+"es": "«Una punta de flecha. Un hallazgo habitual, poco más que una curiosidad, aunque se agradecería tener una expuesta. Hay muchas por las afueras de la ciudad.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"Someone from the same class as you reported this one to me, they spun a tale of a verdant gemstone with shifting patterns that made them feel unnaturally calm. If it is indeed real, there's a decent reward for bringing it to me. They used to mine gems like this deep in the forest.\"",
+"es": "«Alguien de tu clase me habló de esto: una gema verde con patrones cambiantes que le producía una calma antinatural. Si existe, habrá una buena recompensa por traerla. Antes extraían gemas así en lo profundo del bosque.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"I'm at a loss,\" Winter says while gesturing at an empty pedestal. \"For a brooch made from sterling silver. Something like this should be more common. The design was popular just a few decades ago.\"<br><br><<He>> turns away. \"It's likely hidden away in a loft somewhere. Someone with a rebellious streak is bound to find one digging through their parents' old belongings eventually.\"",
+"es": "\"Estoy perdido\", dice Winter mientras gesticula hacia un pedestal vacío. \"Para un broche hecho de plata de ley. Algo como esto debería ser más común. El diseño era popular hace apenas unas décadas.\"<br><br><<He>> se aleja. \"Es probable que esté escondido en un desván en algún lugar. Alguien con una racha rebelde está obligado a encontrar uno cavando a través de las viejas pertenencias de sus padres eventualmente.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A brooch made from sterling silver. Something like this should be more common. The design was popular just a few decades ago. It's likely hidden away in a loft somewhere. Someone with a rebellious streak is bound to find one digging through their parents' old belongings eventually.\"",
+"es": "«Un broche de plata de ley. Debería ser más común; el diseño era popular hace unas décadas. Seguramente está en algún desván. Alguien rebelde acabará encontrando uno entre las pertenencias antiguas de sus padres.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"Such a shame,\" Winter says while gesturing at an empty pedestal. \"For a simple drinking cup. These were common barely a century ago. No one thinks to keep them around.\"<br><br><<He>> turns away. \"Most people toss them away like common rubbish.\"",
+"es": "\"Qué lástima\", dice Winter mientras señala un pedestal vacío. \"Para una simple copa de beber. Eran comunes hace apenas un siglo. Nadie piensa en conservarlos.\"<br><br><<He>> se aleja. \"La mayoría de la gente los tira como basura común.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For an incense burner used in religious ceremonies,\" Winter says while gesturing at an empty pedestal. \"The temple still has some lying around. Don't think you can just take one, though.\"<br><br><<He>> turns away. \"They threw away a batch of these not too long ago. I suspect they burn through after too much use.\"",
+"es": "\"Para un quemador de incienso utilizado en ceremonias religiosas\", dice Winter mientras gesticula hacia un pedestal vacío. \"El templo todavía tiene algunos por ahí. Sin embargo, no pienses que puedes simplemente tomar uno.\"<br><br><<He>> se aleja. \"Tiraron un lote de estos no hace mucho tiempo. Sospecho que se queman después de un uso excesivo.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An incense burner used in religious ceremonies, the temple still has some lying around. Don't think you can just take one, though. They threw away a batch of these not too long ago. I suspect they burn through after too much use.\"",
+"es": "«Un incensario de ceremonias religiosas. En el templo aún tienen algunos. Pero no creas que puedes tomar uno. Tiraron un lote hace poco; sospecho que el uso excesivo los quema.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An exotic statuette, cast in brass. These particular ones were never produced here, truly ancient. It might have spiritual significance to whoever brought it here. I'm sure you could find something like this if you dug through enough religious areas.\"",
+"es": "«Una estatuilla exótica fundida en latón. Estas nunca se fabricaron aquí y son muy antiguas. Quizá tuviera importancia espiritual para quien la trajo. Seguro que encontrarías algo así buscando en suficientes lugares religiosos.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"Priestesses of old would wear special... protection, for ceremonies. Higher quality than what the temple gives out today. I imagine it could be used for more than just protection, however. The word 'Gilded' comes up in the translation multiple times. Reminds me of a tale of tainted religious objects being cleansed in a holy lake.\"",
+"es": "«Las sacerdotisas antiguas llevaban una protección especial para las ceremonias, de mayor calidad que la actual del templo. Imagino que servía para más que proteger. La palabra \"dorado\" se repite en la traducción. Me recuerda una historia sobre objetos religiosos corruptos purificados en un lago sagrado.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"Something left over from the great war. Something that never saw its intended use. People out in the countryside sometimes find war relics, and build collections of their own.\"",
+"es": "«Algo de la Gran Guerra que nunca llegó a usarse. La gente del campo encuentra reliquias bélicas y a veces forma sus propias colecciones.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An ancient holy necklace, it would have been used in rituals far from the town proper. Not sure where you'd find one, I'm afraid. Somewhere no person has thought to look.\"",
+"es": "«Un collar sagrado antiguo, usado en rituales lejos de la ciudad. Me temo que no sé dónde encontrar uno. En algún lugar donde nadie haya buscado.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A cutlass, preferably a well-preserved example. The ones I've seen have all been rusted and worn. Thousands must have passed through town. Some should have survived intact.\"",
+"es": "«Un alfanje, preferiblemente bien conservado. Todos los que he visto estaban oxidados y gastados. Pasaron miles por la ciudad. Algunos deberían haber sobrevivido intactos.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a pirate map,\" Winter says while gesturing at an empty pedestal. \"A legend says they hid treasure in the nearby countryside.\" <br><br> <<He>> turns away. \"Sounds far-fetched, but pirates and smugglers did use a secret passage to enter town. Perhaps some of their effects are still there.\"",
+"es": "\"Para un mapa pirata\", dice Winter mientras gesticula en un pedestal vacío. Una leyenda dice que escondieron un tesoro en el campo cercano. <br><br> <<He>> se aleja. \"Suena inverosímil, pero los piratas y contrabandistas utilizaron un pasaje secreto para entrar en la ciudad. Tal vez algunos de sus efectos todavía están allí.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A pirate map, legend says they hid treasure in the nearby countryside. Sounds far-fetched, but pirates and smugglers did use a secret passage to enter town. Perhaps some of their effects are still there.\"",
+"es": "«Un mapa pirata. La leyenda dice que escondieron tesoros en los campos cercanos. Parece exagerado, pero piratas y contrabandistas usaban un pasadizo secreto para entrar en la ciudad. Quizá aún queden pertenencias suyas.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a bell,\" Winter says while gesturing at an empty pedestal. \"A relic of the old religion. Only one was made. They used to keep it at the temple, but it was stolen.\"<br><br> <<He>> turns away. \"Not been seen since. Surprised it hasn't turned up in a museum elsewhere.\"",
+"es": "\"Por una campana\", dice Winter mientras gesticula ante un pedestal vacío. \"Una reliquia de la antigua religión. Solo se hizo una. Solían guardarla en el templo, pero fue robada.\"<br><br> <<He>> se aleja. \"No ha sido visto desde entonces. Sorprendente que no haya aparecido en algún museo de otro lugar.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A bell, a relic of the old religion. Only one was made. They used to keep it at the temple, but it was stolen. Not been seen since. Surprised it hasn't turned up in a museum elsewhere.\"",
+"es": "«Una campana de la antigua religión. Solo fabricaron una. Estaba en el templo, pero la robaron y nunca volvió a verse. Me sorprende que no haya aparecido en otro museo.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a bullet,\" Winter says while gesturing at an empty pedestal. \"Left over from the Great War. They'd practise with live ammunition. Ramblers find them on occasion.\"<br><br> <<He>> turns away. \"They used to drill volunteers out on the moor.\"",
+"es": "\"Por una bala\", dice Winter mientras gesticula hacia un pedestal vacío. \"De la Gran Guerra. Se entrenaban con munición real. Los Ramblers los encuentran de vez en cuando.\"<br><br> <<He>> se aleja. \"Solían entrenar a los voluntarios en la moor.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For an explosive,\" Winter says while gesturing at an empty pedestal. \"Left over from the Great War. Ammunition would go missing, and turn up on the black market.\"<br><br> <<He>> turns away. \"They used to practise with live ammunition out on the moor.\"",
+"es": "\"Para un explosivo\", dice Winter mientras gesticula hacia un pedestal vacío. \"De la Gran Guerra. La munición desaparecería y acabaría en el mercado negro.\"<br><br> <<He>> se aleja. \"Solían practicar con munición real en el páramo.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An explosive, left over from the Great War. Ammunition would go missing, and turn up on the black market. They used to practise with live ammunition out on the moor.\"",
+"es": "«Un explosivo de la Gran Guerra. La munición desaparecía y acababa en el mercado negro. Practicaban con munición real en el páramo.»",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For an ancient hourglass,\" Winter says while gesturing at an empty pedestal. \"Well, ancient in theory. Sources tend to disagree on how old it is.\"<br><br> <<He>> turns away. \"It's been mentioned relatively recently. I'm sure it fell into bad hands.\"",
+"es": "\"Para un reloj de arena antiguo\", dice Winter mientras gesticula hacia un pedestal vacío. \"Bueno, antiguo en teoría. Las fuentes tienden a estar en desacuerdo sobre qué tan viejo es.\"<br><br> <<He>> se aleja. \"Se ha mencionado relativamente recientemente. Estoy seguro de que cayó en malas manos.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a strange fetish,\" Winter says while gesturing at an empty pedestal. \"From one of the earliest settlements.\"<br><br> <<He>> turns away. \"It would be somewhere ancient.\"",
+"es": "\"Para un fetiche extraño\", dice Winter mientras gesticula hacia un pedestal vacío. \"De uno de los primeros asentamientos.\"<br><br> <<He>> se aleja. \"Sería en algún lugar antiguo.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a metal sign,\" Winter says while gesturing at an empty pedestal. \"It used to hang in front of a mine.\"<br><br> <<He>> turns away. \"It was thrown away when the mine closed.\"",
+"es": "\"Para un cartel de metal\", dice Winter mientras gesticula en un pedestal vacío. \"Solía colgarse frente a una mina.\"<br><br> <<He>> se aleja. \"Fue desechado cuando la mina se cerró.\"",
+"falta": 0
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a shovel,\" Winter says while gesturing at an empty pedestal. \"Used frequently in the old mines.\"",
+"es": "\"For a shovel,\" Winter says while gesturing at an empty pedestal. \"Used frequently in the old mines.\"",
+"falta": 17
+},
+{
+"p": "MuseumAntiques",
+"en": "The shovel handle rests on a pedestal.",
+"es": "The shovel handle rests on a pedestal.",
+"falta": 7
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An old shovel. Probably in the old mines.\"",
+"es": "\"An old shovel. Probably in the old mines.\"",
+"falta": 8
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a pickaxe,\" Winter says while gesturing at an empty pedestal. \"All of them are probably caked in rust from years of sitting in the old mines.\"",
+"es": "\"For a pickaxe,\" Winter says while gesturing at an empty pedestal. \"All of them are probably caked in rust from years of sitting in the old mines.\"",
+"falta": 27
+},
+{
+"p": "MuseumAntiques",
+"en": "The rusty pickaxe rests on a pedestal.",
+"es": "The rusty pickaxe rests on a pedestal.",
+"falta": 7
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A pickaxe. Probably in the old mines.\"",
+"es": "\"A pickaxe. Probably in the old mines.\"",
+"falta": 7
+},
+{
+"p": "MuseumAntiques",
+"en": "\"For a lantern,\" Winter says while gesturing at an empty pedestal. \"Whole shipments of these were sent to the mines while it was active.\"",
+"es": "\"For a lantern,\" Winter says while gesturing at an empty pedestal. \"Whole shipments of these were sent to the mines while it was active.\"",
+"falta": 24
+},
+{
+"p": "MuseumAntiques",
+"en": "The lantern rests on a pedestal.",
+"es": "The lantern rests on a pedestal.",
+"falta": 6
+},
+{
+"p": "MuseumAntiques",
+"en": "\"An old lantern. Probably in the old mines.\"",
+"es": "\"An old lantern. Probably in the old mines.\"",
+"falta": 8
+},
+{
+"p": "MuseumAntiques",
+"en": "\"I've heard legends of a valuable diamond,\" Winter says while gesturing at an empty pedestal. \"They say that it was thrust into the earth to keep it away from human hands.\"",
+"es": "\"I've heard legends of a valuable diamond,\" Winter says while gesturing at an empty pedestal. \"They say that it was thrust into the earth to keep it away from human hands.\"",
+"falta": 31
+},
+{
+"p": "MuseumAntiques",
+"en": "The purple diamond rests on a pedestal.",
+"es": "The purple diamond rests on a pedestal.",
+"falta": 7
+},
+{
+"p": "MuseumAntiques",
+"en": "\"A diamond. Apparently deep in the earth.\"",
+"es": "\"A diamond. Apparently deep in the earth.\"",
+"falta": 7
+},
+{
+"p": "Hopeless Cycle Cell",
+"en": "Do you remember these hands? <span @class=",
+"es": "Do you remember these hands? <span @class=",
+"falta": 7
+},
+{
+"p": "Hopeless Cycle Cell",
+"en": ">They took your hair so easily.</span> I'll be <i>taking</i> more than just a lock of hair this time.",
+"es": ">They took your hair so easily.</span> Estaré <i>tomar</i> more than just a lock of hair this time.",
+"falta": 15
+},
+{
+"p": "Widgets Hopeless Cycle",
+"en": "Beasts of Romilly",
+"es": "Beasts of Romilly",
+"falta": 3
+},
+{
+"p": "Hopeless Cycle Wraith Failure",
+"en": "'>if not branded at least thrice,</span> she is devoured by Auriga.",
+"es": "'>if not branded at least thrice,</span> she is devoured by Auriga.",
+"falta": 11
+},
+{
+"p": "Photo Model 2",
+"en": "<<EnumeratedGroup>> se sienta a un lado, charlando. Uno de ellos, un <<person1>><<person>>, ignora <<his>> neighbours and stares at you.",
+"es": "<<EnumeratedGroup>> se sienta a un lado, charlando. Uno de ellos, un <<person1>><<person>>, ignora <<his>> vecinos y te mira fijamente.",
+"falta": 11
+},
+{
+"p": "Pillory",
+"en": "If you don't want people taking photos of your <<undies 2>> then don't break the law.",
+"es": "Si no quieres que la gente tome fotos de tu <<undies 2>> entonces no rompas la ley.",
+"falta": 0
+},
+{
+"p": "Pub Brown Fox Task",
+"en": "Both of Remy's retainers left the party early. <<nnpc_He ",
+"es": "Both of Remy's retainers left the party early. <<nnpc_He ",
+"falta": 8
+},
+{
+"p": "Pub Brown Fox Task",
+"en": "You're a natural. I trust <<nnpc_he ",
+"es": "You're a natural. I trust <<nnpc_he ",
+"falta": 5
+},
+{
+"p": "Pub Brown Fox Task",
+"en": "Briar's already contacted me. You're a natural. I trust <<nnpc_he ",
+"es": "Briar's already contacted me. You're a natural. I trust <<nnpc_he ",
+"falta": 9
+},
+{
+"p": "School Pool Locker Penis 3",
+"en": "Su precum rezuma de su tip and drools into your pussy. \"Look at how my pussy eats up your precum. Can't you give me more?\"",
+"es": "Su precum rezuma de su tip and drools into your pussy. \"Look at how my pussy eats up your precum. Can't you give me more?\"",
+"falta": 25
+},
+{
+"p": "English Play Rehearse Both",
+"en": "That was perfect! Do it just like that on stage.",
+"es": "That was perfect! Do it just like that on stage.",
+"falta": 10
+},
+{
+"p": "Hallways",
+"en": "t perfect either, but it",
+"es": "t perfect either, but it",
+"falta": 5
+},
+{
+"p": "Library Altar Forbidden",
+"en": "Behold, the forbidden room,",
+"es": "Behold, the forbidden room,",
+"falta": 4
+},
+{
+"p": "Library Altar Forbidden Ask",
+"en": "It's a mystery. Only River and I knew the book was even here, and River would pass out if <<nnpc_he ",
+"es": "It's a mystery. Only River and I knew the book was even here, and River would pass out if <<nnpc_he ",
+"falta": 19
+},
+{
+"p": "Library Altar Forbidden Ask",
+"en": "I did once tell someone. During confession at the temple. River told me not to read it, and I did anyway. I felt guilty.",
+"es": "I did once tell someone. During confession at the temple. River told me not to read it, and I did anyway. I felt guilty.",
+"falta": 24
+},
+{
+"p": "Widgets School Projects",
+"en": "During the play, one of the students screams out after another <<actor>> touches <<him>>, forcing Doren to end the play early and send the other student home.",
+"es": "Durante la obra, uno de los estudiantes grita tras otro <<actor>> toca <<him>>, obligando a Doren a terminar la obra temprano y enviar al otro estudiante a casa.",
+"falta": 0
+},
+{
+"p": "Widgets School Events",
+"en": "re also mine. I want you nearby in case I feel like using you. That means you",
+"es": "re also mine. I want you nearby in case I feel like using you. That means you",
+"falta": 17
+},
+{
+"p": "Widgets Events Science",
+"en": "El <<personsimple>> adopts a neutral expression and wordlessly leaves the room.",
+"es": "El <<personsimple>> adopta una expresión neutral y sale de la habitación sin decir nada.",
+"falta": 1
+},
+{
+"p": "Domus Street",
+"en": "Decided to leave your little guard dog behind today, I see. Did it bite the hand that feeds it, perhaps?",
+"es": "Decided to leave your little guard dog behind today, I see. Did it bite the hand that feeds it, perhaps?",
+"falta": 20
+},
+{
+"p": "Domus Street",
+"en": "You know, I would take a good, long look at the kind of company you decide to keep, <<pcpetname ",
+"es": "You know, I would take a good, long look at the kind of company you decide to keep, <<pcpetname ",
+"falta": 18
+},
+{
+"p": "Domus Street",
+"en": "I see your... friend isn't with you today.",
+"es": "I see your... friend isn't with you today.",
+"falta": 8
+},
+{
+"p": "Domus Street",
+"en": "I hope you informed <<nnpc_him ",
+"es": "I hope you informed <<nnpc_him ",
+"falta": 4
+},
+{
+"p": "Thug Exhibition Endure 2",
+"en": "That's a good slut, keep moaning for me.",
+"es": "That's a good slut, keep moaning for me.",
+"falta": 8
+},
+{
+"p": "Thug Hound Climb",
+"en": "re even halfway over the fence.</span> <<bHe>> pins you down and howls, celebrating su success. <<if $monster is 1>>\"I got you, I win! Master will be very happy,\" <<bhe>> dice. <</if>>Su grip on your leg wasn",
+"es": "re even halfway over the fence.</span> <<bHe>> pins you down and howls, celebrating su success. <<if $monster is 1>>\"I got you, I win! Master will be very happy,\" <<bhe>> dice. <</if>>Su grip on your leg wasn",
+"falta": 31
+},
+{
+"p": "Catcall Defy",
+"en": "\\\"Ha! You're funny,\\\" <<he>> unconvincingly laughs it off and shuffles away.",
+"es": "\\\"Ha! You're funny,\\\" <<he>> se ríe poco convincentemente y se aleja arrastrando los pies.",
+"falta": 3
+},
+{
+"p": "Widgets Street",
+"en": "I'd say so. Hey, <<girl>>! You've been a real pain in the ass to track down. But it's time to return home now!",
+"es": "I'd say so. Hey, <<girl>>! You've been a real pain in the ass to track down. But it's time to return home now!",
+"falta": 22
+},
+{
+"p": "Temple Confess",
+"en": "\"Forgive me, <<sister>>, for I have sinned. I have lain with a beast as though it were a human.\"",
+"es": "\"Perdóname, <<sister>>, porque he pecado. He yacido con una bestia como si fuera un ser humano.\"",
+"falta": 0
+},
+{
+"p": "Temple Calligraphy Agree",
+"en": "They do seem to be in a hurry,",
+"es": "They do seem to be in a hurry,",
+"falta": 8
+},
+{
+"p": "Temple Calligraphy Ask",
+"en": "I need to copy you.",
+"es": "I need to copy you.",
+"falta": 5
+},
+{
+"p": "Temple Calligraphy Ask",
+"en": "Or you'll be sorry.",
+"es": "Or you'll be sorry.",
+"falta": 4
+},
+{
+"p": "Temple Calligraphy Ask",
+"en": "I'm trying to copy you.",
+"es": "I'm trying to copy you.",
+"falta": 5
+},
+{
+"p": "Temple Calligraphy Ask",
+"en": "You cannot make a copy. Something is always gained. Something lost. This is the last thing we can teach you. The rest you must learn from experience.",
+"es": "You cannot make a copy. Something is always gained. Something lost. This is the last thing we can teach you. The rest you must learn from experience.",
+"falta": 27
+},
+{
+"p": "Avery Helicopter",
+"en": "s head through a pane of glass across from you. When the helicopter begins to move, you feel your heart skip a beat. You",
+"es": "s head through a pane of glass across from you. When the helicopter begins to move, you feel your heart skip a beat. You",
+"falta": 24
+},
+{
+"p": "Avery Helicopter Destination",
+"en": "m not taking you to that fucking dump. If it",
+"es": "m not taking you to that fucking dump. If it",
+"falta": 10
+},
+{
+"p": "Avery Helicopter Drink",
+"en": "Hmm, clearly I've neglected to treat you to enough champagne in our time together.",
+"es": "Hmm, clearly I've neglected to treat you to enough champagne in our time together.",
+"falta": 14
+},
+{
+"p": "Avery Helicopter Drink",
+"en": "This is far from the best there is.",
+"es": "This is far from the best there is.",
+"falta": 8
+},
+{
+"p": "Avery Helicopter Drink",
+"en": "Delicious, isn't it?",
+"es": "Delicious, isn't it?",
+"falta": 3
+},
+{
+"p": "Avery Helicopter Drink",
+"en": "I had it picked out for my colleagues, but I brought it back with me. And now I'm sharing it with you.",
+"es": "I had it picked out for my colleagues, but I brought it back with me. And now I'm sharing it with you.",
+"falta": 22
+},
+{
+"p": "Avery Helicopter Drink",
+"en": "I'm quite fond of this label myself.",
+"es": "I'm quite fond of this label myself.",
+"falta": 7
+},
+{
+"p": "Avery Helicopter Refuse",
+"en": "What is wrong with you? Turning down luxury for the thrill of it? Keep acting ungrateful, <<girl>>, and I'll start to think you <i>disfruta</i> living like a vulgar wretch.",
+"es": "What is wrong with you? Turning down luxury for the thrill of it? Keep acting ungrateful, <<girl>>, and I'll start to think you <i>disfruta</i> living like a vulgar wretch.",
+"falta": 28
+},
+{
+"p": "Avery Helicopter Refuse",
+"en": "And I have <<= C.npc.Avery.love gte 40 ? ",
+"es": "And I have <<= C.npc.Avery.love gte 40 ? ",
+"falta": 3
+},
+{
+"p": "Avery Helicopter 2",
+"en": "an example of the CAO's incompetence",
+"es": "an example of the CAO's incompetence",
+"falta": 6
+},
+{
+"p": "Avery Helicopter Turbulence",
+"en": "I'll keep you safe, <<pcpetname ",
+"es": "I'll keep you safe, <<pcpetname ",
+"falta": 4
+},
+{
+"p": "Avery Helicopter View",
+"en": "This shit again. You do seem intent on testing just how far you can push me.",
+"es": "This shit again. You do seem intent on testing just how far you can push me.",
+"falta": 16
+},
+{
+"p": "Avery Helicopter View",
+"en": "I'll just have to remind you of your place. Soon.<<if $avery_mansion?.jobs.includes(",
+"es": "I'll just have to remind you of your place. Soon.<<if $avery_mansion?.jobs.includes(",
+"falta": 10
+},
+{
+"p": "Avery Helicopter View",
+"en": "We'll need to have a conversation about this attitude of yours sooner or later.<<if $avery_mansion?.jobs.includes(",
+"es": "We'll need to have a conversation about this attitude of yours sooner or later.<<if $avery_mansion?.jobs.includes(",
+"falta": 14
+},
+{
+"p": "Avery Helicopter View",
+"en": "I expect you to correct your behaviour moving forward, <<pcpetname ",
+"es": "I expect you to correct your behaviour moving forward, <<pcpetname ",
+"falta": 9
+},
+{
+"p": "Avery Helicopter View",
+"en": "For your own good, if nothing else.",
+"es": "For your own good, if nothing else.",
+"falta": 7
+},
+{
+"p": "Avery Helicopter Threat End",
+"en": "Do you? Then I can only assume that you've been trying to anger me on purpose.",
+"es": "Do you? Then I can only assume that you've been trying to anger me on purpose.",
+"falta": 16
+},
+{
+"p": "Avery Spa End Normal",
+"en": ">You are quite skilled with your hands.</span><<= C.npc.Avery.rage gte 60 ? ' I expect you to put just as much energy into behaving yourself in the future.",
+"es": ">You are quite skilled with your hands.</span><<= C.npc.Avery.rage gte 60 ? ' I expect you to put just as much energy into behaving yourself in the future.",
+"falta": 7
+},
+{
+"p": "Mansion Breakfast Avery Bite",
+"en": "Avery reaches up to wipe a bit of yoghurt from the corner of your mouth with su thumb, then licks it off.",
+"es": "Avery reaches up to wipe a bit of yoghurt from the corner of your mouth with su thumb, then licks it off.",
+"falta": 22
+},
+{
+"p": "Avery Office Lunch Break Eat",
+"en": "And you continue to be the perfect distraction, <<pcpetname ",
+"es": "And you continue to be the perfect distraction, <<pcpetname ",
+"falta": 8
+},
+{
+"p": "Avery Valentines 11",
+"en": " <<He>> plays with the stem of <<his>> glass, watching the wine swirl inside it. ",
+"es": " <<He>> juega con el tallo de <<his>> glass, watching the wine swirl inside it. ",
+"falta": 7
+},
+{
+"p": "Avery Valentines 11",
+"en": "s why I came. We all want someplace to call our own, don",
+"es": "s why I came. We all want someplace to call our own, don",
+"falta": 13
+},
+{
+"p": "Avery Valentines Sex 5",
+"en": "All in all, this has been quite a satisfactory evening,",
+"es": "All in all, this has been quite a satisfactory evening,",
+"falta": 10
+},
+{
+"p": "Avery Valentines Sex 5",
+"en": "More so than I had expected. Thank you for coming along with me, <<pcpetname ",
+"es": "More so than I had expected. Thank you for coming along with me, <<pcpetname ",
+"falta": 13
+},
+{
+"p": "Kylar Abduction Event End",
+"en": "I'm being so good to you. So very good. Are—",
+"es": "I'm being so good to you. So very good. Are—",
+"falta": 10
+},
+{
+"p": "Kylar Abduction Event End",
+"en": "Are you thinking of someone else? Is that it?",
+"es": "Are you thinking of someone else? Is that it?",
+"falta": 9
+},
+{
+"p": "Widgets Kylar",
+"en": "panties with XX and YY stripes",
+"es": "panties with XX and YY stripes",
+"falta": 6
+},
+{
+"p": "Widgets Kylar",
+"en": "XX and YY striped panties",
+"es": "XX and YY striped panties",
+"falta": 5
+},
+{
+"p": "Robin's Lemonade Seduction",
+"en": "I need several large bottles of water, but I have no money.",
+"es": "I need several large bottles of water, but I have no money.",
+"falta": 12
+},
+{
+"p": "Robin Study Mess Sex",
+"en": "<<He>> speaks. \\\"You made me lose my hold. What should I do?\\\" <<He>> is dewy-eyed with lust.",
+"es": "<<He>> speaks. \\\"You made me lose my hold. What should I do?\\\" <<He>> tiene los ojos llorosos de lujuria.",
+"falta": 11
+},
+{
+"p": "Canteen Lunch Fight Finish",
+"en": "Whitney's scary. Are you sure...",
+"es": "Whitney's scary. Are you sure...",
+"falta": 5
+},
+{
+"p": "Canteen Lunch Fight Finish",
+"en": "You're safe. That's what counts.",
+"es": "You're safe. That's what counts.",
+"falta": 5
+},
+{
+"p": "Lunch Fight Stay",
+"en": "I'm going to wait in the classroom,",
+"es": "I'm going to wait in the classroom,",
+"falta": 7
+},
+{
+"p": "Lunch Fight Stay",
+"en": "I don't like being late. Do you want to come with me?",
+"es": "I don't like being late. Do you want to come with me?",
+"falta": 12
+},
+{
+"p": "Sydney Locket",
+"en": "So! You and Kylar? It's great that you're both getting along. No wonder I've been seeing <<nnpc_him ",
+"es": "So! You and Kylar? It's great that you're both getting along. No wonder I've been seeing <<nnpc_him ",
+"falta": 16
+},
+{
+"p": "Whitney Pub",
+"en": "t bring yourself to drink while you know you",
+"es": "t bring yourself to drink while you know you",
+"falta": 9
+},
+{
+"p": "Whitney Orphanage Loft 10",
+"en": "s <<uncle>> climbs down. \"That should do it.\" <<He>> looks at Whitney, then at you. \"Are you sure you",
+"es": "s <<uncle>> baja. \"Eso debería bastar.\" <<He>> looks at Whitney, then at you. \"Are you sure you",
+"falta": 10
+},
+{
+"p": "Whitney Park Whore 2",
+"en": "Have at it,",
+"es": "Have at it,",
+"falta": 3
+},
+{
+"p": "Whitney Park Whore Fight Finish",
+"en": "You want the slut?",
+"es": "You want the slut?",
+"falta": 4
+},
+{
+"p": "Mine Job Cleaning Pot",
+"en": "What the fuck is wrong with this?",
+"es": "What the fuck is wrong with this?",
+"falta": 7
+},
+{
+"p": "Mine Job Cleaning Kiss",
+"en": "I know you want this, <<slut>>,",
+"es": "I know you want this, <<slut>>,",
+"falta": 5
+},
+{
+"p": "Mine Job Minecarts Event",
+"en": "You grab a cart and push it. The wheel keeps getting stuck on the track.",
+"es": "You grab a cart and push it. The wheel keeps getting stuck on the track.",
+"falta": 15
+},
+{
+"p": "Mine Job Mining Distraction",
+"en": "I need you to distract the guards,",
+"es": "I need you to distract the guards,",
+"falta": 7
+},
+{
+"p": "Underground Robin Machine",
+"en": "Robin sobs, su voice interrupted by the thrusts of the machine.",
+"es": "Robin sobs, su voice interrupted by the thrusts of the machine.",
+"falta": 11
+}
+]
