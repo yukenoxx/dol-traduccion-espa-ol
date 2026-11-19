@@ -1,0 +1,10 @@
+{
+ "url": "http://127.0.0.1:11434",
+ "model": "qwen3.5:9b-q4_K_M",
+ "temperature": 0.2,
+ "num_ctx": 4096,
+ "num_predict": 1500,
+ "timeout": 300,
+ "lote_max": 15,
+ "lote_chars": 1600
+}

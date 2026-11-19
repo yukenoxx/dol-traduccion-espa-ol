@@ -1,0 +1,3182 @@
+[
+{
+"en": "<<link [[Valentine's Day Start|Orphanage Intro]]>><<set Time.startDate to new DateTime(2022, 2, 12, 7)>><</link>> (Begins the game 2 days before Valentine's Day. For testing.)",
+"es": "<<link [[Inicio en San Valentín|Orphanage Intro]]>><<set Time.startDate to new DateTime(2022, 2, 12, 7)>><</link>> (Begins the game 2 days before Valentine's Day. For testing.)",
+"p": "Start2"
+},
+{
+"en": "alt_head_type: Type of headwear that alt style is used for*/",
+"es": "alt_head_type: Type of headwear that alt style is used for*/",
+"p": "Widgets Hair"
+},
+{
+"en": "/* preserve prng so updater code won't alter which events are picked, don't forget to restore it",
+"es": "/* preserve prng so updater code won't alter which events are picked, don't forget to restore it",
+"p": "Widgets VersionCheck"
+},
+{
+"en": "/*These will not be saved to saves and are best when they are required in multiple location",
+"es": "/*These will not be saved to saves and are best when they are required in multiple location",
+"p": "Widgets variablesStatic"
+},
+{
+"en": "stats don't go down, so you can consider the money to be a temporary bypass (\"I have £452501558102 so I'll be fine if I lose\"),",
+"es": "las estadísticas no bajan, por lo que puedes considerar el dinero como una solución temporal (\"Tengo £452501558102 así que estaré bien si pierdo\"),",
+"p": "Widgets variablesStatic"
+},
+{
+"en": "low max bet usually is used by casinos to make sure players don't make more than the casino can pay out (or rather, makes it safer for the casino)",
+"es": "usualmente, una apuesta máxima baja es utilizada por los casinos para asegurarse de que los jugadores no ganen más de lo que el casino puede pagar (o mejor dicho, hacerlo más seguro para el casino)",
+"p": "Widgets variablesStatic"
+},
+{
+"en": "however, there's also the fact that you can use low bets, or a small ratio between the min and max bet prevents the usage of the martingale strategy",
+"es": "sin embargo, también está el hecho de que puedes usar apuestas bajas, o una pequeña relación entre la apuesta mínima y máxima previene el uso de la estrategia martingala",
+"p": "Widgets variablesStatic"
+},
+{
+"en": "<!-- $children only exists on pre-records saves. The old-save migrations below read it",
+"es": "<!-- $children solo existe en guardados previos a los registros. Las migraciones de guardados antiguos a continuación lo leen directamente, así que asegúrate de que sea un objeto antes de que se ejecuten. -->",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "Based off of $perNPCFix located in VVU -->",
+"es": "Based off of $perNPCFix located in VVU -->",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "<!--If you have added any `colour_combat` or `accessory_colour_combat` to clothes that need their `colour` or `accessory_colour`, this will clear them.",
+"es": "<!--Si has añadido cualquier `colour_combat` o `accessory_colour_combat` a prendas que necesiten su `colour` o `accessory_colour`, esto los limpiará.",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "Remove `colour_combat` or `accessory_colour_combat` where this is the case, they are independant so `colour_combat` will only clear `colour`-->",
+"es": "Elimina `colour_combat` o `accessory_colour_combat` en estos casos, ya que son independientes por lo que `colour_combat` solo limpiará `colour`-->",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "/* Tries to set the date to the same as the previous version's date.",
+"es": "/* Intenta establecer la fecha igual que la del versión anterior.",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "If weekday is different from the real date, well shit, we're faking it. */",
+"es": "Si el día de la semana es diferente a la fecha real, bueno mierda, estamos fingiendo. */",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "($player.sex is \"m\" and $background is \"crossdresser\") or",
+"es": "($player.sex es \"m\" y $background es \"crossdresser\") o",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "(($player.gender_body is \"m\" or ($player.gender_body is \"a\" and $player.breastsize lte 3)) and $background is \"crossdresser\") or",
+"es": "(($player.gender_body es \"m\" o ($player.gender_body es \"a\" y $player.breastsize lte 3)) y $background es \"crossdresser\") o",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "(($player.gender_body is \"f\" or ($player.gender_body is \"a\" and $player.breastsize gt 3)) and $background isnot \"crossdresser\")",
+"es": "(($player.gender_body es \"f\" o ($player.gender_body es \"a\" y $player.breastsize > 3)) y $background no es \"crossdresser\")",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "hired: $dockwork and $dockwork is 2 ? true : false,",
+"es": "hired: $dockwork and $dockwork is 2 ? true : false,",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "(player slider displayed \"1 in (100 - value)\", NPC \"1 in (20 - value)\") to the equivalent percent. -->",
+"es": "(player slider displayed \"1 in (100 - value)\", NPC \"1 in (20 - value)\") to the equivalent percent. -->",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "<!-- Old saves have no fertileLeadDays. Seed the midpoint for the PC and cycle-bearing NPCs",
+"es": "<!-- Los guardados antiguos no tienen fertileLeadDays. Inicializa el punto medio para el PC y las NPCs que llevan un ciclo -->",
+"p": "Widgets variablesVersionUpdate"
+},
+{
+"en": "$_outfitColors[$_slot] and $_outfitColors[$_slot][0] isnot 0 and",
+"es": "$_outfitColors[$_slot] and $_outfitColors[$_slot][0] isnot 0 and",
+"p": "Widgets Outfits"
+},
+{
+"en": "$_outfitColors[$_slot] and $_outfitColors[$_slot][1] isnot 0 and",
+"es": "$_outfitColors[$_slot] and $_outfitColors[$_slot][1] isnot 0 and",
+"p": "Widgets Outfits"
+},
+{
+"en": "$_outfitColors[$_slot] and $_outfitColors[$_slot][2] isnot 0 and",
+"es": "$_outfitColors[$_slot] and $_outfitColors[$_slot][2] isnot 0 and",
+"p": "Widgets Outfits"
+},
+{
+"en": "_over_lower_protected to $worn.over_lower.exposed lt 2 and !setup.clothes.over_lower[clothesIndex('over_lower', $worn.over_lower)].skirt;",
+"es": "_over_lower_protected to $worn.over_lower.exposed lt 2 and !setup.clothes.over_lower[clothesIndex('over_lower', $worn.over_lower)].skirt;",
+"p": "Store Actions"
+},
+{
+"en": "_lower_protected to $worn.lower.exposed lt 2 and !setup.clothes.lower[clothesIndex('lower', $worn.lower)].skirt;",
+"es": "_lower_protected to $worn.lower.exposed lt 2 and !setup.clothes.lower[clothesIndex('lower', $worn.lower)].skirt;",
+"p": "Store Actions"
+},
+{
+"en": "$worn.head.colour is $worn.upper.colour and $worn.head.accessory_colour is $worn.upper.accessory_colour and",
+"es": "$worn.head.colour es $worn.upper.colour y $worn.head.accessory_colour es $worn.upper.accessory_colour y",
+"p": "Widgets Wardrobe"
+},
+{
+"en": "or (_labelRuined is \"head\" and $_wornOrCarried.head.hood)",
+"es": "or (_labelRuined is \"head\" and $_wornOrCarried.head.hood)",
+"p": "Widgets Clothing"
+},
+{
+"en": "\"but <<he>> settles <<himself>> down more firmly on your face.\",",
+"es": "\"pero <<he>> se acomoda más firmemente sobre tu rostro.\"",
+"p": "Widgets Effects Hands"
+},
+{
+"en": "\"You tear at <<his>> hand with your fangs.\",",
+"es": "\"You tear at su hand with your fangs.\",",
+"p": "Widgets Actions Text"
+},
+{
+"en": "\"You sink your fangs into <<his>> hand.\",",
+"es": "\"You sink your fangs into su hand.\",",
+"p": "Widgets Actions Text"
+},
+{
+"en": "\"You puncture <<his>> hand with your fangs.\",",
+"es": "\"You puncture su hand with your fangs.\",",
+"p": "Widgets Actions Text"
+},
+{
+"en": "\"You sink your teeth into <<his>> hand.\",",
+"es": "\"You sink your teeth into su hand.\",",
+"p": "Widgets Actions Text"
+},
+{
+"en": "\"You crunch <<his>> hand with your teeth.\",",
+"es": "\"You crunch su hand with your teeth.\",",
+"p": "Widgets Actions Text"
+},
+{
+"en": "($alarm is 1 and $rescue gte 1) or",
+"es": "($alarm is 1 and $rescue gte 1) or",
+"p": "Widgets Actions Man"
+},
+{
+"en": "\"\\\"The idea of giving a Valentine's kiss to a <<npcVagina>> was enough to break <<pher>> mind.\\\"\",",
+"es": "\"\\\"La idea de dar un beso de San Valentín a una <<npcVagina>> fue suficiente para romper la mente de <<pher>>.\\\"\"",
+"p": "Widgets Audience"
+},
+{
+"en": "\"\\\"We deserve to see your face during such an original Valentine's kiss.\\\"\"",
+"es": "\\\"Nos merecemos ver tu cara durante un beso de San Valentín tan original.\\\"",
+"p": "Widgets Audience"
+},
+{
+"en": "\"\\\"The idea of giving a Valentine's kiss to an <<npcAnus>> was enough to break <<pher>> mind.\\\"\",",
+"es": "\"\\\"La idea de dar un beso de San Valentín a un <<npcAnus>> fue suficiente para romper la mente de <<pher>>.\\\"\"",
+"p": "Widgets Audience"
+},
+{
+"en": "or ((($vaginastate isnot 0 and $vaginastate.endsWith(\"penetrated\")) or !$player.vaginaExist) and $anusstate is \"doublepenetrated\") /* all double anal cases */",
+"es": "or ((($vaginastate isnot 0 and $vaginastate.endsWith(\"penetrated\")) or !$player.vaginaExist) and $anusstate is \"doublepenetrated\") /* all double anal cases */",
+"p": "Widgets Audience"
+},
+{
+"en": "or ($vaginastate isnot 0 and $vaginastate.endsWith(\"penetrated\") and $anusstate isnot 0 and $anusstate.endsWith(\"penetrated\") and $anusstate isnot \"othermouthpenetrated\" and !settings.analDoubleEnabled and !settings.vaginalDoubleEnabled) /* case 1+1 */",
+"es": "or ($vaginastate isnot 0 and $vaginastate.endsWith(\"penetrated\") and $anusstate isnot 0 and $anusstate.endsWith(\"penetrated\") and $anusstate isnot \"othermouthpenetrated\" and !settings.analDoubleEnabled and !settings.vaginalDoubleEnabled) /* case 1+1 */",
+"p": "Widgets Audience"
+},
+{
+"en": "or ($vaginastate isnot 0 and $vaginastate.endsWith(\"penetrated\") and !$settings.analEnabled) /* 1 vaginal and no anal */",
+"es": "or ($vaginastate isnot 0 and $vaginastate.endsWith(\"penetrated\") and !$settings.analEnabled) /* 1 vaginal and no anal */",
+"p": "Widgets Audience"
+},
+{
+"en": "or (!$player.vaginaExist and $anusstate isnot 0 and $anusstate.endsWith(\"penetrated\") and $anusstate isnot \"othermouthpenetrated\")) /* no vaginal and 1 anal */",
+"es": "or (!$player.vaginaExist and $anusstate isnot 0 and $anusstate.endsWith(\"penetrated\") and $anusstate isnot \"othermouthpenetrated\")) /* no vaginal and 1 anal */",
+"p": "Widgets Audience"
+},
+{
+"en": "or $leftaction is \"leftresistW\" and $feetaction is \"feetresistW\"",
+"es": "or $leftaction is \"leftresistW\" and $feetaction is \"feetresistW\"",
+"p": "Widgets Effects Possessed"
+},
+{
+"en": "\"Fine, but I expect you to cooperate.\",",
+"es": "\"Fine, but I expect you to cooperate.\",",
+"p": "Widgets Effects Man"
+},
+{
+"en": "\"You're not in charge here, slut.\",",
+"es": "\"You're not in charge here, slut.\",",
+"p": "Widgets Effects Man"
+},
+{
+"en": "\"I'm clean. You have nothing to worry about.\",",
+"es": "\"I'm clean. You have nothing to worry about.\",",
+"p": "Widgets Effects Man"
+},
+{
+"en": "\"Ah, yes, let me get the condom I specifically put aside for when I want to molest someone. Oh, wait. Stupid whore.\",",
+"es": "\"Ah, yes, let me get the condom I specifically put aside for when I want to molest someone. Oh, wait. Stupid whore.\",",
+"p": "Widgets Effects Man"
+},
+{
+"en": "\"These things are expensive, I wouldn't waste one on you.\",",
+"es": "\"These things are expensive, I wouldn't waste one on you.\",",
+"p": "Widgets Effects Man"
+},
+{
+"en": "<<His>> mouth pressed on the hole, <<he>> cums while taking your <<penis>> deep inside <<his>> throat with a muffled sound.",
+"es": "Su mouth pressed on the hole, <<he>> cums while taking your <<penis>> deep inside su throat with a muffled sound.",
+"p": "Widgets Ejaculation-GLORYHOLE"
+},
+{
+"en": "<<He>> shakes with arousal as <<he>> slaps your <<penis>> with <<his>> strap-on. \"My strap-on is mightier that you, whore.\"",
+"es": "<<He>> tiembla de excitación mientras <<he>> abofetea tu <<penis>> con su strap-on. \"Mi strap-on es más poderoso que tú, puta.\"",
+"p": "Widgets Ejaculation-WALL"
+},
+{
+"en": "<!-- PREGNANCY CODE: Reads $NPCList[_nn].penis here to tell which hole the cum went in and how deep.",
+"es": "<!-- CÓDIGO DE EMBARAZO: Lee $NPCList[_nn].penis aquí para indicar qué orificio entró el semen y qué tan profundo. -->",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "New or renamed penis states need adding to depthFromPenisState in pregnancy-macros.js. -->",
+"es": "New or renamed penis states need adding to depthFromPenisState in pregnancy-macros.js. -->",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "Store the next NPC case in $doubleAnalDialogue: the mathematical formula ensures it will be a random but different text.",
+"es": "Store the next NPC case in $doubleAnalDialogue: the mathematical formula ensures it will be a random but different text.",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "Double penetration also has more post orgasm speech to feel less repetitive, since two are seen every time. */",
+"es": "Double penetration also has more post orgasm speech to feel less repetitive, since two are seen every time. */",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "<<He>> slowly pushes <<his>> $NPCList[_nn].penisdesc all the way into your <<bottom>>, making you feel noticeably fuller as your anus struggles to grip both cocks. <<He>> then presses <<his>> clit against <<personselect _otherNPCindex>><<combatpersons>> <<npcPenisSimple _otherNPCindex>><<personselect _nn>>, the strap-on twitching inside you with every movement until <<he>> cums.",
+"es": "<<He>> slowly pushes su $NPCList[_nn].penisdesc all the way into your <<bottom>>, making you feel noticeably fuller as your anus struggles to grip both cocks. <<He>> then presses su clit against <<personselect _otherNPCindex>><<combatpersons>> <<npcPenisSimple _otherNPCindex>><<personselect _nn>>, the strap-on twitching inside you with every movement until <<he>> se viene.",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "<<He>> pushes the head of <<his>> $NPCList[_nn].penisdesc-on harder against your closed anus but the orgasm stops <<him>> from going deeper. <span class=\"pink\"><<He>> gives a few quick slaps with the strap-on to your face.</span>",
+"es": "<<He>> empuja la cabeza de su $NPCList[_nn].penisdesc-on más fuerte contra tu ano cerrado, pero el orgasmo impide que <<he>> vaya más profundo. <span class=\"pink\"><<He>> da unos pocos golpes rápidos con el strap-on en tu cara.</span>",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "<<He>> convulses and pounds the strap-on into your <<bottom>> with no care for <<personselect _otherNPCindex>><<combatpersons>> <<npcPenisSimple _otherNPCindex>><<personselect _nn>>.",
+"es": "<<He>> convulses and pounds the strap-on into your <<bottom>> with no care for <<personselect _otherNPCindex>><<combatpersons>> <<npcPenisSimple _otherNPCindex>><<personselect _nn>>.",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "<<He>> works the base of the strap-on hard while staring at your <<bottom>> and finishes.",
+"es": "<<He>> works the base of the strap-on hard while staring at your <<bottom>> and finishes.",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "<!-- usage tip: if you want to clear an npc and copy another into its position, don't forget to use clone(). example:",
+"es": "<!-- usage tip: if you want to clear an npc and copy another into its position, don't forget to use clone(). example:",
+"p": "Widgets Clear Single NPC"
+},
+{
+"en": "`<<He>> teases your anus with your $worn.butt_plug.name, sliding it in and out.`,",
+"es": "`<<He>> se burla de tu ano con tu $worn.butt_plug.name, sliding it in and out.`,",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.under_lower.name isnot \"naked\" and ($worn.under_lower.state isnot \"waist\" or $worn.under_lower.vagina_exposed gte 1)",
+"es": "and $worn.under_lower.name isnot \"naked\" and ($worn.under_lower.state isnot \"waist\" or $worn.under_lower.vagina_exposed gte 1)",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.lower.name isnot \"naked\" and ($worn.lower.state isnot \"waist\" or $worn.lower.vagina_exposed gte 1)",
+"es": "and $worn.lower.name isnot \"naked\" and ($worn.lower.state isnot \"waist\" or $worn.lower.vagina_exposed gte 1)",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.over_lower.name isnot \"naked\" and ($worn.over_lower.state isnot \"waist\" or $worn.over_lower.vagina_exposed gte 1",
+"es": "and $worn.over_lower.name isnot \"naked\" and ($worn.over_lower.state isnot \"waist\" or $worn.over_lower.vagina_exposed gte 1",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.over_lower.name isnot \"naked\" and ($worn.over_lower.state isnot \"waist\" or $worn.over_lower.vagina_exposed gte 1)",
+"es": "and $worn.over_lower.name isnot \"naked\" and ($worn.over_lower.state isnot \"waist\" or $worn.over_lower.vagina_exposed gte 1)",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.under_lower.name isnot \"naked\" and ($worn.under_lower.state isnot \"waist\" or $worn.under_lower.anus_exposed gte 1)",
+"es": "and $worn.under_lower.name isnot \"naked\" and ($worn.under_lower.state isnot \"waist\" or $worn.under_lower.anus_exposed gte 1)",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.lower.name isnot \"naked\" and ($worn.lower.state isnot \"waist\" or $worn.lower.anus_exposed gte 1)",
+"es": "and $worn.lower.name isnot \"naked\" and ($worn.lower.state isnot \"waist\" or $worn.lower.anus_exposed gte 1)",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.over_lower.name isnot \"naked\" and ($worn.over_lower.state isnot \"waist\" or $worn.over_lower.anus_exposed gte 1)",
+"es": "and $worn.over_lower.name isnot \"naked\" and ($worn.over_lower.state isnot \"waist\" or $worn.over_lower.anus_exposed gte 1)",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.over_lower.state is $worn.over_upper.state",
+"es": "y $worn.over_lower.state es $worn.over_upper.state",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.lower.state is $worn.upper.state",
+"es": "y $worn.lower.state es $worn.upper.state",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $worn.under_lower.state is $worn.under_upper.state",
+"es": "y $worn.under_lower.state es $worn.under_upper.state",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "and $mouthuse is 0 and $NPCList[_n].location.head isnot \"head\" and $NPCList[_n].location.genitals is 0",
+"es": "and $mouthuse is 0 and $NPCList[_n].location.head isnot \"head\" and $NPCList[_n].location.genitals is 0",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "\"<<He>> stands over your face and lowers <<himself>>, planting <<his>> pussy on your face.\",",
+"es": "\"<<He>> se para sobre tu cara y baja, plantando su pussy en tu rostro.\"",
+"p": "Widgets Combat Man-Combat"
+},
+{
+"en": "* _thedamage is also calculated at widget \"defiance\".",
+"es": "* _thedamage is also calculated at widget \"defiance\".",
+"p": "Widgets NPC Damage"
+},
+{
+"en": "<!-- For named NPCs. Remove \"naked\" outfit from outfits array. Find all outfit names in setup.",
+"es": "<!-- Para NPCs con nombre. Elimina el outfit \"naked\" del array outfits. Encuentra todos los nombres de outfit en setup.",
+"p": "Widgets NPC Generation"
+},
+{
+"en": "<<He>> <<laughs>>. \"How well-behaved of you, <<pcpetname \"Avery\">>.\"",
+"es": "<<He>> <<laughs>>. \"Qué bien portado eres tú, <<pcpetname",
+"p": "Widgets speech-Avery"
+},
+{
+"en": "`Robin frantically tries to look away from you, but <<he>> doesn't stop.`,",
+"es": "`Robin intenta desesperadamente apartar la mirada de ti, pero <<he>> no para.`",
+"p": "Widgets speech-Robin"
+},
+{
+"en": "`<<He>> smiles. \"Let me hear more,\" <<he>> moans back to you.`,",
+"es": "`<<He>> sonríe. \"Déjame oír más,\" <<he>> susurra hacia ti.`",
+"p": "Widgets speech-Robin"
+},
+{
+"en": "<<He>> pauses, then laughs hard enough to bring <<himself>> to tears. \"Seriously?! What the hell is <<nnpc_he \"Kylar\">> gonna do?!\"",
+"es": "\"<<He>> hace una pausa, luego ríe con tanta fuerza que se lleva <<himself>> a las lágrimas. \"¿En serio?! ¿Qué demonios va a hacer <<nnpc_he \"Kylar\">>?!\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "<<He>> glares at you. \"Don't make me laugh, slut. I know all <<nnpc_his \"Kylar\">> tricks by now.\"",
+"es": "<<He>> glares at you. \"Don't make me laugh, slut. I know all sus tricks by now.\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "<<He>> turns to the crowd. \"Anyone want a taste?\"",
+"es": "<<He>> se vuelve hacia la multitud. \"¿Alguien quiere probar?",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "\"Oh, slut. You know you can't do anything to me by now, right?!\"",
+"es": "\"Oh, loba. Ya sabes que no puedes hacer nada conmigo ahora, ¿verdad?!",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "<<He>> grunts. \"When I'm done, you'll be dripping with cum.\"",
+"es": "<<He>> gruñe de placer, con una sonrisa malvada en sus labios. \"Mejor te portas, zorra. No querría tener que darte un azotón por ser una mala <<girl>> frente a todos.\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "\"For a slut, you don't have much to grab down here.\"",
+"es": "\"Qué culo bonito, zorra.\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "\"You better not tear something, or there'll be hell to pay.\"",
+"es": "\\\"Mejor no rompes nada, o habrá problemas graves.\\\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "\"I'm gonna make sure you get every fucking inch in, you understand?\"",
+"es": "\\\"Voy a asegurarme de que te metas cada fucking inch dentro, ¿me entiendes?\\\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "\"Can't wait to use your <<= either(\"slutty\",\"whore\")>> <<= either(\"pussy\",\"hole\",\"cunt\")>>.\"",
+"es": "\\\"No puedo esperar a usar tu <<= either(\"slutty\",\"whore\")>> <<= either(\"pussy\",\"hole\",\"cunt\")>>.\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "\"Let's see. Are you gonna squeal, or scream?\"",
+"es": "\\\"Vamos a ver. ¿Vas a chillar o a gritar?\\\"",
+"p": "Widgets speech-Whitney"
+},
+{
+"en": "`\"Trying to butter me up? You still need to be punished.\"`,",
+"es": "`\"¿Intentas halagarme? Todavía necesitas ser castigad<<o>>.\"`,",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> speaks. \\\"This is where you belong, kissing ass.\\\"\",",
+"es": "\"<<He>> speaks. \\\"This is where you belong, kissing ass.\\\"\",",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> coos. \\\"Ooh, you are a good ass kisser!\\\"\"",
+"es": "\"<<He>> coos. \\\"Ooh, you are a good ass kisser!\\\"\"",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> speaks. \\\"You like kissing my ass, don't you?\\\"\",",
+"es": "\"<<He>> speaks. \\\"You like kissing my ass, don't you?\\\"\",",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> speaks. \\\"Do you like my ass in your face?\\\"\",",
+"es": "\"<<He>> speaks. \\\"Do you like my ass in your face?\\\"\",",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> speaks. \\\"Make my ass feel good with your mouth.\\\"\",",
+"es": "\"<<He>> speaks. \\\"Make my ass feel good with your mouth.\\\"\",",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> speaks. \\\"Do things to my butt, with your mouth.\\\"\"",
+"es": "\"<<He>> speaks. \\\"Do things to my butt, with your mouth.\\\"\"",
+"p": "Widgets Speech"
+},
+{
+"en": "\"<<He>> speaks. \\\"Hah! The slut wants it hard. I can oblige.\\\"\"",
+"es": "\"<<He>> speaks. \\\"Hah! The slut wants it hard. I can oblige.\\\"\"",
+"p": "Widgets Speech"
+},
+{
+"en": "hasSexStat(\"promiscuity\", 2) and $dissociation lt 2 and $panicviolence lte 0",
+"es": "hasSexStat(\"promiscuity\", 2) and $dissociation lt 2 and $panicviolence lte 0",
+"p": "Widgets Stalk Actions"
+},
+{
+"en": "or $NPCList[0].fullDescription is \"Ivory Wraith\" and C.npc[\"Ivory Wraith\"].lust gte random(1,10)",
+"es": "or $NPCList[0].fullDescription is \"Ivory Wraith\" and C.npc[\"Ivory Wraith\"].lust gte random(1,10)",
+"p": "Widgets Stalk"
+},
+{
+"en": "<<set $_ambushTextPool.pushUnique(\"You crash down on top of the <<person>>, purposefully planting your <<bottom>> against <<his>> face. You playfully wiggle against <<his>> mouth and nose, hearing <<him>> struggle to breathe. After a few moments of this, you're satisfied and leap off <<him>> to flee the scene. <<arousal 1000>><<ggarousal>><br>\")>>",
+"es": "<<set $_ambushTextPool.pushUnique(\"You crash down on top of the <<person>>, purposefully planting your <<bottom>> against su face. You playfully wiggle against su mouth and nose, hearing <<him>> struggle to breathe. After a few moments of this, you're satisfied and leap off <<him>> to flee the scene. <<arousal 1000>><<ggarousal>><br>\")>>",
+"p": "Widgets Stalk"
+},
+{
+"en": "* Argument 4 is whether or not the variant impacts the full description and offspring. If Argument 4 is used, Argument 3 will only impact which description batches are part of _tentacledescs. If Argument 4 is \"desc\", Argument 3 will impact description batches and variant, but not offspring.*/",
+"es": "* Argument 4 is whether or not the variant impacts the full description and offspring. If Argument 4 is used, Argument 3 will only impact which description batches are part of _tentacledescs. If Argument 4 is \"desc\", Argument 3 will impact description batches and variant, but not offspring.*/",
+"p": "Widgets Tentacles"
+},
+{
+"en": "Example: If $farm_stage is 4, it will run cases 4, 3 and 2. -->",
+"es": "Example: If $farm_stage is 4, it will run cases 4, 3 and 2. -->",
+"p": "Scene Viewer Widgets"
+},
+{
+"en": "Example: If $_robin.cdquest is 3, it will run cases 3, 2 and 1. -->",
+"es": "Example: If $_robin.cdquest is 3, it will run cases 3, 2 and 1. -->",
+"p": "Scene Viewer Widgets"
+},
+{
+"en": "Example: If $kylar_manor_secret is 2, it will run cases 2 and 1. -->",
+"es": "Example: If $kylar_manor_secret is 2, it will run cases 2 and 1. -->",
+"p": "Scene Viewer Widgets"
+},
+{
+"en": "/*ToDo: Pregnancy, write once Kylar's reaction to/thoughts on pregnancy is better understood.",
+"es": "/*ToDo: Pregnancy, write once Kylar's reaction to/thoughts on pregnancy is better understood.",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "(_args[0] is \"left_cheek\" or _args[0] is \"right_cheek\") and !$worn.face.type.includes(\"mask\") or",
+"es": "(_args[0] es \"left_cheek\" o _args[0] es \"right_cheek\") and !$worn.face.type.includes(\"mask\") or",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "(_args[0] is \"left_shoulder\" or _args[0] is \"right_shoulder\") and ($worn.upper.exposed gte 1 or $worn.upper.open is 1) and ($worn.under_upper.exposed gte 1 or $worn.under_open is 1) or",
+"es": "(_args[0] is \"left_shoulder\" or _args[0] is \"right_shoulder\") and ($worn.upper.exposed gte 1 or $worn.upper.open is 1) and ($worn.under_upper.exposed gte 1 or $worn.under_open is 1) or",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "_args[0] is \"breasts\" and $worn.upper.exposed gte 1 and ($worn.under_upper.exposed gte 1 or $worn.under_upper.open is 1) or",
+"es": "_args[0] is \"breasts\" and $worn.upper.exposed gte 1 and ($worn.under_upper.exposed gte 1 or $worn.under_upper.open is 1) or",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "_args[0] is \"back\" and ($worn.upper.exposed gte 1 or $worn.upper.state isnot \"waist\") and ($worn.under_upper.exposed gte 1 or $worn.under_upper.state isnot \"waist\") or",
+"es": "_args[0] is \"back\" and ($worn.upper.exposed gte 1 or $worn.upper.state isnot \"waist\") and ($worn.under_upper.exposed gte 1 or $worn.under_upper.state isnot \"waist\") or",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "(_args[0] is \"left_bottom\" or _args[0] is \"right_bottom\") and ($worn.lower.exposed gte 1 or $worn.lower.anus_exposed gte 1) and ($worn.under_lower.exposed gte 1 or !$worn.under_lower.type.includes(\"lower_covering\")) or",
+"es": "(_args[0] is \"left_bottom\" or _args[0] is \"right_bottom\") and ($worn.lower.exposed gte 1 or $worn.lower.anus_exposed gte 1) and ($worn.under_lower.exposed gte 1 or !$worn.under_lower.type.includes(\"lower_covering\")) or",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "_args[0] is \"pubic\" and $worn.lower.exposed gte 1 and ($worn.under_lower.exposed gte 1 or !$worn.under_lower.type.includes(\"lower_covering\")) or",
+"es": "_args[0] is \"pubic\" and $worn.lower.exposed gte 1 and ($worn.under_lower.exposed gte 1 or !$worn.under_lower.type.includes(\"lower_covering\")) or",
+"p": "Widgets Bodywriting"
+},
+{
+"en": "Time.dayState is \"dawn\" or Time.dayState is \"dusk\" ? \"-dawn\" :",
+"es": "Time.dayState es \"dawn\" o Time.dayState es \"dusk\" ? \"-dawn\" :",
+"p": "Widgets Icon Img"
+},
+{
+"en": "_args[0] is \"drinks\" and setup.foodstuff[_food].food.tags.includes(\"drink\") or",
+"es": "_args[0] is \"drinks\" and setup.foodstuff[_food].food.tags.includes(\"drink\") or",
+"p": "Widgets Kitchen"
+},
+{
+"en": "{ requiredValue: 0,\t\tcolor: '',\tpreText: 'Your ',\t\t\t\t\t\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair is short.' },",
+"es": "{ requiredValue: 0,\t\tcolor: '',\tpreText: 'Your ',\t\t\t\t\t\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair is short.' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 100,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair passes your chin, <<fringedescription>>' },",
+"es": "{ requiredValue: 100,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair passes your chin, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 200,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair comes down to your shoulders, <<fringedescription>>' },",
+"es": "{ requiredValue: 200,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair comes down to your shoulders, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 300,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair is quite long and comes down to the top of your chest, <<fringedescription>>' },",
+"es": "{ requiredValue: 300,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair is quite long and comes down to the top of your chest, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 400,\tcolor: '',\tpreText: 'When left natural, your long ',\t\t\tdescription: '<<haircolourtext>>', postText: ' hair hangs down to your nipples, <<fringedescription>>' },",
+"es": "{ requiredValue: 400,\tcolor: '',\tpreText: 'Cuando lo dejas natural, tu largo ',\t\t\tdescription: '<<haircolourtext>>', postText: ' cabello cae hasta tus pezones, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 500,\tcolor: '',\tpreText: 'When left natural, your long ',\t\t\tdescription: '<<haircolourtext>>', postText: ' hair reaches the top of your tummy, <<fringedescription>>' },",
+"es": "{ requiredValue: 500,\tcolor: '',\tpreText: 'Cuando lo dejas natural, tu largo ',\t\t\tdescription: '<<haircolourtext>>', postText: ' cabello llega a la parte superior de tu barriga, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 600,\tcolor: '',\tpreText: 'When left natural, your long ',\t\t\tdescription: '<<haircolourtext>>', postText: ' hair reaches your navel, <<fringedescription>>' },",
+"es": "{ requiredValue: 600,\tcolor: '',\tpreText: 'Cuando lo dejas natural, tu largo ',\t\t\tdescription: '<<haircolourtext>>', postText: ' cabello llega a tu ombligo, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 700,\tcolor: '',\tpreText: 'When left natural, your very long ',\t\tdescription: '<<haircolourtext>>', postText: ' hair reaches your thighs, <<fringedescription>>' },",
+"es": "{ requiredValue: 700,\tcolor: '',\tpreText: 'Cuando lo dejas natural, tu extremadamente largo ',\t\tdescription: '<<haircolourtext>>', postText: ' cabello llega a tus muslos, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 800,\tcolor: '',\tpreText: 'When left natural, your very long ',\t\tdescription: '<<haircolourtext>>', postText: ' hair reaches your knees, <<fringedescription>>' },",
+"es": "{ requiredValue: 800,\tcolor: '',\tpreText: 'Cuando lo dejas natural, tu extremadamente largo ',\t\tdescription: '<<haircolourtext>>', postText: ' cabello llega a tus rodillas, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 900,\tcolor: '',\tpreText: 'When left natural, your extremely long ',\tdescription: '<<haircolourtext>>', postText: ' hair reaches your ankles, <<fringedescription>>' },",
+"es": "{ requiredValue: 900,\tcolor: '',\tpreText: 'Cuando lo dejas natural, tu extremadamente largo ',\tdescription: '<<haircolourtext>>', postText: ' cabello llega a tus tobillos, <<fringedescription>>' },",
+"p": "Characteristics"
+},
+{
+"en": "{ requiredValue: 1000,\tcolor: '',\tpreText: 'When left natural, your ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' hair is so long you need be careful lest you trip on it, <<fringedescription>>' }",
+"es": "{ requiredValue: 1000,\tcolor: '',\tpreText: 'Cuando se deja natural, tu ',\t\t\t\tdescription: '<<haircolourtext>>', postText: ' pelo es tan largo que debes tener cuidado para no tropezar con él, <<fringedescription>>' }",
+"p": "Characteristics"
+},
+{
+"en": "or (_tattooFilter is \"object\" and (_value.featSkip or _value.type isnot _tattooFilter))",
+"es": "or (_tattooFilter is \"object\" and (_value.featSkip or _value.type isnot _tattooFilter))",
+"p": "FeatsUI"
+},
+{
+"en": "or (_tattooFilter is \"text\" and (_value.featSkip or _value.type isnot _tattooFilter))",
+"es": "or (_tattooFilter is \"text\" and (_value.featSkip or _value.type isnot _tattooFilter))",
+"p": "FeatsUI"
+},
+{
+"en": "or (_tattooFilter is \"m\" and (_value.featSkip or _value.gender isnot _tattooFilter))",
+"es": "or (_tattooFilter is \"m\" and (_value.featSkip or _value.gender isnot _tattooFilter))",
+"p": "FeatsUI"
+},
+{
+"en": "or (_tattooFilter is \"f\" and (_value.featSkip or _value.gender isnot _tattooFilter))",
+"es": "or (_tattooFilter is \"f\" and (_value.featSkip or _value.gender isnot _tattooFilter))",
+"p": "FeatsUI"
+},
+{
+"en": "Bailey will try to visit you again on <<rentday>> and wants <<printmoney $rentMoney>><<babyRentDisplay \" plus \" \" for not looking after your children\" \"gold\">>.",
+"es": "Bailey will try to visit you again on <<rentday>> and wants <<printmoney $rentMoney>><<babyRentDisplay \" plus \" \" for not looking after your children\" \"gold\">>.",
+"p": "Widgets Journal"
+},
+{
+"en": "<<case 0>><span class=\"teal\"><<nnpc_His \"Bailey\">> thugs are looking for you.</span>",
+"es": "<<case 0>><span class=\"teal\">Sus thugs are looking for you.</span>",
+"p": "Widgets Journal"
+},
+{
+"en": "<<case 1>><span class=\"lblue\"><<nnpc_His \"Bailey\">> thugs are focused on finding you.</span>",
+"es": "<<case 1>><span class=\"lblue\">Sus thugs are focused on finding you.</span>",
+"p": "Widgets Journal"
+},
+{
+"en": "<<case 2>><span class=\"blue\"><<nnpc_His \"Bailey\">> thugs are frustrated by you.</span>",
+"es": "<<case 2>><span class=\"blue\">Sus thugs are frustrated by you.</span>",
+"p": "Widgets Journal"
+},
+{
+"en": "<<case 3>><span class=\"purple\"><<nnpc_His \"Bailey\">> thugs are making your capture a priority.</span>",
+"es": "<<case 3>><span class=\"purple\">Sus thugs are making your capture a priority.</span>",
+"p": "Widgets Journal"
+},
+{
+"en": "<<case 4>><span class=\"pink\"><<nnpc_His \"Bailey\">> thugs are developing a vendetta against you.</span>",
+"es": "<<case 4>><span class=\"pink\">Sus thugs are developing a vendetta against you.</span>",
+"p": "Widgets Journal"
+},
+{
+"en": "<<default>><span class=\"red\"><<nnpc_His \"Bailey\">> thugs view catching you as their number one priority.</span>",
+"es": "<<default>><span class=\"red\">Sus thugs view catching you as their number one priority.</span>",
+"p": "Widgets Journal"
+},
+{
+"en": "<!-- These values apply if the current value is \"Greater than or equal to\" the specified value. So:",
+"es": "<!-- These values apply if the current value is \"Greater than or equal to\" the specified value. So:",
+"p": "Social"
+},
+{
+"en": "!$stall_stats?.[$_key]?.sold.amount and !$stall_stats?.[$_key]?.sold.amountHistory and",
+"es": "!$stall_stats?.[$_key]?.sold.amount and !$stall_stats?.[$_key]?.sold.amountHistory and",
+"p": "Statistics"
+},
+{
+"en": "has: $player.virginity.temple isnot true and $temple_rank isnot \"prospective\" and $temple_rank isnot undefined,",
+"es": "has: $player.virginity.temple isnot true and $temple_rank isnot \"prospective\" and $temple_rank isnot undefined,",
+"p": "Traits"
+},
+{
+"en": "has: $templePromised isnot \"\" and $player.virginity.temple is true,",
+"es": "has: $templePromised isnot \"\" and $player.virginity.temple is true,",
+"p": "Traits"
+},
+{
+"en": "has: $sexStats.anus.pregnancy.motherStatus is 2 or $sexStats.vagina.pregnancy.motherStatus is 2,",
+"es": "has: $sexStats.anus.pregnancy.motherStatus is 2 or $sexStats.vagina.pregnancy.motherStatus is 2,",
+"p": "Traits"
+},
+{
+"en": "has: ($sexStats.anus.pregnancy.motherStatus is 1 or $sexStats.vagina.pregnancy.motherStatus is 1) and !($sexStats.anus.pregnancy.motherStatus is 2 or $sexStats.vagina.pregnancy.motherStatus is 2),",
+"es": "has: ($sexStats.anus.pregnancy.motherStatus is 1 or $sexStats.vagina.pregnancy.motherStatus is 1) and !($sexStats.anus.pregnancy.motherStatus is 2 or $sexStats.vagina.pregnancy.motherStatus is 2),",
+"p": "Traits"
+},
+{
+"en": "text: \"You have given birth to little critters<<if $sexStats.anus.pregnancy.motherStatus is 1 and $sexStats.vagina.pregnancy.motherStatus is 1>> <span class='lewd'>in multiple places in your body</span><</if>><span class='hidden'></span>.\",",
+"es": "text: \"You have given birth to little critters<<if $sexStats.anus.pregnancy.motherStatus is 1 and $sexStats.vagina.pregnancy.motherStatus is 1>> <span class='lewd'>in multiple places in your body</span><</if>><span class='hidden'></span>.\",",
+"p": "Traits"
+},
+{
+"en": "has: !($harpy gte 6 and $birdFly gte 1) and ($angel gte 6 or $fallenangel gte 2 or $demon gte 6 or $harpy gte 6),",
+"es": "has: !($harpy gte 6 and $birdFly gte 1) and ($angel gte 6 or $fallenangel gte 2 or $demon gte 6 or $harpy gte 6),",
+"p": "Traits"
+},
+{
+"en": "has: $syndromekylar gte 1 and (C.npc.Kylar.state isnot \"prison\" or $location is \"prison\"),",
+"es": "has: $syndromekylar gte 1 and (C.npc.Kylar.state isnot \"prison\" or $location is \"prison\"),",
+"p": "Traits"
+},
+{
+"en": "text: \"Gwylan's presence makes you feel safe. <<nnpc_His 'Gwylan'>> requests are hard to resist. Beneficial hypnosis traits last longer.\",",
+"es": "text: \"La presencia de Gwylan te hace sentir seguro. Sus peticiones son difíciles de resistir. Los rasgos hipnóticos beneficiosos duran más.\"",
+"p": "Traits"
+},
+{
+"en": "has: $acceptance_tomgirl gte 100 and $acceptance_penis_small gte 1000 and $player.penissize lte 2,",
+"es": "has: $acceptance_tomgirl gte 100 and $acceptance_penis_small gte 1000 and $player.penissize lte 2,",
+"p": "Traits"
+},
+{
+"en": "has: $acceptance_breasts_tiny gte 1000 and $player.breastsize lte 0 and $player.sex is \"f\",",
+"es": "has: $acceptance_breasts_tiny gte 1000 and $player.breastsize lte 0 and $player.sex is \"f\",",
+"p": "Traits"
+},
+{
+"en": "find a section in backComp widget labeled: v0.3.11.4 creampie.npc.penis and tentacle fix",
+"es": "find a section in backComp widget labeled: v0.3.11.4 creampie.npc.penis and tentacle fix",
+"p": "Widgets physicalAdjustments"
+},
+{
+"en": "And REMOVE it or comment it out -->",
+"es": "Y REMOVE it o comment it out -->",
+"p": "Widgets physicalAdjustments"
+},
+{
+"en": "/* The whole bathe-the-child scene: shared intro, one of four flavours",
+"es": "/* The whole bathe-the-child scene: shared intro, one of four flavours",
+"p": "ChildrenEvents"
+},
+{
+"en": "(gentle/shampoo/calm/tantrum), shared wrap-up, and the right prop for each.",
+"es": "(gentle/shampoo/calm/tantrum), shared wrap-up, and the right prop for each.",
+"p": "ChildrenEvents"
+},
+{
+"en": "Optional arg picks the flavour; leave it out for a random one. */",
+"es": "Optional arg picks the flavour; leave it out for a random one. */",
+"p": "ChildrenEvents"
+},
+{
+"en": "/*args[0] - filter in the form of an object ({location, donor, excludeUnhatched: true to also exclude unhatched eggs})",
+"es": "/*args[0] - filter in the form of an object ({location, donor, excludeUnhatched: true to also exclude unhatched eggs})",
+"p": "Widgets children"
+},
+{
+"en": "args[1] - \"both\" to include unrelated children or \"only\" to exclude the player children",
+"es": "args[1] - \"both\" para incluir hijos no relacionados o \"only\" para excluir a los hijos del jugador",
+"p": "Widgets children"
+},
+{
+"en": "Results are ordered by birth, so _childrenIds.last() is the newest birth. Unhatched eggs come first.*/",
+"es": "Los resultados están ordenados por fecha de nacimiento, por lo que _childrenIds.last() es el nacimiento más reciente. Los huevos sin eclosionar aparecen primero.*/",
+"p": "Widgets children"
+},
+{
+"en": "args[3] - \"both\" to include unrelated children or \"only\" to exclude the player children",
+"es": "args[3] - \"both\" para incluir hijos no relacionados o \"only\" para excluir a los hijos del jugador",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s gurgling and attempting to make sounds to <<childherself>>.",
+"es": "<<childHe>> gorgotea y trata de hacer sonidos a <<childherself>>.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> is looking ready for a bath.",
+"es": "<<childHe>> está listo para un baño.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s lying on <<childhis>> belly and flailing about.",
+"es": "<<childHe>> yace sobre su barriga agitándose.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s turning and tossing in <<childhis>> sleep by a <<childtoy $location _toyid \"lowercase\">>.",
+"es": "<<childHe>> da vueltas y se tira en su sueño junto a un <<childtoy $location _toyid \"lowercase\">>.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s <<childcry _rng>>. There's a <<childtoy $location _toyid \"lowercase\">> on the floor nearby.",
+"es": "<<childHe>>'s <<childcry _rng>>. Hay un <<childtoy $location _toyid \"lowercase\">> en el piso cercano.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s looking at a <<childtoy $location _toyid \"lowercase\">> with an unsure expression.",
+"es": "<<childHe>> mira a un <<childtoy $location _toyid \"lowercase\">> con expresión indecisa.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s playing happily looking between the clown and you.",
+"es": "<<childHe>> juega felizmente, alternando la mirada entre el payaso y tú.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s playing happily with the clown, pulling its cord and making it chuckle every now and then.",
+"es": "<<childHe>> juega felizmente con el payaso, tirando de su cuerda y haciéndolo reír de vez en cuando.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s laughing and reaching for something unseen.",
+"es": "<<childHe>> ríe y alcanza algo invisible.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s has figured out that they're in a video game (This is an error, please report).",
+"es": "<<childHe>> ha descubierto que están en un videojuego (Esto es un error, por favor informe).",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s watching you with a curious expression.",
+"es": "<<childHe>> te mira con una expresión curiosa.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s watching you with a longing expression.",
+"es": "<<childHe>> te mira con una expresión deseosa.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s staring out of the cave.",
+"es": "<<childHe>> mira por la boca de la cueva.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s sitting alone and snapping at any who come near.",
+"es": "<<childHe>> está sentado solo y muerde a cualquiera que se acerque.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s looking at a _toyName with curiosity.",
+"es": "<<childHe>> mira con curiosidad a un _toyName.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> sniffs the _toyName and bats it experimentally.",
+"es": "<<childHe>> olfatea el _toyName y lo batea experimentalmente.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> sniffs the rope, then gives it an experimental nip.",
+"es": "<<childHe>> olfatea la cuerda, luego le da un pellizco experimental.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> sniffs the bone, then begins licking it.",
+"es": "<<childHe>> olfatea el hueso, luego comienza a lamerlo.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s nudging a ball closer to you.",
+"es": "<<childHe>> empuja una pelota más cerca de ti.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> nuzzles the ball and rolls it along the ground.",
+"es": "<<childHe>> acaricia la pelota y la hace rodar por el suelo.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> seems agitated and pecks at <<childhis>> wings.",
+"es": "<<childHe>> parece agitado y picotea sus alas.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>> stares out at the perch.",
+"es": "<<childHe>> mira fijamente la percha.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s dipping <<childhis>> legs in the rainwater pool.",
+"es": "<<childHe>> se sumerge las piernas en la piscina de agua de lluvia.",
+"p": "Widgets children"
+},
+{
+"en": "gumming on a piece of lurker meat.",
+"es": "masticando un trozo de carne de lurker.",
+"p": "Widgets children"
+},
+{
+"en": "pecking at a piece of lurker meat.",
+"es": "picoteando un trozo de carne de lurker.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s trying to climb onto the swing.",
+"es": "<<childHe>> está tratando de subirse al columpio.",
+"p": "Widgets children"
+},
+{
+"en": "<<childHe>>'s looking at the preening toy.",
+"es": "<<childHe>> mira el juguete para arreglarse las plumas.",
+"p": "Widgets children"
+},
+{
+"en": "/* Hospital birth (human). 2-4 = the birth, 6-8 = Bailey drives you home; if Alex",
+"es": "/* Hospital birth (human). 2-4 = the birth, 6-8 = Bailey drives you home; if Alex",
+"p": "Pregnancy Birth Hospital"
+},
+{
+"en": "/* Forest shop birth (human). Gwylan delivers with herbs. 3-4 = the birth.",
+"es": "/* Forest shop birth (human). Gwylan delivers with herbs. 3-4 = the birth.",
+"p": "Pregnancy Birth Forest Shop"
+},
+{
+"en": "\"Your baby is healthy,\" the doctor says. \"There's responsiveness, with plenty of activity. There's ample fluid as well, so it should be a normal pregnancy.\"<<llstress>><<stress -8>>",
+"es": ":\"Tu bebé está sano\", dice el doctor. \"Hay reactividad, con bastante actividad. También hay suficiente líquido, por lo que debería ser un embarazo normal.\"<<llstress>><<stress -8>>",
+"p": "Pregnancy ultrasound 2"
+},
+{
+"en": "\"Look, there's movement,\" the doctor says. \"Can you see the toes?\" You look at the screen, and see a paw. It almost looks like it is waving at you. You can feel what you see on the screen as well, happening inside your body. <<llstress>><<stress -7>>",
+"es": ":\"Mira, hay movimiento\", dice el doctor. \"¿Puedes ver los dedos?\" Miras la pantalla y ves una pata. Parece que casi te está saludando. Puedes sentir lo que ves en la pantalla, sucediendo dentro de tu cuerpo.<<llstress>><<stress -7>>",
+"p": "Pregnancy ultrasound 2"
+},
+{
+"en": "\"Your child is growing well,\" Harper continues. \"Make sure to take healthy choices right now. The baby's growth depends entirely on your body, and taking care of it will assure a healthy development. It's especially important that you take care with such an unusual pregnancy.\"",
+"es": ":\"Tu hijo crece bien\", continúa Harper. \"Asegúrate de tomar decisiones saludables ahora mismo. El crecimiento del bebé depende enteramente de tu cuerpo, y cuidarlo asegurará un desarrollo saludable. Es especialmente importante que te cuides con tal embarazo inusual.\"",
+"p": "Pregnancy ultrasound 2"
+},
+{
+"en": "On the screen you can see your child moving around, legs switching positions. There's a sudden jerk. \"Hiccups,\" Harper assures you.",
+"es": "En la pantalla puedes ver a tu hijo moviéndose, cambiando las posiciones de las piernas. Hay un movimiento brusco. \"Tragando saliva,\" te asegura Harper.",
+"p": "Pregnancy ultrasound 2"
+},
+{
+"en": "/* Alex drive-home. Branches in from Hospital 5 when Alex is the father; reuses the",
+"es": "/* Alex drive-home. Branches in from Hospital 5 when Alex is the father; reuses the",
+"p": "Pregnancy Birth Hospital Alex"
+},
+{
+"en": "/* Player cradles their newborn(s), by litter size. Optional arg = who places the",
+"es": "/* Player cradles their newborn(s), by litter size. Optional arg = who places the",
+"p": "Pregnancy Widgets"
+},
+{
+"en": "/* The rush of joy after birth, shown when dissociating. Pairs with",
+"es": "/* The rush of joy after birth, shown when dissociating. Pairs with",
+"p": "Pregnancy Widgets"
+},
+{
+"en": "/* The helper showing you how to change & bathe the newborn(s). Same in the",
+"es": "/* The helper showing you how to change & bathe the newborn(s). Same in the",
+"p": "Pregnancy Widgets"
+},
+{
+"en": "(($settings.incompletePregnancyEnabled and C.npc[$_name].pregnancy.enabled is undefined and !setup.pregnancy.ignoresIncompleteCheck.includes($_name)) or",
+"es": "(($settings.incompletePregnancyEnabled and C.npc[$_name].pregnancy.enabled is undefined and !setup.pregnancy.ignoresIncompleteCheck.includes($_name)) or",
+"p": "Pregnancy2"
+},
+{
+"en": "or ($NPCName[_npcId].nam is \"Great Hawk\" and $settings.namedBeasts.greathawk.monsterChance is 0)",
+"es": "o ($NPCName[_npcId].nam es \"Great Hawk\" y $settings.namedBeasts.greathawk.monsterChance es 0)",
+"p": "Widgets Settings"
+},
+{
+"en": "A fully optimized field with 5x multiplier yields 500 crops on average. -->",
+"es": "A fully optimized field with 5x multiplier yields 500 crops on average. -->",
+"p": "Widgets Tending"
+},
+{
+"en": "* Renders the given widget (arg0) and registers it as a dynamic widget, which will be re-rendered dynamically",
+"es": "* Renders the given widget (arg0) and registers it as a dynamic widget, which will be re-rendered dynamically",
+"p": "Dynamic Rendering Widget"
+},
+{
+"en": "<<His>> mouth hangs open for a moment, as if <<he>> wants to say something else. <<He>> quickly wraps <<his>> arms around you, squeezing tight. \"I... I need to get back to it. Stay dry and warm. I'll see you soon, right?\" <<he>> asks. You give <<him>> a smile and nod.",
+"es": "<<He>> deja la boca abierta por un momento, como si quisiera decir otra cosa. <<He>> envuelve rápidamente sus brazos a tu alrededor, apretando fuerte. \"I... I need to get back to it. Stay dry and warm. I'll see you soon, right?\" <<he>> pregunta. Le das una sonrisa y asientes.",
+"p": "Passout Beach Hypothermia Robin End"
+},
+{
+"en": "($foxCrimeLimit is undefined or $foxCrimeLimit lt 3) and",
+"es": "($foxCrimeLimit is undefined or $foxCrimeLimit lt 3) and",
+"p": "Widgets"
+},
+{
+"en": "<!-- The \"game\\04-Variables\\variables-start2.twee\" descriptions for hair and fringe length have their growth values",
+"es": "<!-- The \"game\\04-Variables\\variables-start2.twee\" descriptions for hair and fringe length have their growth values",
+"p": "Widgets"
+},
+{
+"en": "/* We have lists of remarks separated based on contextual relevance to let the user determine what's needed and offer variety without repeating ourselves.",
+"es": "/* We have lists of remarks separated based on contextual relevance to let the user determine what's needed and offer variety without repeating ourselves.",
+"p": "Body Comment Random Flavour Text Widgets"
+},
+{
+"en": "/* Bite-sized events based on the current season and weather. Made to be easily expandable and using the new event pool system.",
+"es": "/* Bite-sized events based on the current season and weather. Made to be easily expandable and using the new event pool system.",
+"p": "Ambient Weather And Seasonal Event Widgets"
+},
+{
+"en": "* Winter events and Snow events are not mutually exclusive. Rain, however, overrides other seasonal event pools. In the future, every season and weather combination could have a unique pool.",
+"es": "* Los eventos de Invierno y los eventos de Nieve no son mutuamente excluyentes. La lluvia, sin embargo, anula otras colecciones de eventos estacionales. En el futuro, cada combinación de estación y clima podría tener una colección única.",
+"p": "Ambient Weather And Seasonal Event Widgets"
+},
+{
+"en": "* Future-proofed for snow outside of the Winter season.",
+"es": "* Preparado para la nieve fuera de la temporada de Invierno.",
+"p": "Ambient Weather And Seasonal Event Widgets"
+},
+{
+"en": "\"That young doctor smelled like cow manure the other afternoon,\" a <<person>> whispers. \"Does <<nnpc_he \"Harper\">> live on a farm or something!?\"",
+"es": "\"Ese joven doctor olía a estiércol de vaca la otra tarde\", susurra <<un>> <<person>>. \"¿<<nnpc_he",
+"p": "Asylum Socialise"
+},
+{
+"en": "<span class=\"red\"><i>It's lonely in the woods. Eden just wants company.</i>",
+"es": "<span class=\"red\"><i>It's lonely in the woods. Eden just wants company.</i>",
+"p": "Forest Cabin"
+},
+{
+"en": "<span class=\"blue\">The gate is loose enough that one more good kick will set you free. However, you'll need to wait until Eden's distracted.</span>",
+"es": "<span class=\"blue\">La puerta está lo suficientemente suelta como para que una buena patada más te libere. Sin embargo, tendrás que esperar hasta que Eden se distraiga.</span>",
+"p": "Eden Caged"
+},
+{
+"en": "Despite the uncomfortable position, you curl up on the layers of blankets and close your eyes. Soon enough, you drift off to sleep.",
+"es": "A pesar de la posición incómoda, te acurrucas en las capas de mantas y cierras los ojos. Muy pronto, te vas a dormir.",
+"p": "Eden Caged"
+},
+{
+"en": "It's too risky. You should try again when Eden is distracted with something else.",
+"es": "Es demasiado arriesgado. Deberías volver a intentarlo cuando Eden se distraiga con otra cosa.",
+"p": "Eden Caged"
+},
+{
+"en": "Alone with only Eden's snores to keep you company, you wonder what to do.",
+"es": "Solo con los ronquidos de Eden para hacerte compañía, te preguntas qué hacer.",
+"p": "Eden Caged"
+},
+{
+"en": "<span class=\"red\">You don't know when <<he>> started swinging a small red pendant in front of you. It's hard to focus. Your eyelids feel heavy.</span>",
+"es": "<span class=\"red\">No sabes cuándo <<he>> comenzó a balancear un pequeño colgante rojo frente a ti. Es difícil concentrarse. Tus párpados se sienten pesados.</span>",
+"p": "Forest Gwylan Ritual Forced"
+},
+{
+"en": "<<He>> smiles. \"Supposedly, the bird is above it all. Yet, when all is said and done, they fly down to pick at the same scraps as the rats.",
+"es": "<<He>> sonríe. \"Supuestamente, el pájaro está por encima de todo. Sin embargo, cuando todo está dicho y hecho, vuelan hacia abajo para picar los mismos restos que las ratas\".",
+"p": "Gwylan Talk Clothes Mask"
+},
+{
+"en": "\"Don't bother getting dressed,\" <<he>> calls from the door to the shop. \"You're not going anywhere, <<pcpetname \"Gwylan\" \"name\">>. We have work to do.\"",
+"es": "\"No te molestes en vestirte\", <<he>> llama desde la puerta de la tienda. \"No vas a ir a ninguna parte, <<pcpetname",
+"p": "Gwylan Chastity Removal Gold 5"
+},
+{
+"en": "<<hypnosisText \"<span class='red'>The worry in <<his>> voice is palpable, and sends a needle of guilt through your heart. You can't help yourself.</span>\">>",
+"es": "<<hypnosisText \"<span class='red'>La preocupación en su voz es palpable y envía una aguja de culpa a través de tu corazón. No puedes evitarlo.</span>\">>",
+"p": "Gwylan Forest Run Clearing"
+},
+{
+"en": "You may run around and play pretend with whomever you so wish, but in the end, you <i>will</i> return to me. It's what you promised me, my love. And no promise for or against me has ever been broken.\"",
+"es": "\"Puedes correr por ahí y jugar a ser alguien con quien quieras, pero al final <i>vas</i> a volver conmigo. Es lo que me prometiste, mi amor. Y ninguna promesa a favor o en contra mía ha sido jamás quebrantada.\"",
+"p": "Forest Shop Taken Start 3"
+},
+{
+"en": "\"You're welcome to purchase them, if you like,\" <<he>> says. \"The shop showed them to you for a reason, after all.<<if $adultshopunlocked>> Sirris runs a good business, but it's a wide world of adult merchandise, and I'm sure there's holes in <<nnpc_his \"Sirris\">> collection that I could fill.\"",
+"es": "\"Eres bienvenid<<o>> a comprarlos si quieres\", <<he>> dice. \"La tienda te los mostró por una razón, después de todo.<<if $adultshopunlocked>> Sirris tiene un buen negocio, pero es un mundo amplio de mercancía para adultos, y estoy seguro de que hay huecos en la colección de <<nnpc_him",
+"p": "Forest Shop Sex Toys Intro 2"
+},
+{
+"en": "toPlayer:\tpathfinds to the player every turn",
+"es": "toPlayer:\tpathfinds to the player every turn",
+"p": "Forest Shop Hunt Widgets"
+},
+{
+"en": "id: the actor's numerical ID, also their array number",
+"es": "id: the actor's numerical ID, also their array number",
+"p": "Forest Shop Hunt Widgets"
+},
+{
+"en": "type: the internal type of actor. \"eden\", \"gwylan\", \"mannequin\", etc",
+"es": "type: the internal type of actor. \"eden\", \"gwylan\", \"mannequin\", etc",
+"p": "Forest Shop Hunt Widgets"
+},
+{
+"en": "<!-- Purposefully does not use the actual shop location icons used in the shopHunt sequence.",
+"es": "<!-- Purposefully does not use the actual shop location icons used in the shopHunt sequence.",
+"p": "Forest Shop Widgets"
+},
+{
+"en": "Clarity of clothing type is more important, given the links themselves don't specify. -->",
+"es": "Clarity of clothing type is more important, given the links themselves don't specify. -->",
+"p": "Forest Shop Widgets"
+},
+{
+"en": "/* ToDo: Gwylan - Telling Gwylan about misc troubles. Pool of possible scenes based on trauma, traits, etc. Could unlock hypnosis services.",
+"es": "/* ToDo: Gwylan - Telling Gwylan about misc troubles. Pool of possible scenes based on trauma, traits, etc. Could unlock hypnosis services.",
+"p": "Gwylan Widgets"
+},
+{
+"en": "(($bird?.hunts?.estate is \"complete\" and !$gwylanTalked.includes(\"heist_silver\")) or",
+"es": "((($bird?.hunts?.estate is \"complete\" and !$gwylanTalked.includes(\"heist_silver\")) or",
+"p": "Gwylan Widgets"
+},
+{
+"en": "($lakestealgold is 1 and !$gwylanTalked.includes(\"heist_gold\")) or",
+"es": "(($lakestealgold is 1 and !$gwylanTalked.includes(\"heist_gold\")) or",
+"p": "Gwylan Widgets"
+},
+{
+"en": "\"someone in a rush dropping a stack of papers.\",",
+"es": "\"someone in a rush dropping a stack of papers.\",",
+"p": "Gwylan Widgets"
+},
+{
+"en": "\"The wind picks up, and visibility drops as a snow squall rolls in.\",",
+"es": "\"The wind picks up, and visibility drops as a snow squall rolls in.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You don't remember when it started raining.\",",
+"es": "\"You don't remember when it started raining.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"The wind picks up, and it starts to rain.\",",
+"es": "\"The wind picks up, and it starts to rain.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You don't remember when the fog rolled in. It's already hard to see.\",",
+"es": "\"You don't remember when the fog rolled in. It's already hard to see.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"An inexplicable wind picks up, and a fog rolls in.\",",
+"es": "\"An inexplicable wind picks up, and a fog rolls in.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Even if I have to drag you there myself.\",",
+"es": "\"Even if I have to drag you there myself.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Run. Forget that you have nowhere to go. Run.\",",
+"es": "\"Run. Forget that you have nowhere to go. Run.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"The light will consume you, slowly, painfully.\",",
+"es": "\"La luz te consumirá, lentamente y con dolor.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"We're glad to see you again. We missed you, you know.\",",
+"es": "\"Nos alegra verte otra vez. Te extrañamos, lo sabes.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Do you remember? Of course you do. Of course you don't.\",",
+"es": "\"¿Te acuerdas? Por supuesto que sí. Por supuesto que no.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"What a terrible song, and you're not the one playing it.\",",
+"es": "\"Qué canción tan terrible, y tú no eres quien la toca.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"The pure and the corrupt are at ends, but the end itself remains the same.\",",
+"es": "\"Los puros y los corruptos están en extremos opuestos, pero el fin mismo permanece igual.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Bereft of name. Bereft of hope.\",",
+"es": "\"Bereft of name. Bereft of hope.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Love will grind hearts of stone to dust.\",",
+"es": "\"Love will grind hearts of stone to dust.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"The chains tighten as the tide rolls in.\",",
+"es": "\"The chains tighten as the tide rolls in.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You're so afraid to say you love <<phim>>. You may never get the chance.\",",
+"es": "\"Tienes tanto miedo de decir que amas a <<phim>>. Quizás nunca tendrás la oportunidad.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Again. And again. And again. And again. And again. And again. And again. And again. And...\"",
+"es": "\"De nuevo. Y de nuevo. Y de nuevo. Y de nuevo. Y de nuevo. Y de nuevo. Y de nuevo. Y de nuevo. Y de nuevo. Y...\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"<<He>> barely manages to speak. \\\"If... if you... I'm going to...\\\"\",",
+"es": "\"<<He>> barely manages to speak. \\\"If... if you... I'm going to...\\\"\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"<<He>> laughs. \\\"I love it when you're rough!\\\"\",",
+"es": "\"<<He>> laughs. \\\"I love it when you're rough!\\\"\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"<<He>> lets out a clearly fake yawn. \\\"Already bored of the foreplay.\\\"\",",
+"es": "\"<<He>> lets out a clearly fake yawn. \\\"Already bored of the foreplay.\\\"\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"<<He>> speaks. \\\"Just relax, and let me take care of this.\\\"\",",
+"es": "\"<<He>> speaks. \\\"Just relax, and let me take care of this.\\\"\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Join me, why don't you? It's not far.\",",
+"es": "\"Join me, why don't you? It's not far.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"All that matters is the blissful present.\",",
+"es": "\"All that matters is the blissful present.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"What is within is greater than what is without.\",",
+"es": "\"What is within is greater than what is without.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"I'm glad to see you again. I missed you, you know.\",",
+"es": "\"I'm glad to see you again. I missed you, you know.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Never to see the moon again.\",",
+"es": "\"Jamás volver a ver la luna.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"And you are wedded to calamity.\"",
+"es": "\"Y estás casado con el desastre.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"I was <<nnpc_his \\\"Sydney\\\">> only friend, in that dark place beyond the trees.\",",
+"es": "\"Fui su única amiga, en ese lugar oscuro más allá de los árboles.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You think you can trust <<nnpc_him \\\"Sydney\\\">>. That's hilarious, but no one's laughing.\",",
+"es": "\"Crees que puedes confiar en <<nnpc_lo \\\"Sydney\\\">>. Es gracioso, pero nadie está riendo.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Close your eyes and sleep, and only then will you truly see. I learned that from <<nnpc_him \\\"Sydney\\\">>.\"",
+"es": "\"Cierra los ojos y duerme, y solo entonces verás realmente. Lo aprendí de <<nnpc_he \\\"Sydney\\\">>.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"The Elk fancies itself the predator.\",",
+"es": "\"El ciervo se cree que es el depredador.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"All the world's to defile.\",",
+"es": "\"All the world's to defile.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"Behind silver masks, a thief on a string. Beside the Elk basks, <span class=\\\"tentacle\\\">As One</span> broken wing.\",",
+"es": "\"Detrás de máscaras de plata, un ladrón en una cuerda. Al lado del alce se relaja, <span class=\\\"tentacle\\\">Como Uno</span> con el ala rota.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"The fox feeds the elk willingly.\",",
+"es": "\"El zorro alimenta al alce voluntariamente.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You've made <<nnpc_his 'Avery'>> bed. You will die in it.\",",
+"es": "\"Te has acostado con él. Morirás en su cama.\",",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You won't rise with <<nnpc_him 'Avery'>> in rapture. You will be left behind.\"",
+"es": "\"No te elevarás junto con <<nnpc_lo 'Avery'>> en éxtasis. Te quedarás atrás.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"All the gold in the world only made <<nnpc_him 'Avery'>> fall faster.\",",
+"es": "\"Todo el oro del mundo solo hizo que <<nnpc_lo 'Avery'>> cayera más rápido.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"You understand. To succumb to the weight of the world is the only justice.\"",
+"es": "\"Lo entiendes. Ceder al peso del mundo es la única justicia.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "\"It was a virtue to cast <<nnpc_him 'Avery'>> to the bottom.\",",
+"es": "\"Fue una virtud arrojar a <<nnpc_lo 'Avery'>> al fondo.\"",
+"p": "Widgets Wraith"
+},
+{
+"en": "'\"Y-you know, I might have something for that. Just let me know,\"',",
+"es": "'\"Y-yo sé, quizás tengo algo para eso. Solo avísame,\",",
+"p": "Mason Chastity Prompt"
+},
+{
+"en": "'\"M-my offer still stands. If you need out of that, I could help,\"',",
+"es": "'\"Mi oferta sigue vigente. Si necesitas salir de eso, puedo ayudar,\",",
+"p": "Mason Chastity Prompt"
+},
+{
+"en": "Your _clothes[0].name and _clothes[1].name are lying on the ground behind a rock.",
+"es": "Tu _clothes[0].name and _clothes[1].name están tirados en el suelo detrás de una roca.",
+"p": "Widgets Lake"
+},
+{
+"en": "<<alarmstate '<span class=\"red\">The <<wolf_cave_plural>> aren\\'t willing to join the fray.</span>'>>",
+"es": "<<alarmstate '<span class=\"red\">The <<wolf_cave_plural>> aren\\'t willing to join the fray.</span>'>>",
+"p": "Wolf Cave Bear Fight"
+},
+{
+"en": "\"Come,\" <<bhe>> says. \"Visit pups den now.\" Cradling the bundle of pups, the Black Wolf leads you through the tunnel to the pups den, where the newborns join the rest of the young pups in the pack. \"Will rest here for a while,\" the Black Wolf says. \"Won't leave their side.\"",
+"es": "\"Ven\", dice <<bhe>>. \"Visita la guarida de los cachorros ahora.\" Cradling the bundle of pups, el Lobo Negro te lleva a través del túnel hasta la guarida de los cachorros, donde los recién nacidos se unen al resto de los cachorros jóvenes de la manada. \"Descansaremos aquí por un tiempo\", dice el Lobo Negro. \"No nos alejaremos de su lado.\"",
+"p": "Pregnancy Birth Black Wolf 3"
+},
+{
+"en": "\"Come,\" <<bhe>> says. \"Show <<ppackbrother>> pups den.\" Cradling the bundle of pups, the Black Wolf leads you through the tunnel to another secluded chamber. The den appears to house all the young and newborn pups from the pack, as well as the <<wolf_cave_plural>> who look after them. \"Will rest here for a while,\" the Black Wolf says. \"Won't leave their side.\"",
+"es": "\"Ven\", <<blo>> dice. \"Muestra <<ppackbrother>> la guarida de los cachorros.\" Cradling the bundle of pups, el Lobo Negro te lleva a través del túnel a otra cámara aislada. La guarida parece albergar a todos los cachorros jóvenes y recién nacidos de la manada, así como al <<wolf_cave_plural>> que los cuida. \"Descansaré aquí por un tiempo\", dice el Lobo Negro. \"No me iré de su lado.\"",
+"p": "Pregnancy Birth Black Wolf 3"
+},
+{
+"en": "You lightly tremble, and <<bhe>> begins cooing quietly to you.",
+"es": "Tiemblas ligeramente, y <<blo>> comienza a arrullarte en silencio.",
+"p": "Bird Tower Bask"
+},
+{
+"en": "\"Your combined voices are a masterful symphony that rips through the moor.\",",
+"es": "\"Vuestros voces combinadas son una sinfonía magistral que rasga la moor.\",",
+"p": "Bird Tower Sing"
+},
+{
+"en": "\"<<bHe>> gives you an encouraging nudge as you sing.\",",
+"es": "\"<<bHe>> gives you an encouraging nudge as you sing.\",",
+"p": "Bird Tower Sing"
+},
+{
+"en": "\"Your voice clashes with <<bhis>> own. <<bHe>> continues unabated.\",",
+"es": "«Tu voz choca con la suya. <<blo>> continúa sin cesar»,",
+"p": "Bird Tower Sing"
+},
+{
+"en": "<<case \"meek\">>\"C-can we make it softer? It's kind of... rough,\" you say.",
+"es": "<<case \"meek\">>\"C-can we make it softer? It's kind of... rough,\" you say.",
+"p": "Bird Tower Build Nest 2"
+},
+{
+"en": "<span class=\"green\">You duck.</span> <<bHis>> talons swipe at your back, narrowly missing as you scramble away towards the back of the tower. There's a hole in the wall which you <<= $bodysize gte 3 ? \"just barely manage to squeeze yourself\" : $bodysize gte 2 ? \"crawl\" : \"roll\">> into. The <<beasttype>> shrieks and claws at the opening<<= $bodysize gte 3 ? \", managing to scratch your leg before you can pull it away.<<pain 8>><<ggpain>>\" : \". <<bHe>> can't reach you this far in, but that doesn't give you much comfort when you see the deep grooves <<bhis>> talons leave in the stone.\">><<stress 6>><<trauma 6>><<gstress>><<gtrauma>>",
+"es": "<span class=\"green\">Te agachas.</span> Sus <<blo>> garras se deslizan por tu espalda, te raspan apenas mientras te alejas hacia la parte posterior de la torre. Hay un agujero en la pared por el que <<= $bodysize gte 3 ? \"just barely manage to squeeze yourself\" : $bodysize gte 2 ? \"crawl\" : \"roll\">> entras. El <<beasttype>> grita y <<blo>> garras contra la apertura<<= $bodysize gte 3 ? \", logrando rasparte pierna antes de que puedas apartarla.<<pain 8>><<ggpain>>\" : \". <<bHe>> no puede alcanzarte desde tan lejos, pero eso no te da mucha comodidad cuando ves las profundas marcas <<blo>> garras dejan en la piedra.\">><<stress 6>><<trauma 6>><<gstress>><<gtrauma>>",
+"p": "Bird Tower Forcefeed Refuse"
+},
+{
+"en": "\"The wild beckons me, and I can only sing in response.\",",
+"es": "\"The wild beckons me, and I can only sing in response.\",",
+"p": "Widgets Bird"
+},
+{
+"en": "\"The winds call me, and I cannot answer.\",",
+"es": "\"The winds call me, and I cannot answer.\",",
+"p": "Widgets Bird"
+},
+{
+"en": "\"Looks valuable. Made me think of you.\",",
+"es": "\"Looks valuable. Made me think of you.\",",
+"p": "Widgets Bird"
+},
+{
+"en": "\"Don't understand landbound tastes, but for you...\",",
+"es": "\"Don't understand landbound tastes, but for you...\",",
+"p": "Widgets Bird"
+},
+{
+"en": "\"It's food, you should eat it.\",",
+"es": "\"It's food, you should eat it.\",",
+"p": "Widgets Bird"
+},
+{
+"en": "\"S-sorry to mention it again, but, um... Is there any chance you've reconsidered my suggestion, a-about giving me some money back when I win?\" you ask.",
+"es": "\"S-sorry to mention it again, but, um... ¿Hay alguna posibilidad de que hayas reconsiderado mi sugerencia de devolverme algo de dinero cuando gane?\", preguntas.",
+"p": "Estate Cards Suggest Betting Again"
+},
+{
+"en": "estate_cards_end: \"sex\" (\"oral\" setter is ignored), or \"sex_safe\" (\"oral\" can replace it)",
+"es": "estate_cards_end: \"sex\" (\"oral\" setter is ignored), or \"sex_safe\" (\"oral\" can replace it)",
+"p": "Widgets Blackjack"
+},
+{
+"en": "Desc: The PC has lost, and Wren took his reward. PC lost",
+"es": "Desc: The PC has lost, and Wren took his reward. PC lost",
+"p": "Widgets Blackjack"
+},
+{
+"en": "a turn is stale once the player goes into the cheating menu",
+"es": "un turno se vuelve estancado una vez que el jugador entra en el menú de trampa",
+"p": "Widgets Blackjack"
+},
+{
+"en": "this is to prevent peeking checks/suspicion increase from just going back into the same menu",
+"es": "esto es para evitar que las comprobaciones de espionaje/aumento de sospecha ocurran simplemente volviendo al mismo menú",
+"p": "Widgets Blackjack"
+},
+{
+"en": "ideally, I'd just have the cheating options open a window like with the Help and Options tab",
+"es": "idealmente, solo tendría las opciones de trampa abiertas en una ventana como con la pestaña Ayuda y Opciones",
+"p": "Widgets Blackjack"
+},
+{
+"en": "/* NOT included in totalBetMoneyLost, counts all the pot money we've lost due to running away or getting caught cheating",
+"es": "/* NO incluido en totalBetMoneyLost, cuenta todo el dinero del bote que hemos perdido por huir o ser atrapados haciendo trampa",
+"p": "Widgets Blackjack"
+},
+{
+"en": "Static plead base chance modifiers (Wren love, English) are calculated here, but the RNG dynamic modifiers are calculated in the plead passage, to allow save-scumming.",
+"es": "Static plead base chance modifiers (Wren love, English) are calculated here, but the RNG dynamic modifiers are calculated in the plead passage, to allow save-scumming.",
+"p": "Widgets Blackjack"
+},
+{
+"en": "<<print $NPCList[0].name>> stumbles away from you. \"It was <<pher>> idea,\" <<he>> says. \"I swear!\"",
+"es": "<<print $NPCList[0].name>> tropieza y se aleja de ti. \"Fue <<pher>> idea,\" <<He>> dice. ¡Lo juro!\"",
+"p": "Farm Guard Sex Finish"
+},
+{
+"en": "You place the <<recipe_name $gift>> in front of Alex. <<He>> licks <<his>> lips. \"Smells spicy,\" <<he>> says, lifting <<his>> cutlery. \"I hope it's really hot.\"",
+"es": "Colocas el <<recipe_name $gift>> frente a Alex. <<He>> lame sus labios. \"Huele picante\", <<he>> dice, levantando su cubiertos. \"Espero que esté realmente caliente\".",
+"p": "Alex Gifts"
+},
+{
+"en": "<<He>> finishes the rest of the drink in one go, and releases a satisfied sigh as <<he>> slams the empty vessel against <<his>> desk. \"Thanks.\"",
+"es": "<<He>> termina el resto de la bebida de una sola vez y libera un suspiro de satisfacción mientras <<he>> golpea el recipiente vacío contra su escritorio. \"Gracias\".",
+"p": "Alex Gifts"
+},
+{
+"en": "and (($farm.woodland is 2 and random(1, 2) is 2) or ($farm.woodland is 3 and random(1, 5) lte 4))",
+"es": "and (($farm.woodland es 2 y random(1, 2) es 2) o ($farm.woodland es 3 y random(1, 5) lte 4))",
+"p": "Farm Woodland Forage"
+},
+{
+"en": "The in-game name of \"carrot\" is \"wild_carrot\".",
+"es": "The in-game name of \"carrot\" is \"wild_carrot\".",
+"p": "Farm Woodland Forage Reward"
+},
+{
+"en": "Consensual \"Ask to stop\" edge case. Honestly such an edge case that you could make an argument that there should be a Feat awarded for achieving it. Would be relatively easy to achieve though. Just obscure.",
+"es": "Caso límite consensuado 'Pedir parar'. Honestamente es tal caso límite que podrías argumentar que debería otorgarse un Logro por lograrlo. Sería relativamente fácil de conseguir, aunque solo sea por ser algo poco común.",
+"p": "Farm Woodland Pigs Reward Finish"
+},
+{
+"en": "The audience murmurs about your genitals. \"You might be wondering,\" Harper continues. \"If all the livestock here are blessed with both male and female genitalia. They are not. This specimen is unique.\"",
+"es": "The audience murmurs about your genitals. \"You might be wondering,\" Harper continues. \"If all the livestock here are blessed with both male and female genitalia. They are not. This specimen is unique.\"",
+"p": "Livestock Job Harper 2 Obey 2"
+},
+{
+"en": "Having made up <<his>> mind, <<he>> spurs <<his>> mount closer. A couple of the farmhands act as well, darting forward and grasping your arms and legs. They haul you onto a nearby hay bale. The centaur's eyes light up and she shakes back her mane of dark hair, showing off her enormous breasts. Now closer, she grasps your collar in one hand as she wheels her body around you. You catch a glimpse of her <span class=\"lewd\">glistening pussy.</span>",
+"es": "Habiendo decidido su mente, <<he>> espuelas su mount closer. A couple of the farmhands act as well, darting forward and grasping your arms and legs. They haul you onto a nearby hay bale. The centaur's eyes light up and she shakes back her mane of dark hair, showing off her enormous breasts. Now closer, she grasps your collar in one hand as she wheels her body around you. You catch a glimpse of her <span class=\"lewd\">vulva reluciente.</span>",
+"p": "Livestock Caught"
+},
+{
+"en": "idea - PC has had the idea but not talked to Briar",
+"es": "idea - PC has had the idea but not talked to Briar",
+"p": "Adult Shop"
+},
+{
+"en": "<<He>> rushes past you, eager to reach the back room.",
+"es": "<<El>> se apresura más allá de ti, con ganas de llegar a la habitación de atrás.",
+"p": "Dilapidated Help"
+},
+{
+"en": "\"\\\"Hey baby, care to show us how to use this device?\\\"\",",
+"es": "\"\\\"Hey baby, care to show us how to use this device?\\\"\",",
+"p": "Adult Shop Widgets"
+},
+{
+"en": "With surprising strength, the <<person3><<person>> hurls the <<person2>><<person>> away from you, and finishes removing your bindings.<<unbind>>",
+"es": "Con una fuerza sorprendente, <<el>> <<person3><<person>> arroja a <<al>> <<person2>><<person>> lejos de ti y termina de quitarte tus ataduras.<<unbind>>",
+"p": "Alleyways Capture 1 0 1"
+},
+{
+"en": "<<He>> takes your hand, and together you escape the building, stopping only to grab some towels.",
+"es": "<<He>> toma tu mano y, juntos, huyen del edificio, deteniéndose solo para agarrar algunas toallas.",
+"p": "Alleyways Capture 1 0 1"
+},
+{
+"en": "\"That's the most beautiful pumpkin I've ever seen,\" Kylar says, eyes full of awe. \"You're sure to win.\"",
+"es": "\"Esa es la calabaza más hermosa que he visto nunca\", dice Kylar con los ojos llenos de asombro. \"Estás seguro de ganar\".",
+"p": "Park Pumpkin Competition 3"
+},
+{
+"en": "\"<<print Time.season is \"winter\" ? \"When it's not cold out,\" : \"<<Hes>> not there right now, but\">> my _boyfriend spends the weekend selling lemonade, right across the way there. You've probably seen <<him>> around.\" You nod at the spot where Robin normally sets up shop. \"<<print Time.season is \"winter\" ? \"Now that it's winter, <<hes>> selling hot cocoa over in the park.\" : \"It's really tasty.\">> I think it'd hit the spot after some of your popcorn.\"",
+"es": "\"<<print Time.season is \"winter\" ? \"When it's not cold out,\" : \"<<Hes>> not there right now, but\">> mi _boyfriend pasa el fin de semana vendiendo limonada, justo al otro lado del camino. Probablemente has visto <<him>> alrededor.\" Rectificas la postura y asientes con la cabeza en el lugar donde Robin normalmente se instala. \"<<print Time.season is \"winter\" ? \"Now that it's winter, <<hes>> selling hot cocoa over in the park.\" : \"It's really tasty.\">> Creo que golpearía el punto después de algunas de tus palomitas de maíz.\"",
+"p": "Balloon Partner"
+},
+{
+"en": "You keep your mouth shut. Robin looks at you balefully before continuing.",
+"es": "Mantienes la boca cerrada. Robin te mira con malicia antes de continuar.",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\"I know it's not your fault,\" Robin says. <<person2>><<He>> <<print C.npc.Robin.dom gte 50 ? \"stares at you, <<his>> fists tightly clenched\" : \"can't quite look you in the eye\">>. \"Thank you for trying, but <<print C.npc.Robin.dom gte 50 ? \"I can take care of myself\" : \"I think you hurt more than you helped\">>.\" <<He>> sighs. \"I just... need some time, okay?\"",
+"es": "\"I know it's not your fault,\" Robin says. <<person2>><<He>> <<print C.npc.Robin.dom gte 50 ? \"stares at you, <<his>> fists tightly clenched\" : \"can't quite look you in the eye\">>. \"Thank you for trying, but <<print C.npc.Robin.dom gte 50 ? \"I can take care of myself\" : \"I think you hurt more than you helped\">>.\" <<He>> sighs. \"I just... need some time, okay?\"",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\"<<print $speech_attitude is \"meek\" ? \"I-I'm sorry...\" : $speech_attitude is \"bratty\" ? \"My bad, alright?\" : \"I'm sorry,\">>\" you tell <<person2>><<him>>. \"I just wanted to help.\"",
+"es": "\"<<print $speech_attitude is \"meek\" ? \"Lo siento...\" : $speech_attitude is \"bratty\" ? \"Fue mi culpa, vale.\" : \"Lo siento,\">>\" le dices <<person2>><<him>>. \"Solo quería ayudar.\"",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\"Help who? <<person1>><<Him>> or me?\" Robin asks. <<person2>><<He>> sounds on the verge of tears. \"If you wanted to help me, you should have told <<person1>><<him>> to send people to me for drinks, not to sell <<his>> own.\"",
+"es": "\\\"¿A quién quieres ayudar? ¿A <<person1>><<Him>> o a mí?\\\" pregunta Robin. <<person2>><<He>> suena al borde de las lágrimas. \\\"Si quisieras ayudarme, deberías haber dicho a <<person1>><<him>> que enviara gente a tomar bebidas, no para vender la suya propia.\\\"",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\"I'm sorry,\" you repeat helplessly. \"You're right, I shouldn't have done that. I thought maybe...\" You break off and shake your head. \"I didn't mean to hurt you.\"",
+"es": "\\\"Lo siento,\\\" repites sin poder más. \\\"Tienes razón, no debí hacer eso. Pensé que quizás...\\\" Te cortas y sacudes la cabeza. \\\"No quise lastimarte.\\\"",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\"I know.\" <<person2>><<He>> stares at the ground. \"Thank you for wanting to help.\"",
+"es": "\\\"Ya lo sé.\\\" <<person2>><<He>> mira fijamente al suelo. \\\"Gracias por querer ayudar.\\\"",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "You raise your voice as you lay into Robin, berating <<him>> for <<his>> naivety. You tell <<him>> that you did <<him>> a favour, <<print $robinpaid gte 1 ? \"and if <<he>> ever hopes to pay <<his>> own way, <<he>> needs to get a real job\" : \"because <<he>> can't make a living just from selling lemonade\">>. By the time you're done, <<hes>> in tears.",
+"es": "You raise your voice as you lay into Robin, berating <<him>> for <<his>> naivety. You tell <<him>> that you did <<him>> a favour, <<print $robinpaid gte 1 ? \"and if <<he>> ever hopes to pay <<his>> own way, <<he>> needs to get a real job\" : \"because <<he>> can't make a living just from selling lemonade\">>. By the time you're done, <<hes>> in tears.",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\"I'll do better,\" <<he>> mumbles, \"so you don't have to keep supporting me...\" <<He>> needs a few moments to compose <<himself>>.",
+"es": "\"Lo haré mejor\", <<he>> susurra, \"así que no tienes que seguir sosteniéndome...\" <<He>> necesita unos momentos para recomponerse a sí mismo.",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "You keep your mouth shut, unable to find the appropriate words.",
+"es": "Mantienes la boca cerrada, incapaz de encontrar las palabras adecuadas.",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "Robin seems even more upset at your reticence. \"You can't even tell me why?\" <<person2>><<he>> says, voice quivering with tears. <<npcincr Robin trauma 5>><<grtrauma>>",
+"es": "Robin parece aún más afectado por tu reticencia. \"¿Ni siquiera puedes decirme por qué?\" <<person2>><<he>> dice, con la voz temblando de lágrimas. <<npcincr Robin trauma 5>><<grtrauma>>",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "Finally, Robin takes a shuddery breath and swallows. \"<<print C.npc.Robin.dom gte 50 ? \"I'd like you to leave now\" : \"P-please, just go\">>,\" <<person2>><<he>> says. \"I just... want to be alone right now.\"",
+"es": "Por último, Robin toma un aliento tembloroso y traga. \"<<print C.npc.Robin.dom gte 50 ? \"I'd like you to leave now\" : \"P-please, just go\">>,\" <<person2>><<he>> dice. \"Solo... quiero estar solo ahora mismo.\"",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "<<He>> turns back to <<his>> stand, avoiding your gaze until you finally leave.",
+"es": "<<He>> vuelve a su puesto, evitando tu mirada hasta que finalmente te vayas.",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "/* This save/load stuff is just a bunch of hoops to jump through so we can have a functioning combat encounter.",
+"es": "/* This save/load stuff is just a bunch of hoops to jump through so we can have a functioning combat encounter.",
+"p": "Beach Phallus Dog Handjob"
+},
+{
+"en": "/* This is so scuff, I feel so dirty for doing it like this.",
+"es": "/* This is so scuff, I feel so dirty for doing it like this.",
+"p": "Beach Phallus Friends Sex"
+},
+{
+"en": "/* This should include cases for every lower clothing in the types Town, Beach, Warm,",
+"es": "/* Esto debería incluir casos para cada prenda inferior en los tipos Town, Beach, Warm,",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"C-could I measure your <<personpenis>> with this tape?\\\" you ask.\",",
+"es": "\\\"¿Podría medir tu <<personpenis>> con esta cinta?\\\" preguntas.",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"I-is it okay if I use this tape to measure your <<personpenis>>?\\\" you ask.\",",
+"es": "\\\"¿Está bien si uso esta cinta para medir tu <<personpenis>>?\\\" preguntas.",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"Let me measure your <<personpenis>>,\\\" you say.\",",
+"es": "\\\"Déjame medir tu <<personpenis>>,\\\" dices.",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"I'm gonna measure your <<personpenis>>,\\\" you say.\",",
+"es": "\\\"Voy a medir tu <<personpenis>>,\\\" dices.",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"In the pursuit of science, of course.\\\"\"",
+"es": "\\\"En el nombre de la ciencia, por supuesto.\\\"\\\"",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"Could I measure your <<personpenis>> for my science project?\\\"\",",
+"es": "\\\"Estoy haciendo un proyecto de ciencias. ¿Puedo medir tu <<personpenis>> con esta cinta?\\\"\\\"",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"Would you be willing to let me measure your <<personpenis>>? I'm doing a science project.\\\"\",",
+"es": "\\\"¿Serías dispuesto a dejarme medir tu <<personpenis>>? Estoy haciendo un proyecto de ciencias.\\\"",
+"p": "Widgets Beach"
+},
+{
+"en": "\"\\\"I'm doing a science project for school. Can I measure your <<personpenis>> with this tape?\\\"\"",
+"es": "\\\"Estoy haciendo un proyecto de ciencias para la escuela. ¿Puedo medir tu <<personpenis>> con esta cinta?\\\"\\\"",
+"p": "Widgets Beach"
+},
+{
+"en": "\"How romantic. If I lived here, I'd come to look at this sight every time.\"<br>",
+"es": "\\\"Qué romántico. Si viviera aquí, vendría a ver este espectáculo cada vez.\\\"<br>",
+"p": "Widgets Beach"
+},
+{
+"en": "\"You'd probably get sick of it rather quickly.\"<br>",
+"es": "\\\"Probablemente te cansarías de ello bastante rápido.\\\"<br>",
+"p": "Widgets Beach"
+},
+{
+"en": "\"Do you have any romantic bone in your body?\"",
+"es": "\\\"¿Tienes algún hueso romántico en tu cuerpo?\\\"",
+"p": "Widgets Beach"
+},
+{
+"en": "\"Oh, what the hell is that-\"<br>",
+"es": "\\\"Oh, ¿qué demonios es eso-\\\"<br>",
+"p": "Widgets Beach"
+},
+{
+"en": "($worn.upper.type.includes(\"naked\") and $worn.lower.type.includes(\"naked\") and $worn.under_lower.type.includes(\"naked\")) or",
+"es": "($worn.upper.type.includes(\"naked\") and $worn.lower.type.includes(\"naked\") and $worn.under_lower.type.includes(\"naked\")) or",
+"p": "Bus School Strip"
+},
+{
+"en": "($worn.upper.type.includes(\"naked\") and $worn.lower.type.includes(\"naked\") and playerChastity())",
+"es": "($worn.upper.type.includes(\"naked\") and $worn.lower.type.includes(\"naked\") and playerChastity())",
+"p": "Bus School Strip"
+},
+{
+"en": "\"That was great. Too bad my stop's coming up. Hopefully I'll see you again.\" <<He>> gets up and exits the bus. <<tearful>> you look around and don't see the suspicious duo anywhere. At least you avoided them.",
+"es": "\"That was great. Too bad my stop's coming up. Hopefully I'll see you again.\" <<He>> gets up and exits the bus. <<tearful>> you look around and don't see the suspicious duo anywhere. At least you avoided them.",
+"p": "Bus Thug Inspection Hide Rape Finish"
+},
+{
+"en": "Once your destination comes up, you get off the bus. You notice that the <<person1>><<person>> and <<person2>><<person>> get off too. <span class=\"red\">They start walking towards you.</span> Your suspicions may have been right after all.<<stress 8>><<gstress>>",
+"es": "Una vez que llega tu destino, bajas del autobús. Notas que el/la <<person1>> y el/la <<person2>> también bajan. <span class=\"red\">Empiezan a caminar hacia ti.</span> Tus sospechas podrían haber sido correctas después de todo.<<stress 8>><<gstress>>",
+"p": "Bus Thug Shakedown Still Surprise"
+},
+{
+"en": "\"<<nnpc_His \"Bailey\">> hard work protecting and caring for the town's most vulnerable has allowed our young prodigy to flourish.\" Applause fills the room.",
+"es": "\"El duro trabajo de proteger y cuidar a los más vulnerables de la ciudad ha permitido que nuestro joven prodigio florezca\", <<nnpc_His",
+"p": "Chef Opening 10"
+},
+{
+"en": "\"the beach\", \"surfing\", \"the museum\", \"boys\", \"girls\", \"the food\", \"the news\",",
+"es": "\"the beach\", \"surfing\", \"the museum\", \"boys\", \"girls\", \"the food\", \"the news\",",
+"p": "Ocean Breeze Work"
+},
+{
+"en": "<<He>> blushes, unsure how to respond. \"D-don't joke around like that. You're in big trouble.\" You control your breathing and focus.",
+"es": "<<He>> se sonroja, insegur<<o>> de cómo responder. \"D-don't joke around like that. You're in big trouble.\" Controlas tu respiración y te concentras.",
+"p": "Elk Compound Flirt"
+},
+{
+"en": "Your _clothes[0].name and _clothes[1].name are hanging on the hooks on the wall.",
+"es": "Tu _clothes[0].name and _clothes[1].name están colgando en los ganchos de la pared.",
+"p": "Widgets Dance Studio"
+},
+{
+"en": "and clothingInStorage(_store_location).length is 0",
+"es": "y clothingInStorage(_store_location).length es 0",
+"p": "Widgets Dance Studio"
+},
+{
+"en": "\"government chemtrails.\", \"fluoride in the water.\", \"homeopathy.\",",
+"es": "\"government chemtrails.\", \"fluoride in the water.\", \"homeopathy.\",",
+"p": "Danube Tutor"
+},
+{
+"en": "The number of slack actions allowed varies based on current $docks.status */",
+"es": "The number of slack actions allowed varies based on current $docks.status */",
+"p": "Widgets Docks"
+},
+{
+"en": "<<alarmstate '<span class=\"red\"><<person2>>The <<person>> laughs. \"What\\'s the matter, <<bitch>>? <<person1>>Is <<bhe>> too big for you?\"</span><<person1>>' 1>>",
+"es": "<<alarmstate '<span class=\"red\"><<person2>><<El>> <<person>> ríe. \"¿Qué pasa, <<bitch>>? <<person1>>¿Es <<blo>> demasiado grande para ti?\"</span><<person1>>' 1>>",
+"p": "Domus House Dog"
+},
+{
+"en": "the rest of <<his>> sentence dying on <<his>> lips when <<he>> spots you. \"Oh, sorry, you're not",
+"es": "el resto de su frase moribunda en sus labios cuando <<He>> te ve. \"Oh, lo siento, no eres\"",
+"p": "Flats Tomatoes Begin"
+},
+{
+"en": "You hear Bailey, and turn to see <<nnpc_him \"Bailey\">> talking down to a <<person1>><<person>>.",
+"es": "Escuchas a Bailey, y giras para ver a <<nnpc_him",
+"p": "Widgets Home Events"
+},
+{
+"en": "You stay right where you are, refusing to step aside.",
+"es": "Te quedas exactamente donde estás, refusing to step aside.",
+"p": "Home Bailey Shove Stand"
+},
+{
+"en": "No soldier is a match for your unstoppable onslaught. Cheater.",
+"es": "No soldier is a match for your unstoppable onslaught. Cheater.",
+"p": "Orphanage Handheld"
+},
+{
+"en": "\"Looks like you had some difficulties returning,\" Bailey says while looking at your gag. \"A good tool to keep a brat in check,\" <<he>> snidely remarks, \"but it's not needed anymore.\"",
+"es": "\"Parece que tuviste algunas dificultades para regresar,\" dice Bailey mientras mira tu mordaza. \"Una buena herramienta para mantener a un miedoso bajo control,\" añade con sarcasmo, <<He>> sonrojándose, \"pero ya no es necesaria\".",
+"p": "Widgets Rent"
+},
+{
+"en": "<<He>> looks at you coldly. \"You better not keep me waiting next time, unless you want another rough escort back.",
+"es": "<<He>> te mira fríamente. \"Mejor no me hagas esperar la próxima vez, a menos que quieras otro escolta rudo para volver.\"",
+"p": "Widgets Rent"
+},
+{
+"en": "<<He>> gives you a nervous smile. <<person2>>\"<<He>> almost ate one of the decorations! That cobweb would definitely have made <<him>> sick. I'm glad I was able to stop <<him>>!\" Robin shakes <<person1>><<his>> head ruefully and leaves the youth ward.",
+"es": "<<He>> te ofrece una sonrisa nerviosa. <<person2>>\"<<He>> ¡casi se comió una de las decoraciones! Esa telaraña definitivamente habría hecho enfermar a <<him>>. Me alegro de haber podido detenerlo!\" Robin sacude <<nnpc_lo",
+"p": "Orphanage Ward Halloween Enter"
+},
+{
+"en": "$parasite.penis.name is \"urchin\" or $parasite.penis.name is \"slime\" or",
+"es": "$parasite.penis.name is \"urchin\" or $parasite.penis.name is \"slime\" or",
+"p": "Hospital Parasite"
+},
+{
+"en": "$parasite.nipples.name is \"urchin\" or $parasite.nipples.name is \"slime\" or",
+"es": "$parasite.nipples.name es \"urchin\" o $parasite.nipples.name es \"slime\" o",
+"p": "Hospital Parasite"
+},
+{
+"en": "$parasite.tummy.name is \"urchin\" or $parasite.tummy.name is \"slime\" or",
+"es": "$parasite.tummy.name es \"urchin\" o $parasite.tummy.name es \"slime\" o",
+"p": "Hospital Parasite"
+},
+{
+"en": "$parasite.bottom.name is \"urchin\" or $parasite.bottom.name is \"slime\" or",
+"es": "$parasite.bottom.name es \"urchin\" o $parasite.bottom.name es \"slime\" o",
+"p": "Hospital Parasite"
+},
+{
+"en": "or ($museumAntiques.antiques[_args[0]] is \"found\" and _args[1] is \"talk\")",
+"es": "o ($museumAntiques.antiques[_args[0]] es \"found\" y _args[1] es \"talk\")",
+"p": "MuseumAntiques"
+},
+{
+"en": "or ($museumAntiques.antiques[_args[0]] is \"talk\" and _args[1] is \"museum\")",
+"es": "o ($museumAntiques.antiques[_args[0]] es \"talk\" y _args[1] es \"museum\")",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For a jewellery case,\" Winter says while gesturing at an empty pedestal. \"People around here used to keep their valuables in ornate boxes, sculpted of the finest ivory and hewn from wood found right outside town.",
+"es": "hint: `\"For a jewellery case,\" Winter says while gesturing at an empty pedestal. \"People around here used to keep their valuables in ornate boxes, sculpted of the finest ivory and hewn from wood found right outside town.",
+"p": "MuseumAntiques"
+},
+{
+"en": "I'd imagine they don't look like anything you'd find today.\"<br><br> <<He>> turns away. \"If you had paid attention in my class, you might know what to look for.\"`,",
+"es": "Me imagino que no se parecen a nada de lo que encontrarías hoy.<br><br> <<He>> da la vuelta y se aleja. \"Si hubieras prestado atención en mi clase, quizás sabrías qué buscar.\"",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"I'm not certain that this one exists,\" Winter says while gesturing at an empty pedestal. \"There's an old poem mentioning something like it. 'Great beast's tusks, carved anew. Starlight sapphire, midnight blue. Cut to perfection, lustre and hue. Immaculate vanity, known by the few. Locked away forever, the writhing ensue. Locked away forever, in lake creature's slew. Cast away forever, the waves to chew. Cast away forever, to be found by...'\" <<He>> turns on the spot, flicking you on the nose. \"You.\"<br><br><<He>> turns away. \"You would most likely find something like this surrounded by lesser jewellery. Good luck.\"`,",
+"es": "hint: `\"No estoy seguro de que este exista,\" dice Winter mientras señala un pedestal vacío. \"Hay un viejo poema que menciona algo así. 'Colmillos de gran bestia, tallados de nuevo. Zafiro de luz estelar, azul medianoche. Cortado a la perfección, brillo y tono. Vanidad impecable, conocida por pocos. Encerrado para siempre, mientras se retuercen. Encerrado para siempre, en el linde de criatura del lago. Lanzado para siempre, las olas para masticar. Lanzado para siempre, para ser encontrado por...'\" <<He>> gira sobre sus talones, dándote un golpe en la nariz. \"Tú.\"<br><br><<He>> se da la vuelta. \"Lo más probable es que encuentres algo así rodeado de joyería menor. Buena suerte.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"I received a call about the object meant for this one,\" Winter says while gesturing at an empty pedestal. \"A small pinkish crystal with an engraving. How unusual.\"<br><br><<He>> turns away. \"Whoever called about it mentioned losing something down a drainage pipe.\"`,",
+"es": "hint: `\"Recibí una llamada sobre el objeto destinado a este,\" dice Winter mientras señala un pedestal vacío. \"Un pequeño cristal rosado con grabados. Qué inusual.\"<br><br><<He>> se da la vuelta. \"Quienquiera que llamó mencionó haber perdido algo por un tubo de drenaje.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"I'm at a loss,\" Winter says while gesturing at an empty pedestal. \"For a brooch made from sterling silver. Something like this should be more common. The design was popular just a few decades ago.\"<br><br><<He>> turns away. \"It's likely hidden away in a loft somewhere. Someone with a rebellious streak is bound to find one digging through their parents' old belongings eventually.\"`,",
+"es": "hint: `\"Estoy perdido,\" dice Winter mientras gestiona hacia un pedestal vacío. `Para una brocha hecha de plata esterlina. Algo así debería ser más común. El diseño fue popular hace solo unas décadas.`<br><br><<He>> se da la vuelta. `Es probable que esté escondido en algún ático. Alguien con un espíritu rebelde terminará encontrando uno mientras rebusca entre los objetos viejos de sus padres eventualmente.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"Such a shame,\" Winter says while gesturing at an empty pedestal. \"For a simple drinking cup. These were common barely a century ago. No one thinks to keep them around.\"<br><br><<He>> turns away. \"Most people toss them away like common rubbish.\"`,",
+"es": "hint: `Qué lástima,\" dice Winter mientras gestiona hacia un pedestal vacío. `Para una simple taza para beber. Estas eran comunes apenas hace un siglo. Nadie piensa en guardarlas.`<br><br><<He>> se da la vuelta. `La mayoría de la gente las tira como basura común.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For an incense burner used in religious ceremonies,\" Winter says while gesturing at an empty pedestal. \"The temple still has some lying around. Don't think you can just take one, though.\"<br><br><<He>> turns away. \"They threw away a batch of these not too long ago. I suspect they burn through after too much use.\"`,",
+"es": "hint: `Para un quemador de incienso usado en ceremonias religiosas,\" dice Winter mientras gestiona hacia un pedestal vacío. `El templo todavía tiene algunos tirados por ahí. No pienses que puedes simplemente tomar uno, sin embargo.`<br><br><<He>> se da la vuelta. `Tiraron un lote de estos hace no mucho tiempo. Sospecho que los queman después de demasiado uso.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For a pirate map,\" Winter says while gesturing at an empty pedestal. \"A legend says they hid treasure in the nearby countryside.\" <br><br> <<He>> turns away. \"Sounds far-fetched, but pirates and smugglers did use a secret passage to enter town. Perhaps some of their effects are still there.\"`,",
+"es": "hint: `\"Para un mapa de pirata,\" dice Winter mientras señala un pedestal vacío. \"Una leyenda dice que escondieron tesoros en el campo cercano.\" <br><br> <<He>> se da la vuelta. \"Suena a cuento, pero los piratas y contrabandistas sí usaban un pasaje secreto para entrar al pueblo. Quizás algunos de sus efectos aún están allí.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For a bell,\" Winter says while gesturing at an empty pedestal. \"A relic of the old religion. Only one was made. They used to keep it at the temple, but it was stolen.\"<br><br> <<He>> turns away. \"Not been seen since. Surprised it hasn't turned up in a museum elsewhere.\"`,",
+"es": "hint: `\"Para una campana,\" dice Winter mientras señala un pedestal vacío. \"Un relicio de la antigua religión. Solo se hizo una. La guardaban en el templo, pero fue robada.\"<br><br> <<He>> se da la vuelta. \"No se ha visto desde entonces. Sorprendente que no haya aparecido en algún museo de por allá.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For a bullet,\" Winter says while gesturing at an empty pedestal. \"Left over from the Great War. They'd practise with live ammunition. Ramblers find them on occasion.\"<br><br> <<He>> turns away. \"They used to drill volunteers out on the moor.\"`,",
+"es": "hint: `\"Para una bala,\" dice Winter mientras señala un pedestal vacío. \"Sobras de la Gran Guerra. Usaban munición real para practicar. Los excursionistas las encuentran de vez en cuando.\"<br><br> <<He>> se da la vuelta. \"Antes hacían ejercicios con voluntarios fuera en la moor.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For an explosive,\" Winter says while gesturing at an empty pedestal. \"Left over from the Great War. Ammunition would go missing, and turn up on the black market.\"<br><br> <<He>> turns away. \"They used to practise with live ammunition out on the moor.\"`,",
+"es": "hint: `\"Para una explosivo,\" dice Winter mientras señala un pedestal vacío. \"Sobras de la Gran Guerra. La munición solía desaparecer y aparecer en el mercado negro.\"<br><br> <<He>> se da la vuelta. \"Antes hacían ejercicios con munición real fuera en la moor.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For an ancient hourglass,\" Winter says while gesturing at an empty pedestal. \"Well, ancient in theory. Sources tend to disagree on how old it is.\"<br><br> <<He>> turns away. \"It's been mentioned relatively recently. I'm sure it fell into bad hands.\"`,",
+"es": "hint: `\"Por un antiguo reloj de arena,\" dice Winter mientras señala un pedestal vacío. \"Bueno, antiguo en teoría. Las fuentes suelen discrepar sobre su antigüedad.\"<br><br> <<He>> se da la vuelta. \"Se ha mencionado relativamente recientemente. Estoy seguro que cayó en manos equivocadas.\"`}]}**/json**{",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For a strange fetish,\" Winter says while gesturing at an empty pedestal. \"From one of the earliest settlements.\"<br><br> <<He>> turns away. \"It would be somewhere ancient.\"`,",
+"es": "hint: `\"Por un fetiche extraño,\" dice Winter mientras señala un pedestal vacío. \"De uno de los asentamientos más antiguos.\"<br><br> <<He>> se da la vuelta. \"Debe ser en algún lugar antiguo.\"`},{",
+"p": "MuseumAntiques"
+},
+{
+"en": "hint: `\"For a metal sign,\" Winter says while gesturing at an empty pedestal. \"It used to hang in front of a mine.\"<br><br> <<He>> turns away. \"It was thrown away when the mine closed.\"`,",
+"es": "hint: `\"Para un letrero de metal,\" dice Winter mientras gestiona hacia un pedestal vacío. \"Antes colgaba frente a una mina.\"<br><br> <<He>> se da la vuelta. \"Lo tiraron cuando cerró la mina.`",
+"p": "MuseumAntiques"
+},
+{
+"en": "<<His>> fingers twitch. \"Do you remember these hands? <span @class=\"$prisonerEvents.includes('washHair') ? 'red' : ''\">They took your hair so easily.</span> I'll be <i>taking</i> more than just a lock of hair this time.\"",
+"es": "Sus dedos tiemblan. ¿Recuerdas estas manos? <span @class=\"$prisonerEvents.includes('washHair') ? 'red' : ''\">Se llevaron el pelo con tanta facilidad.</span> Esta vez estaré <i>tomando</i> más que un mechón de pelo.",
+"p": "Hopeless Cycle Cell"
+},
+{
+"en": "\"<<EnumeratedGroup>> sit to one side, watching you. The <<person1>><<person>> sitting in the middle grins.\",",
+"es": "\"<<EnumeratedGroup>> se sientan a un lado, mirándote. <<person1>><<El>> <<person>> que está sentado en el medio sonríe.\"",
+"p": "Photo Model 2"
+},
+{
+"en": "\"<<EnumeratedGroup>> sit to one side, chatting. One of them, a <<person1>><<person>>, ignores <<his>> neighbours and stares at you.\",",
+"es": "\"<<EnumeratedGroup>> se sienta a un lado, charlando. Uno de ellos, <<person1>><<un>> <<person>>, ignora a sus vecinos y te mira.\"",
+"p": "Photo Model 2"
+},
+{
+"en": "\"<<EnumeratedGroup>> sit to one side, watching you. One of them, a <<person1>><<person>>, chats with the <<person2>><<person>> beside <<person1>><<him>>, but watches you all the while.\",",
+"es": "\"<<EnumeratedGroup>> se sientan a un lado, mirándote. Uno de ellos, <<person1>><<un>> <<person>>, chatea con <<person2>><<el>> <<person>> al lado de <<person1>><<him>>, pero te observa todo el tiempo.\"",
+"p": "Photo Model 2"
+},
+{
+"en": "You notice a <<person>> giving you a funny look from across the road. Then you hear footsteps behind you. A <<person2>><<person>> rushes up, and delivers a hard smack to your <<bottom>>. You attempt to turn to see the culprit, only to hear the <<person1>><<person>> charge at you while your back is turned.",
+"es": "Te das cuenta de un/a <<person>> dándote una mirada divertida desde el otro lado de la carretera. Entonces escuchas pasos detrás de ti. Un/a <<person2>><<person>> se apresura, y te da un golpe duro en tu/a <<bottom>>. Intentas girarte para ver al culpable, solo para escuchar el <<person1>><<person>> charge at you while your back is turned.",
+"p": "Widgets Photo"
+},
+{
+"en": "\"If you don't want people taking photos of your <<undies 2>> then don't break the law.\",",
+"es": "\"Si no quieres que la gente tome fotos de tus <<undies 2>>, entonces no rompas la ley.\"",
+"p": "Pillory"
+},
+{
+"en": "You think about Robin. You hope <<nnpc_hes \"Robin\">> doing okay without you.",
+"es": "Piensas en Robin. Esperas que <<nnpc_lo",
+"p": "Prison Breakfast Prayer Daydream"
+},
+{
+"en": "<!-- Formula: a random number between 80 and 150, plus a second number between 5 and 50.",
+"es": "<!-- Fórmula: un número aleatorio entre 80 y 150, más un segundo número entre 5 y 50. -->",
+"p": "Widgets Pub Fame"
+},
+{
+"en": "or ($pubfame.goal is \"permRaise\" and [\"good\",\"business\",\"social\",\"model\",\"pimp\"].includes($pubfame.target))",
+"es": "or ($pubfame.goal is \"permRaise\" and [\"good\",\"business\",\"social\",\"model\",\"pimp\"].includes($pubfame.target))",
+"p": "Widgets Pub Fame"
+},
+{
+"en": "or ($pubfame.goal is \"tempRaise\" and $pubfame.target is \"scrap\")",
+"es": "or ($pubfame.goal is \"tempRaise\" and $pubfame.target is \"scrap\")",
+"p": "Widgets Pub Fame"
+},
+{
+"en": "[\"at\",\"for\",\"under\",\"before\",\"past\",\"during\"],",
+"es": "[\"at\",\"for\",\"under\",\"before\",\"past\",\"during\"],",
+"p": "Widgets Pub Fame"
+},
+{
+"en": "\"Landry, I ordered twelve whole minutes- oh, you.\\\" They rub the back of their head. \\\"Didn't hear you.\"",
+"es": "\"Landry, pedí doce minutos enteros... oh, tú.\" Se rascan la nuca. \"No te oí.\"",
+"p": "Pub Fame"
+},
+{
+"en": "and (Time.hour gte 21 or Time.weekDay is 1 or (Time.weekDay is 7 ? Time.hour lt 9 : Time.hour lt 16))",
+"es": "y (Time.hour gte 21 o Time.weekDay es 1 o (Time.weekDay es 7 ? Time.hour lt 9 : Time.hour lt 16))",
+"p": "Pub"
+},
+{
+"en": "and not (Time.hour is $closinghour and Time.weekDay isnot 1)",
+"es": "y no (Time.hour es $closinghour y Time.weekDay isn't 1)",
+"p": "Pub"
+},
+{
+"en": "\"Both of Remy's retainers left the party early. <<nnpc_He \"Remy\">> wasn't happy about it.\"",
+"es": "\"Ambos retenedores de Remy abandonaron la fiesta temprano. <<nnpc_He",
+"p": "Pub Brown Fox Task"
+},
+{
+"en": "<<He>> nods. \"You're a natural. I trust <<nnpc_he \"Briar\">> wasn't too much to handle?\"",
+"es": "<<He>> asiente. \"Eres un natural. Confío en que <<nnpc_he",
+"p": "Pub Brown Fox Task"
+},
+{
+"en": "<<He>> nods. \"Briar's already contacted me. You're a natural. I trust <<nnpc_he \"Briar\">> wasn't too much to handle?\"",
+"es": "<<He>> asiente. \"Briar ya me contactó. Eres un natural. Confío en que <<nnpc_he",
+"p": "Pub Brown Fox Task"
+},
+{
+"en": "`<<His>> precum oozes from <<his>> tip and drools into your pussy. \"Look at how my pussy eats up your precum. Can't you give me more?\"`,",
+"es": "`Su precum rezuma de su punta y gotea en tu vagina. \"Mira cómo mi vagina se traga tu precum. ¿No puedes darme más?\"`",
+"p": "School Pool Locker Penis 3"
+},
+{
+"en": "($whitneyShirtRiver is \"awake\" and $timer lte 0) or",
+"es": "($whitneyShirtRiver is \"awake\" and $timer lte 0) or",
+"p": "Maths Whitney Shirt Forced"
+},
+{
+"en": "($worn.upper.type.includes(\"naked\") and $worn.lower.type.includes(\"naked\") and $worn.under_upper.type.includes(\"naked\") and $worn.under_lower.type.includes(\"naked\"))",
+"es": "($worn.upper.type.includes(\"naked\") and $worn.lower.type.includes(\"naked\") and $worn.under_upper.type.includes(\"naked\") and $worn.under_lower.type.includes(\"naked\"))",
+"p": "Maths Whitney Shirt Forced"
+},
+{
+"en": "and ($worn.under_upper.type.includes(\"swim\") or $worn.upper.type.includes(\"swim\") or ($worn.under_upper.type.includes(\"naked\") and $worn.upper.type.includes(\"naked\") and ($player.gender_appearance is \"m\" or $daily.swimCrossdressPermission)))",
+"es": "and ($worn.under_upper.type.includes(\"swim\") or $worn.upper.type.includes(\"swim\") or ($worn.under_upper.type.includes(\"naked\") and $worn.upper.type.includes(\"naked\") and ($player.gender_appearance is \"m\" or $daily.swimCrossdressPermission)))",
+"p": "School Swimming Late"
+},
+{
+"en": "<<He>> eagerly snatches the tube of cream and begins rubbing it into <<his>> palms. Leighton disappears from your view for a moment, and you hear the door lock behind you, followed by the sound of <<nnpc_him \"Leighton\">> rummaging through a drawer. When Leighton returns, <<nnpc_hes \"Leighton\">> holding a camera.",
+"es": "<<He>> ávidamente arrebata el tubo de crema y comienza a frotarlo en sus palmas. Leighton desaparece de tu vista por un momento, y oyes el cerrojo de la puerta detrás de ti, seguido por el sonido de <<nnpc_him",
+"p": "School Detention Paddle Cream 2"
+},
+{
+"en": "Sydney looks taken aback. \"That was perfect! Do it just like that on stage.\" <<He \"Sydney\">> turns to you and smiles.",
+"es": "Sydney parece sorprendida. \"¡Eso fue perfecto! Hazlo así en el escenario.\" <<He",
+"p": "English Play Rehearse Both"
+},
+{
+"en": "Kylar sees you standing behind Sydney, and very slightly grins. \"Yeah, that's right. I think I can do that.\" <<He \"Kylar\">> locks eyes with you.",
+"es": "Kylar te ve de pie detrás de Sydney y sonríe ligeramente. \"Sí, eso es. Creo que puedo hacer eso.\" <<He",
+"p": "English Play Rehearse Both"
+},
+{
+"en": "<!-- Adding this as a failsafe; If the player triggered this scene but somehow invalidated its conditions, skip the branches where Whitney is blatantly incorrect.",
+"es": "<!-- Agregando esto como medida de seguridad; si el jugador activó esta escena pero de alguna manera invalidó sus condiciones, salta las ramas donde Whitney está claramente incorrecta. -->",
+"p": "Hallways"
+},
+{
+"en": "Admittedly, this approach isn't perfect either, but it's better than being obviously wrong. Either way, this should only matter in very strange, non-recurring cases. -->",
+"es": "<!-- Admito que este enfoque no es perfecto tampoco, pero es mejor que estar obviamente equivocado. De todos modos, esto solo debería importar en casos muy extraños y no recurrentes. -->",
+"p": "Hallways"
+},
+{
+"en": "A light flickers on, revealing stacks of cardboard boxes. \"Behold, the forbidden room,\" Sydney says, before rushing over to a particular stack of boxes. \"This one,\" Sydney says, rubbing <<his>> head. <<He>> lifts a couple of boxes aside, and opens another. There are stacks of books within.",
+"es": "Una luz parpadea, revelando pilas de cajas de cartón. \"Behold, the forbidden room\", dice Sydney, antes de correr hacia una pila particular de cajas. \"Esta\", dice Sydney, frotand<<o>> su cabeza. <<He>> levanta un par de cajas y abre otra. Hay pilas de libros dentro.",
+"p": "Library Altar Forbidden"
+},
+{
+"en": "Sydney shakes <<his>> head. \"It's a mystery. Only River and I knew the book was even here, and River would pass out if <<nnpc_he \"River\">> knew someone had defaced it. Unless,\" <<he>> pauses. \"I did once tell someone. During confession at the temple. River told me not to read it, and I did anyway. I felt guilty.\"",
+"es": "Sydney sacude la cabeza. \"Es un misterio. Solo River y yo sabíamos que el libro estaba aquí, y River se desmayaría si <<nnpc_he",
+"p": "Library Altar Forbidden Ask"
+},
+{
+"en": "You call to River, who pierces Whitney with <<nnpc_his \"River\">> blue eyes.",
+"es": "Llamas a River, quien atraviesa a Whitney con <<nnpc_his",
+"p": "Maths Competition Help"
+},
+{
+"en": "\"The lead <<actor>> does a wonderful job during the play, being very happy to show off <<his>> homemade costume. It's very clear that Doren did not approve said costume beforehand.\",",
+"es": "\"El protagonista principal <<actor>> hace un trabajo maravilloso durante la obra, siendo muy feliz de presumir su disfraz casero. Es muy claro que Doren no aprobó dicho disfraz antes de tiempo.\"",
+"p": "Widgets School Projects"
+},
+{
+"en": "\"During the play, one of the students screams out after another <<actor>> touches <<him>>, forcing Doren to end the play early and send the other student home.\",",
+"es": "\"Durante la obra, uno de los estudiantes grita después de que otro <<actor>> toca <<him>>, obligando a Doren a terminar la obra temprano y enviar al otro estudiante a casa.\"",
+"p": "Widgets School Projects"
+},
+{
+"en": "/* Note: This event could stand to be expanded for pregnant PCs, but I am woefully underqualifed",
+"es": "/* Nota: Este evento podría ampliarse para PCs embarazadas, pero soy lamentablemente poco cualificado",
+"p": "Widgets School Events"
+},
+{
+"en": "/* Note: This ladder has multiple sections of code that are duplicate except for the gender being used.",
+"es": "/* Nota: Esta escalera tiene múltiples secciones de código duplicadas, excepto por el género utilizado.",
+"p": "Widgets School Events"
+},
+{
+"en": "Those sections are (appear-f,gender-f,no-belly)=(appear-m,gender-m,no-belly) and (appear-f,gender-m,no-belly)=(appear-m,gender-f,no-belly)",
+"es": "Those sections are (appear-f,gender-f,no-belly)=(appear-m,gender-m,no-belly) and (appear-f,gender-m,no-belly)=(appear-m,gender-f,no-belly)",
+"p": "Widgets School Events"
+},
+{
+"en": "<</if>> but you're also mine. I want you nearby in case I feel like using you. That means you're only using the <<nnpc_gendery \"Whitney\">>s' toilets from now on.\"",
+"es": "<</if>> pero tú también eres mío. Quiero que estés cerca por si siento ganas de usar a alguien. Eso significa que desde ahora solo usarás los <<nnpc_gendery \"Whitney\">>'s baños.",
+"p": "Widgets School Events"
+},
+{
+"en": "\"The <<personsimple>> adopts a neutral expression and wordlessly leaves the room.\",",
+"es": "\"<<El>> <<personsimple>> adopta una expresión neutral y abandona la habitación en silencio.\"",
+"p": "Widgets Events Science"
+},
+{
+"en": "You must return your rented book before checking out another. Your current rental is <<if $book_rent_timer gt 0>>due back in <span class=\"gold\">$book_rent_timer <<pluralise $book_rent_timer \"day\">>.</span><<elseif $book_rent_timer is 0>><span class=\"blue\">due today.</span><<else>><span class=\"red\">overdue.</span><</if>>",
+"es": "You must return your rented book before checking out another. Your current rental is <<if $book_rent_timer gt 0>>de vuelta en <span class=\"gold\">$book_rent_timer <<pluralise $book_rent_timer \"day\">>.</span><<elseif $book_rent_timer is 0>><span class=\"blue\">que debe devolverse hoy.</span><<else>><span class=\"red\">ha vencido.</span><</if>>",
+"p": "Lesson Effects Widget"
+},
+{
+"en": "idea - 1 PC has had the idea but not talked to Briar",
+"es": "idea - 1 PC has had the idea but not talked to Briar",
+"p": "School Vending Machine Widget"
+},
+{
+"en": "(setup.clothingLayer.torso.includes(V.clothingShopSlot) and x.reveal < earSlimeCorruptionClothes() and !x.type.includesAny(\"school\", \"event\")) or",
+"es": "(setup.clothingLayer.torso.includes(V.clothingShopSlot) and x.reveal < earSlimeCorruptionClothes() and !x.type.includesAny(\"school\", \"event\")) or",
+"p": "Clothing Shop v2 Widgets"
+},
+{
+"en": "(V.earSlime.forcedDressing and V.earSlime.forcedDressing.days gt 0 and x.gender isnot V.earSlime.forcedDressing.type and x.gender isnot \"n\" and !x.type.includesAny(\"event\")) or",
+"es": "(V.earSlime.forcedDressing and V.earSlime.forcedDressing.days gt 0 and x.gender isnot V.earSlime.forcedDressing.type and x.gender isnot \"n\" and !x.type.includesAny(\"event\")) or",
+"p": "Clothing Shop v2 Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.angel.wings) and $chimera.angelharpy.wings is true ? \"harpy-default\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.angel.wings) and $chimera.angelharpy.wings is true ? \"harpy-default\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.angel.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and $chimera.angelharpy.wings is true ? \"default-angel\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.angel.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and $chimera.angelharpy.wings is true ? \"default-angel\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.fallenAngel.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and $chimera.fallenharpy.wings is true ? \"default-fallen\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.fallenAngel.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and $chimera.fallenharpy.wings is true ? \"default-fallen\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and $chimera.demonharpy.wings is true ? \"default-demon\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and $chimera.demonharpy.wings is true ? \"default-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.horns) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.horns) and $transformationParts.demon.horns is \"succubus\" and $chimera.demoncow.horns is true ? \"succubus-demon\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.horns) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.horns) and $transformationParts.demon.horns is \"succubus\" and $chimera.demoncow.horns is true ? \"succubus-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.horns) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.horns) and $chimera.demoncow.horns is true ? \"default-demon\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.horns) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.horns) and $chimera.demoncow.horns is true ? \"default-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.tail) and $transformationParts.cow.tail is \"black\" and $chimera.demoncow.tail is true ? \"black-demon\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.tail) and $transformationParts.cow.tail is \"black\" and $chimera.demoncow.tail is true ? \"black-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.tail) and $chimera.demoncow.tail is true ? \"default-demon\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.cow.tail) and $chimera.demoncow.tail is true ? \"default-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.cat.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demoncat.tail is true ? \"default-cat\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.cat.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demoncat.tail is true ? \"default-cat\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.cow.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demoncow.tail is true ? \"default-cow\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.cow.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demoncow.tail is true ? \"default-cow\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demonwolf.tail is true and $transformationParts.wolf.tail is \"feral\" ? \"default-feral\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demonwolf.tail is true and $transformationParts.wolf.tail is \"feral\" ? \"default-feral\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demonwolf.tail is true ? \"default-wolf\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and $chimera.demonwolf.tail is true ? \"default-wolf\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.fallenAngel.wings) and $chimera.fallenharpy.wings is true ? \"harpy-default\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.bird.wings) and ![\"hidden\", \"disabled\"].includes($transformationParts.fallenAngel.wings) and $chimera.fallenharpy.wings is true ? \"harpy-default\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "$demon gte 6 and $fox gte 6 and $chimera.demonfox.ears is true ? \"default-demon\" :",
+"es": "$demon gte 6 and $fox gte 6 and $chimera.demonfox.ears is true ? \"default-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.fox.tail) and $chimera.demonfox.tail is true ? \"default-demon\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.fox.tail) and $chimera.demonfox.tail is true ? \"default-demon\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and $transformationParts.wolf.tail is \"feral\" and $chimera.demonwolf.tail is true ? \"demon-feral\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and $transformationParts.wolf.tail is \"feral\" and $chimera.demonwolf.tail is true ? \"demon-feral\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and $chimera.demonwolf.tail is true ? \"demon-default\" :",
+"es": "![\"hidden\", \"disabled\"].includes($transformationParts.demon.tail) and ![\"hidden\", \"disabled\"].includes($transformationParts.wolf.tail) and $chimera.demonwolf.tail is true ? \"demon-default\" :",
+"p": "Hairdressers Widgets"
+},
+{
+"en": "and (setup.foodstuff[k].category is \"dish\" or setup.foodstuff[k].food.tags.includes(\"drink\"))",
+"es": "and (setup.foodstuff[k].category is \"dish\" or setup.foodstuff[k].food.tags.includes(\"drink\"))",
+"p": "Cliff Street"
+},
+{
+"en": "/* Refusing the blackmail encounter + running away here leads to > 5000 crime, and to the prison.",
+"es": "/* Refusing the blackmail encounter + running away here leads to > 5000 crime, and to the prison.",
+"p": "Cliff Street"
+},
+{
+"en": "poorly repressed spite in <<his>> tone. \"Decided to leave your little guard dog behind today, I see. Did it bite the hand that feeds it, perhaps?\" <<he>> snipes with a derisive snort. \"You know, I would take a good, long look at the kind of company you decide to keep, <<pcpetname \"Avery\">>. It would be a shame if you made enemies of those you shouldn't because of ill-bred brats like <<nnpc_him \"Robin\">>.\"",
+"es": "<<He>> dice con un tono lleno de resentimiento mal reprimido: \"Decidí dejar a tu pequeño perro guardián atrás hoy, ya veo. ¿Acaso mordió la mano que lo alimentaba?\" <<He>> replica con un despectivo bufido. \"Sabes, me gustaría echar un buen vistazo al tipo de compañía que decides mantener, <<pcpetname",
+"p": "Domus Street"
+},
+{
+"en": "a carefully neutral expression on <<his>> face. \"I see your... friend isn't with you today.\" There's a noticeable twitch of <<his>> brows at the mention of Robin, but <<he>> manages to keep <<his>> composure. Barely. \"I hope you informed <<nnpc_him \"Robin\">> that <<nnpc_he \"Robin\">> ought to watch <<nnpc_his \"Robin\">> step going forward—for <<nnpc_his \"Robin\">> own good.\"",
+"es": "<<He>> mantiene una expresión cuidadosamente neutral en su rostro. \"Veo que tu... amigo no está contigo hoy.\" Hay un leve temblor de sus cejas al mencionar a Robin, pero <<he>> logra mantener su compostura. Apenas. \"Espero que hayas informado a <<nnpc_him",
+"p": "Domus Street"
+},
+{
+"en": "<span class=\"blue\"><i>Bailey will not tolerate you avoiding <<nnpc_him \"Bailey\">>. If you try roaming the town without paying <<nnpc_him \"Bailey\">>, you may be confronted by <<nnpc_his \"Bailey\">> thugs. You'll have to be careful if you wish to keep avoiding them.</i></span>",
+"es": "<span class=\"blue\"><i>Bailey will not tolerate you avoiding <<nnpc_him \"Bailey\">>. If you try roaming the town without paying <<nnpc_him \"Bailey\">>, you may be confronted by sus thugs. You'll have to be careful if you wish to keep avoiding them.</i></span>",
+"p": "Thug Rent Intro Fight Finish"
+},
+{
+"en": "<span class=\"blue\"><i>Bailey will not tolerate you avoiding <<nnpc_him \"Bailey\">>. If you try roaming the town without paying <<nnpc_him \"Bailey\">>, you may be confronted by <<nnpc_his \"Bailey\">> thugs. You can try to avoid them in the future, or go with them willingly.</i></span>",
+"es": "<span class=\"blue\"><i>Bailey will not tolerate you avoiding <<nnpc_him \"Bailey\">>. If you try roaming the town without paying <<nnpc_him \"Bailey\">>, you may be confronted by sus thugs. You can try to avoid them in the future, or go with them willingly.</i></span>",
+"p": "Thug Rent Intro Fight Finish"
+},
+{
+"en": "You run for a while until you're sure <<he>> didn't follow you.",
+"es": "You run for a while until you're sure <<he>> didn't follow you.",
+"p": "Thug Exhibition Endure 2"
+},
+{
+"en": "\"That's a good slut, keep moaning for me.\" Your reaction seems to have made <<him>> even more excited to play with your body.",
+"es": "\"That's a good slut, keep moaning for me.\" Your reaction seems to have made <<him>> even more excited to play with your body.",
+"p": "Thug Exhibition Endure 2"
+},
+{
+"en": "The <<beasttype>> is too fast. <span class=\"red\"><<bHe>> grabs your leg in <<bhis>> mouth before you're even halfway over the fence.</span> <<bHe>> pins you down and howls, celebrating <<bhis>> success. <<if $monster is 1>>\"I got you, I win! Master will be very happy,\" <<bhe>> says. <</if>><<bHis>> grip on your leg wasn't gentle.<<pain 6>><<gpain>>",
+"es": "Los <<beasttype>> es demasiado rápido. <span class=\"red\"><<bHe>> grabs your leg in su mouth before you're even halfway over the fence.</span> <<bHe>> pins you down and howls, celebrating su success. <<if $monster is 1>>\"I got you, I win! Master will be very happy,\" <<bhe>> dice. <</if>>Su grip on your leg wasn't gentle.<<pain 6>><<gpain>>",
+"p": "Thug Hound Climb"
+},
+{
+"en": "The <<person1>><<person>> groans in orgasmic bliss but holds on tight while the",
+"es": "Los <<person1>><<person>> groans in orgasmic bliss but holds on tight while the",
+"p": "Thug Ambush Fight Finish"
+},
+{
+"en": "\"\\\"Ha! You're funny,\\\" <<he>> unconvincingly laughs it off and shuffles away.\",",
+"es": "\"\\\"¡Ja! Eres gracioso,\" <<he>> ríe sin convicción y se desvanece.\",",
+"p": "Catcall Defy"
+},
+{
+"en": "\"That can't be cum?! It is just pouring out of that pussy!\" <<He>> looks up at you in awe. \"You filthy little cumdump!",
+"es": "\"¡Eso no puede ser semen?! ¡Simplemente está saliendo de esa vulva!\" <<He>> mira hacia arriba a ti con asombro. \"¡Tú sucia pequeña contenedora de semen!\"",
+"p": "Street Panties Photo"
+},
+{
+"en": "\"I'd say so. Hey, <<girl>>! You've been a real pain in the ass to track down. But it's time to return home now!\"",
+"es": "\"I'd say so. Hey, <<girl>>! You've been a real pain in the ass to track down. But it's time to return home now!\"",
+"p": "Widgets Street"
+},
+{
+"en": "`\"Forgive me, <<sister>>, for I have sinned. I have lain with a beast as though it were a human.\"`,",
+"es": "`\"Perdóname, <<sister>>, porque he pecado. He estado acostado con una bestia como si fuera un humano.\"`",
+"p": "Temple Confess"
+},
+{
+"en": "\"They do seem to be in a hurry,\" you say.",
+"es": "\"Parecen estar prisa\", dices.",
+"p": "Temple Calligraphy Agree"
+},
+{
+"en": "\"Please stay put,\" you write. \"I need to copy you.\"",
+"es": "\"Por favor, quédate quieto/a\", escribes. \"Necesito copiar\".",
+"p": "Temple Calligraphy Ask"
+},
+{
+"en": "\"Stay put,\" you write. \"Or you'll be sorry.\"",
+"es": "\"Quédate quieto/a\", escribes. \"O te arrepentirás\".",
+"p": "Temple Calligraphy Ask"
+},
+{
+"en": "\"Stop changing,\" you write. \"I'm trying to copy you.\"",
+"es": "\"Deja de cambiarte\", escribes. \"Estoy intentando copiar\".",
+"p": "Temple Calligraphy Ask"
+},
+{
+"en": "A <<monk>> looms from the gloom, plucks the quill from your hand, and furls the scroll. \"Enough,\" <<he>> says. \"You cannot make a copy. Something is always gained. Something lost. This is the last thing we can teach you. The rest you must learn from experience.\"",
+"es": "Un <<monk>> se alza de las sombras, arranca la pluma de tu mano y enrolla el pergamino. \"Basta\", dice <<he>>. \"No puedes hacer una copia. Siempre se gana algo. Siempre se pierde algo. Esta es la última cosa que podemos enseñarte. El resto debes aprenderlo de la experiencia\".",
+"p": "Temple Calligraphy Ask"
+},
+{
+"en": "\"Start preparing us some porridge <<he>> says before returning to the stove.",
+"es": "\"Empieza a prepararnos algo de porridge,\" <<he>> dice antes de volver al fuego.",
+"p": "Soup Kitchen Work"
+},
+{
+"en": "\"Start preparing us some turnip soup <<he>> says before returning to the stove.",
+"es": "\"Empieza a prepararnos una sopa de nabos,\" <<he>> dice antes de volver al fuego.",
+"p": "Soup Kitchen Work"
+},
+{
+"en": "You climb up the ladder and sit down beside Avery. <<He>> shuts the door while you buckle yourself in. You see the pilot's head through a pane of glass across from you. When the helicopter begins to move, you feel your heart skip a beat. You've",
+"es": "You climb up the ladder and sit down beside Avery. <<He>> shuts the door while you buckle yourself in. You see the pilot's head through a pane of glass across from you. When the helicopter begins to move, you feel your heart skip a beat. You've",
+"p": "Avery Helicopter"
+},
+{
+"en": "<<His>> lip curls. \"I'm not taking you to that fucking dump. If it's home you want, however,",
+"es": "Su lip curls. \"I'm not taking you to that fucking dump. If it's home you want, however,",
+"p": "Avery Helicopter Destination"
+},
+{
+"en": "<<He>> rolls <<his>> eyes. \"I think not. You have no need to return to that dump. If you want to go home, however,",
+"es": "<<He>> rollos sus eyes. \"I think not. You have no need to return to that dump. If you want to go home, however,",
+"p": "Avery Helicopter Destination"
+},
+{
+"en": "then that's where I'll take you.\" <<He>> opens the pane to give the destination to the pilot. The pane is then shut again, and you feel the helicopter turn in that direction.",
+"es": "\"Entonces ahí es donde te llevaré.\" <<He>> abre la ventana para indicar el destino al piloto. La ventana se cierra de nuevo y sientes que el helicóptero gira en esa dirección.",
+"p": "Avery Helicopter Destination"
+},
+{
+"en": "\"Hmm, clearly I've neglected to treat you to enough champagne in our time together.\" <<He>> <<laughs>>. \"This is far from the best there is.\"",
+"es": "\"Hmm, clearly I've neglected to treat you to enough champagne in our time together.\" <<He>> <<laughs>>. \"This is far from the best there is.\"",
+"p": "Avery Helicopter Drink"
+},
+{
+"en": "\"Delicious, isn't it?\" <<He>> <<laughs>>. \"I had it picked out for my colleagues, but I brought it back with me. And now I'm sharing it with you.\"",
+"es": "\"Delicious, isn't it?\" <<He>> <<laughs>>. \"I had it picked out for my colleagues, but I brought it back with me. And now I'm sharing it with you.\"",
+"p": "Avery Helicopter Drink"
+},
+{
+"en": "\"Delicious, isn't it?\" <<He>> <<laughs>>. \"I'm quite fond of this label myself.\"",
+"es": "\"Delicious, isn't it?\" <<He>> <<laughs>>. \"I'm quite fond of this label myself.\"",
+"p": "Avery Helicopter Drink"
+},
+{
+"en": "narrows <<his>> eyes at you. \"What is wrong with you? Turning down luxury for the thrill of it? Keep acting ungrateful, <<girl>>, and I'll start to think you <i>enjoy</i> living like a vulgar wretch.\"<<if C.npc.Avery.rage gte 95 and !$avery_card_gift and !$avery_mansion>> <<He>> scoffs. \"And I have <<= C.npc.Avery.love gte 40 ? \"far better taste in\" : \"too little time to waste on\">> companions such as that.\"<</if>>",
+"es": "estrecha sus eyes at you. \"What is wrong with you? Turning down luxury for the thrill of it? Keep acting ungrateful, <<girl>>, and I'll start to think you <i>disfruta</i> living like a vulgar wretch.\"<<if C.npc.Avery.rage gte 95 and !$avery_card_gift and !$avery_mansion>> <<He>> scoffs. \"And I have <<= C.npc.Avery.love gte 40 ? \"far better taste in\" : \"too little time to waste on\">> companions such as that.\"<</if>>",
+"p": "Avery Helicopter Refuse"
+},
+{
+"en": "simple observations, and you can't help but notice they're all in the past tense. You also hear a somewhat",
+"es": "simple observations, and you can't help but notice they're all in the past tense. You also hear a somewhat",
+"p": "Avery Helicopter 2"
+},
+{
+"en": "simple observations, and you can't help but notice they're all in the past tense. You do hear a somewhat",
+"es": "simple observations, and you can't help but notice they're all in the past tense. You do hear a somewhat",
+"p": "Avery Helicopter 2"
+},
+{
+"en": "Though you hear an <<= either(\"irritable\",\"annoyed\")>> edge in <<his>> voice as <<he>> talks.",
+"es": "Though you hear an <<= either(\"irritable\",\"annoyed\")>> edge in su voz cuando <<he>> habla.",
+"p": "Avery Helicopter 2"
+},
+{
+"en": "quite tiresome,\" <<person1>><<he>> sighs. \"To be frank with you, I'm not certain how <<person2>><<hes>>",
+"es": "se mantiene en el trabajo aquí tanto como <<he>> lo ha hecho.\"",
+"p": "Avery Helicopter 2"
+},
+{
+"en": "<<person1>><<He>> tells you a story about <<= either(\"how the CAO was once caught having a threesome instead of working\",\"a time that Avery and <<his>> subordinates had to wait a week past the original deadline because of the CAO's cavorting\",\"an example of the CAO's incompetence\")>>. It sounds pretty bad. You aren't sure how <<person2>><<hes>> managed to keep <<his>> job either.",
+"es": "<<person1>><<He>> tells you a story about <<= either(\"cómo el CAO fue atrapado una vez teniendo un trío en lugar de trabajar\",\"a time that Avery and sus subordinates had to wait a week past the original deadline because of the CAO's cavorting\",\"an example of the CAO's incompetence\")>>. It sounds pretty bad. You aren't sure how <<person2>><<hes>> managed to keep su job either.",
+"p": "Avery Helicopter 2"
+},
+{
+"en": "<<His>> smile widens, and <<he>> pats one of your arms around <<his>>. \"I'll keep you safe, <<pcpetname \"Avery\">>,\" <<he>> says with a <<laugh>><<if $averyromance>> and a wink<</if>>. <<glove>><<npcincr Avery love 1>>",
+"es": "Su la sonrisa se ensancha, y <<he>> pats one of your arms around su. \"I'll keep you safe, <<pcpetname \"Avery\">>,\" <<he>> dice con un <<laugh>><<if $averyromance>> and a wink<</if>>. <<glove>><<npcincr Avery love 1>>",
+"p": "Avery Helicopter Turbulence"
+},
+{
+"en": "scowl. \"This shit again. You do seem intent on testing just how far you can push me.\" <<He>> scoffs. \"I'll just have to remind you of your place. Soon.<<if $avery_mansion?.jobs.includes(\"dungeon\")>> The next time I take you to the dungeon, in fact.<</if>> But for the time being...\" <<garage>><<npcincr Avery rage 1>><<if $avery_mansion>><<ldom>><<npcincr Avery dom -1>><</if>>",
+"es": "scowl. \"This shit again. You do seem intent on testing just how far you can push me.\" <<He>> scoffs. \"I'll just have to remind you of your place. Soon.<<if $avery_mansion?.jobs.includes(\"dungeon\")>> The next time I take you to the dungeon, in fact.<</if>> But for the time being...\" <<garage>><<npcincr Avery rage 1>><<if $avery_mansion>><<ldom>><<npcincr Avery dom -1>><</if>>",
+"p": "Avery Helicopter View"
+},
+{
+"en": "frown. \"This nonsense again?\" <<He>> narrows <<his>> eyes, <<his>> hand dropping from your chin. \"We'll need to have a conversation about this attitude of yours sooner or later.<<if $avery_mansion?.jobs.includes(\"dungeon\")>> Perhaps the next time I take you to the dungeon.<</if>> But for the time being...\" <<garage>><<npcincr Avery rage 1>><<if $avery_mansion>><<ldom>><<npcincr Avery dom -1>><</if>>",
+"es": "frunce el ceño. \"¿Esta tontería otra vez?\" <<He>> entrecierra sus ojos, su mano dejando caer desde tu mentón. \"We'll need to have a conversation about this attitude of yours sooner or later.<<if $avery_mansion?.jobs.includes(\"dungeon\")>> Perhaps the next time I take you to the dungeon.<</if>> Pero por ahora...\" <<garage>><<npcincr Avery rage 1>><<if $avery_mansion>><<ldom>><<npcincr Avery dom -1>><</if>>",
+"p": "Avery Helicopter View"
+},
+{
+"en": "\"I expect you to correct your behaviour moving forward, <<pcpetname \"Avery\">>,\" <<he>> murmurs. \"For your own good, if nothing else.\"",
+"es": "\"I expect you to correct your behaviour moving forward, <<pcpetname \"Avery\">>,\" <<he>> murmura. \"For your own good, if nothing else.\"",
+"p": "Avery Helicopter View"
+},
+{
+"en": "<<His>> hand drops from your chin to your <<crotch>>.",
+"es": "Su hand drops from your chin to your <<crotch>>.",
+"p": "Avery Helicopter View Lewd"
+},
+{
+"en": "extricates <<himself>> from your grasp and",
+"es": "extricates <<himself>> from your grasp and",
+"p": "Avery Helicopter 3"
+},
+{
+"en": "you'll be in a better mood then.\"",
+"es": "\"Estás de mejor humor entonces.\"",
+"p": "Avery Helicopter Rape End"
+},
+{
+"en": "Avery notices the moment you realise that, and <<= either(\"sighs\",\"scoffs\",\"rolls <<his>> eyes\",\"clicks <<his>> tongue\")>> as <<he>> pulls you away from the door and shoves you back into your seat. <<gpain>><<pain 1>>",
+"es": "Avery notices the moment you realise that, and <<= either(\"sighs\",\"scoffs\",\"rolls sus eyes\",\"clicks su tongue\")>> mientras <<he>> pulls you away from the door and shoves you back into your seat. <<gpain>><<pain 1>>",
+"p": "Avery Helicopter Threat End"
+},
+{
+"en": "<<His>> face goes blank. Then <<he>> scoffs. \"Do you? Then I can only assume that you've been trying to anger me on purpose.\" <<He>> <<= either(\"sighs\",\"shakes <<his>> head\",\"rolls <<his>> eyes\",\"clicks <<his>> tongue\")>>. \"No matter.\" <<He>> pulls you away from the door, shoves you back into your seat, and sits back down <<himself>>. <<gpain>><<pain 1>>",
+"es": "Su face goes blank. Then <<he>> scoffs. \"Do you? Then I can only assume that you've been trying to anger me on purpose.\" <<He>> <<= either(\"sighs\",\"shakes su head\",\"rolls sus eyes\",\"clicks su tongue\")>>. \"No matter.\" <<He>> pulls you away from the door, shoves you back into your seat, and sits back down <<himself>>. <<gpain>><<pain 1>>",
+"p": "Avery Helicopter Threat End"
+},
+{
+"en": "\"<span class=\"green\">You are quite skilled with your hands.</span><<= C.npc.Avery.rage gte 60 ? ' I expect you to put just as much energy into behaving yourself in the future.\" <<He>> gives you a pointed look.' : '\"'>>",
+"es": "\"<span class=\"green\">Eres muy hábil con tus manos.</span><<= C.npc.Avery.rage gte 60 ? ' Espero que pongas tanta energía en comportarte bien en el futuro.' <<He>> te lanza una mirada significativa.' : '\"'",
+"p": "Avery Spa End Normal"
+},
+{
+"en": "You can get back to work now.\"",
+"es": "\"Ahora puedes volver a trabajar.\"",
+"p": "Mansion Housework Cream Lick 2"
+},
+{
+"en": "`plan on working for <<him>> <<if Time.hour lte 8 and Time.weekDay isnot 7>>today<<elseif Time.weekDay isnot 6>>on Monday<<else>>tomorrow.<</if>>. You tell <<him>> you will if you can`,",
+"es": "`plan on working for <<him>> <<if Time.hour lte 8 and Time.weekDay isnot 7>>hoy<<elseif Time.weekDay isnot 6>>el lunes<<else>>mañana.<</if>>. Le dices que sí si puedes`,",
+"p": "Mansion Talk Chat 2"
+},
+{
+"en": "\"Avery reaches up to wipe a bit of yoghurt from the corner of your mouth with <<his>> thumb, then licks it off.\",",
+"es": "\"Avery reaches up to wipe a bit of yoghurt from the corner of your mouth with su thumb, then licks it off.\",",
+"p": "Mansion Breakfast Avery Bite"
+},
+{
+"en": "`you accidentally make eye contact with a member of the staff. <<He>> gives you a judgemental look, then returns to <<his>> work.`,",
+"es": "\"Accidentalmente haces contacto visual con un miembro del personal. <<He>> te da una mirada crítica, luego vuelve a su trabajo.\"",
+"p": "Mansion Talk Seduce"
+},
+{
+"en": "`you accidentally make eye contact with a member of the staff. <<He>> gives you a sympathetic look, then returns to <<his>> work.`,",
+"es": "`you accidentally make eye contact with a member of the staff. <<He>> te da una mirada compasiva, luego vuelve a su work.`,",
+"p": "Mansion Talk Seduce"
+},
+{
+"en": "<<He>> makes a pleased sound. \"And you continue to be the perfect distraction, <<pcpetname \"Avery\">>.\"",
+"es": "<<He>> hace un sonido satisfecho. \"Y sigues siendo la distracción perfecta, <<pcpetname",
+"p": "Avery Office Lunch Break Eat"
+},
+{
+"en": "But...\" <<He>> plays with the stem of <<his>> glass, watching the wine swirl inside it. \"That's why I came. We all want someplace to call our own, don't we? If I help save this town from itself, well.\" <<He>> smirks. \"I could make it mine.\"",
+"es": "Pero... <<He>> juega con el tallo de su vaso, observando el remolino de vino dentro de él. \"Es por eso que vine. Todos queremos un lugar al que llamar nuestro, ¿no? Si ayudo a salvar a esta ciudad de sí misma, bueno.\" <<He>> sonríe. \"Yo podría hacerlo mío.\"",
+"p": "Avery Valentines 11"
+},
+{
+"en": "\"All in all, this has been quite a satisfactory evening,\" <<he>> says with a contented sigh. \"More so than I had expected. Thank you for coming along with me, <<pcpetname \"Avery\">>.\"",
+"es": "\"En general, esta ha sido una noche bastante satisfactoria\", dice <<He>> con un suspiro satisfecho. \"Más de lo que esperaba. Gracias por venir conmigo, <<pcpetname",
+"p": "Avery Valentines Sex 5"
+},
+{
+"en": "<<link [[Start Brown Fox Heist|Mansion Fox Heist]]>><<set $avery_mansion.fox.task to \"heist\">><<set $auriga_artefact to \"Avery\">><<unset $avery_fate>><<passTimeUntil 23>><</link>> (Puts Avery to sleep during the event if they didn't rage out first)<br>",
+"es": "<<link [[Iniciar Heist Brown Fox|Mansion Fox Heist]]>><<set $avery_mansion.fox.task to \"heist\">><<set $auriga_artefact to \"Avery\">><<unset $avery_fate>><<passTimeUntil 23>><</link>> (Puts Avery to sleep during the event if they didn't rage out first)<br>",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(Time.monthDay is 7 and Time.weekDay is 7) or",
+"es": "(Time.monthDay es 7 y Time.weekDay es 7) o",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(Time.monthDay is 8 and Time.weekDay is 1) or",
+"es": "(Time.monthDay es 8 y Time.weekDay es 1) o",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(Time.monthDay is 9 and Time.weekDay is 2) or",
+"es": "(Time.monthDay es 9 y Time.weekDay es 2) o",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(Time.monthDay is 10 and Time.weekDay is 3) or",
+"es": "(Time.monthDay es 10 y Time.weekDay es 3) o",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(Time.monthDay is 11 and Time.weekDay is 4) or",
+"es": "(Time.monthDay es 11 y Time.weekDay es 4) o",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(Time.monthDay is 12 and Time.weekDay is 5) or",
+"es": "(Time.monthDay es 12 y Time.weekDay es 5) o",
+"p": "Widgets Avery Mansion"
+},
+{
+"en": "(_kylar.vagina isnot \"none\" and ($genderknown.includes(\"Kylar\") ? $player.penisExist : $player.gender_appearance is \"m\") )",
+"es": "(_kylar.vagina isnot \"none\" and ($genderknown.includes(\"Kylar\") ? $player.penisExist : $player.gender_appearance is \"m\") )",
+"p": "Kylar Abduction Event End"
+},
+{
+"en": "(_kylar.penis isnot \"none\" and ($genderknown.includes(\"Kylar\") ? $player.vaginaExist : $player.gender_appearance is \"f\") )",
+"es": "(_kylar.penis isnot \"none\" and ($genderknown.includes(\"Kylar\") ? $player.vaginaExist : $player.gender_appearance is \"f\") )",
+"p": "Kylar Abduction Event End"
+},
+{
+"en": "\"I don't understand,\" Kylar says. <<He>> sounds irritated. \"I'm being so good to you. So very good. Are—\" <span class=\"pink\"><<His>> fist clenches around the knife.</span> \"Are you thinking of someone else? Is that it?\" There's anger in <<his>> voice now. Anger and fear.",
+"es": "\"I don't understand,\" Kylar says. <<He>> sounds irritated. \"I'm being so good to you. So very good. Are—\" <span class=\"pink\"><<His>> fist clenches around the knife.</span> \"Are you thinking of someone else? Is that it?\" There's anger in <<his>> voice now. Anger and fear.",
+"p": "Kylar Abduction Event End"
+},
+{
+"en": "\"Eggs\", \"Pepper spray\", \"Forty-two\", \"Me\", \"Autumn\", \"A video game\", \"A horror movie\", \"Insight\", \"Raul and Janet\", \"The sewers\", \"Footsteps\",",
+"es": "\"Eggs\", \"Pepper spray\", \"Forty-two\", \"Me\", \"Autumn\", \"A video game\", \"A horror movie\", \"Insight\", \"Raul and Janet\", \"The sewers\", \"Footsteps\",",
+"p": "Widgets Kylar"
+},
+{
+"en": "Kylar stares back at you with a crazed smile, panting, <<his>> palms pressed against the window. \"I love you,\" <<he>> mouths",
+"es": "Kylar stares back at you with a crazed smile, panting, sus palms pressed against the window. \"I love you,\" <<he>> mouths",
+"p": "Kylar Bedroom Letter"
+},
+{
+"en": "You remain motionless. Kylar withdraws <<his>> hand, and hides <<his>> face again. \"Sorry sorry sorry,\" <<he>> says. \"Sorry.\"",
+"es": "You remain motionless. Kylar withdraws su hand, and hides su face again. \"Sorry sorry sorry,\" <<he>> dice. \"Lo siento.\"",
+"p": "Manor Tape Motionless"
+},
+{
+"en": "You stay with Kylar a while. <<He>> leans into you, clinging as if the wind threatened to carry you away. You hold <<him>> until <<his>> shuddering subsides.",
+"es": "You stay with Kylar a while. <<He>> leans into you, clinging as if the wind threatened to carry you away. You hold <<him>> hasta su shuddering subsides.",
+"p": "Manor Tape Comfort"
+},
+{
+"en": "`\"Look at how <<pshe>> convulses,\" Harper points out to <<his>> companion.`,",
+"es": "`\"Mira cómo <<pshe>> convulsiona\", señala Harper a su compañero.`",
+"p": "Nightmare Harper Machine"
+},
+{
+"en": "You lean on the counter in a nearby shop. A <<person>> stands behind it. You look <<him>> in the eyes and smile playfully. \"I'm really thirsty,\" you say. \"I need several large bottles of water, but I have no money.\" You lower your voice. \"Maybe there's some other way I can pay?\"",
+"es": "Te apoyas en el mostrador de una tienda cercana. Un <<person>> está detrás. Miras a <<him>> en los ojos y sonríes juguetonamente. \"Tengo mucha sed\", dices. \"Necesito varias botellas grandes de agua, pero no tengo dinero.\" Baja la voz. ¿Tal vez haya alguna otra forma de pagar?",
+"p": "Robin's Lemonade Seduction"
+},
+{
+"en": "\"<<He>> speaks. \\\"You made me lose my hold. What should I do?\\\" <<He>> is dewy-eyed with lust.\",",
+"es": "\"<<He>> habla. \\\"Me has hecho perder el control. ¿Qué debo hacer?\\\" <<He>> está con los ojos húmedos de lujuria.\"",
+"p": "Robin Study Mess Sex"
+},
+{
+"en": "$skin.left_cheek.pen is \"marker\" and _skin_array.includes(\"left_cheek\") or",
+"es": "$skin.left_cheek.pen is \"marker\" and _skin_array.includes(\"left_cheek\") or",
+"p": "Canteen Lunch Robin"
+},
+{
+"en": "<<nnpc_He \"Sydney\">> stops by your table to smooch you on the cheek, nearly dropping one of <<nnpc_his \"Sydney\">> books from leaning down.",
+"es": "<<nnpc_He \"Sydney\">> stops by your table to smooch you on the cheek, nearly dropping one of <<nnpc_his \"Sydney\">> books from leaning down.",
+"p": "Canteen Lunch Robin"
+},
+{
+"en": "\"Whitney's scary. Are you sure...\" <<He>> stops and shakes <<his>> head. \"You're safe. That's what counts.\"",
+"es": "\"Whitney es aterradora. ¿Estás seguro...? <<He>> se detiene y sacude la cabeza. \"Estás a salvo. Eso es lo que cuenta.\"",
+"p": "Canteen Lunch Fight Finish"
+},
+{
+"en": "As their voices fade down the hallway, Robin rushes over to check on your injuries. Tears well up in <<his>> eyes, and <<he>> can't help but shake a bit. \"I-I'm so sorry... I got too scared, and...\" <<His>> voice falters. \"Do you need to see the nurse? I can go with you if you want...\"",
+"es": "A medida que sus voces se desvanecen por el pasillo, Robin se apresura a revisar tus lesiones. Las lágrimas suben a sus ojos y <<he>> no puede evitar temblar un poco. \"Lo siento mucho... Me asusté demasiado, y...\" Su voz titubea. ¿Necesitas ver a la enfermera? Puedo ir contigo si quieres...",
+"p": "Canteen Lunch Fight Finish"
+},
+{
+"en": "\"I'm going to wait in the classroom,\" <<he>> says when you finish your food. \"I don't like being late. Do you want to come with me?\"",
+"es": "\"Voy a esperar en el salón de clases\", dice Robin cuando terminas tu comida. \"No me gusta llegar tarde. ¿Quieres venir conmigo?\"",
+"p": "Lunch Fight Stay"
+},
+{
+"en": "<<Hes>> left as a gasping mess on the counter for a moment. \"Your turn,\" comes Leighton's sing-song voice, <<nnpc_his \"Leighton\">> words oozing with anticipation.",
+"es": "<<He>> queda como un desastre jadeante sobre el mostrador por un momento. \"Tu turno,\" viene la voz cantarina de Leighton, sus palabras <<nnpc_his",
+"p": "Sydney Leighton Spank 2"
+},
+{
+"en": "\"So! You and Kylar? It's great that you're both getting along. No wonder I've been seeing <<nnpc_him \"Kylar\">> around more.\"",
+"es": "\"¡Así que! ¿Tú y Kylar? Es genial que ambos os llevéis bien. No es de extrañar que haya estado viendo <<nnpc_him \"Kylar\">> más por los alrededores.\"",
+"p": "Sydney Locket"
+},
+{
+"en": "Stunned, <<his>> eyes widen as <<he>> mutters, \"I've seen <<nnpc_him \"Great Hawk\">> before... The Giant Hawk.\" <<He>> seems to remember something awful, but <<his>> composure quickly returns.",
+"es": "Atónito, sus ojos se abren de par en par mientras <<he>> murmura: \"He visto a <<nnpc_him",
+"p": "Sydney Locket"
+},
+{
+"en": "<<He>> listens without speaking, but <<his>> expression becomes serious. <<He>> glances up and out the window, where Whitney and <<nnpc_his \"Whitney\">> friend maintain their vigil.",
+"es": "<<He>> escucha sin hablar, pero su expresión se vuelve seria. <<He>> mira hacia arriba y por la ventana, donde Whitney y <<nnpc_his",
+"p": "Bully Tattoo Tell"
+},
+{
+"en": "<span class=\"blue\">You can't bring yourself to drink while you know you're with child.</span>",
+"es": "<span class=\"blue\">No puedes beber mientras sabes que estás embarazada.</span>",
+"p": "Whitney Pub"
+},
+{
+"en": "Each comes with a side of chips, most thick with a soft interior, but others small and crispy. The fish itself is delicious, the batter crunching away to yield the white flesh beneath.",
+"es": "Cada uno viene con una ración de papas fritas, la mayoría gruesas con un interior suave, pero otras pequeñas y crujientes. El pescado en sí es delicioso; la masa se deshace al morder para revelar la carne blanca que hay debajo.",
+"p": "Whitney Orphanage Loft Cafe 3"
+},
+{
+"en": "Whitney's <<uncle>> climbs down. \"That should do it.\" <<He>> looks at Whitney, then at you. \"Are you sure you're alright?\"",
+"es": "<<de Whitney <<uncle>> baja. \"Eso debería bastar.\" <<He>> mira a Whitney, luego a ti. \"¿Estás seguro de que estás bien?\"",
+"p": "Whitney Orphanage Loft 10"
+},
+{
+"en": "They practically throw the money at Whitney before setting their sights on you again. Whitney counts the cash carefully, then steps aside. \"Have at it,\" <<nnpc_he \"Whitney\">> says.",
+"es": "Prácticamente tiran el dinero a Whitney antes de volver a poner los ojos en ti. Whitney cuenta el efectivo con cuidado y luego se hace a un lado. \"¡A darle!\", <<nnpc_lo",
+"p": "Whitney Park Whore 2"
+},
+{
+"en": "\"You want the slut?\" Whitney scowls. \"£100 each.\" <<tearful>> you're dragged away from Whitney, who counts the money the <<person1>><<person>> gave <<nnpc_him \"Whitney\">>.",
+"es": "\"¿Quieres a la puta?\" frunce el ceño Whitney. \"100 dólares cada uno.\" <<tearful>> eres arrastrado lejos de Whitney, quien cuenta el dinero que <<person1>><<un>> <<person>> dio a <<nnpc_lo",
+"p": "Whitney Park Whore Fight Finish"
+},
+{
+"en": "\"<<He>> looks annoyed, but <<he>> still puts out <<his>> cigarette when <<he>> catches sight of your baby bump. <<He>> wordlessly pops a stick of gum in <<his>> mouth instead.\" :",
+"es": "<<He>> parece molesto, pero aún saca su cigarrillo cuando ve tu barriga de bebé. <<He>> sin palabras mete un palo de chicle en la boca.",
+"p": "Widgets Whitney"
+},
+{
+"en": "<span class=\"green\">then spits it out!</span> \"What the fuck is wrong with this?\" <<he>> says. \"Tastes like fucking chemicals.\"",
+"es": "<span class=\"green\">then spits it out!</span> \"¿Qué coño tiene esto?\" <<he>> dice. \"Sabe a mierda de químicos.\"",
+"p": "Mine Job Cleaning Pot"
+},
+{
+"en": "You push <<him>> away from you. \"I know you want this, <<slut>>,\" <<he>> says while giving your <<bottom>> a slap. <<He>> leaves as if nothing happened.",
+"es": "Empujas <<him>> away from you. \"I know you want this, <<slut>>,\" <<he>> says while giving your <<bottom>> una bofetada. <<He>> leaves as if nothing happened.",
+"p": "Mine Job Cleaning Kiss"
+},
+{
+"en": "\"You grab a cart and push it. The wheel keeps getting stuck on the track.\",",
+"es": "\"You grab a cart and push it. The wheel keeps getting stuck on the track.\",",
+"p": "Mine Job Minecarts Event"
+},
+{
+"en": "You make your way to the <<person1>><<person>>.",
+"es": "Te diriges hacia <<person1>><<person>>.",
+"p": "Mine Job Minecarts Distraction"
+},
+{
+"en": "\"I need you to distract the guards,\"\" you say.",
+"es": "\"Necesito que distraigas a los guardias,\" dices.",
+"p": "Mine Job Mining Distraction"
+},
+{
+"en": "You walk up to the <<person>>, and sit next to <<him>>. You wrap your arm around <<his>> waist and pull yourself closer. <<He>> looks at you, <<his>> face beet red. You whisper in <<his>> ear, \"Don't be sad, I'll make everything okay.\"",
+"es": "Caminas hacia el <<person>> y te sientas junto a él. Envuelves tu brazo alrededor de su cintura y te acercas más. Él te mira, su rostro completamente roj<<o>>. Susurras en su oreja: \"No llores, arreglaré todo\".",
+"p": "Mine Night Flirt"
+},
+{
+"en": "Morgan buries <<his>> head on the fabric and inhales. \"This! This was the one!\" <<He>> rubs the clothes all over <<his>> face. \"I love how this one looked on you... My <<charles>>, would you wear it again for me?",
+"es": "Morgan entierra su cabeza contra la tela e inhala. \"¡Esto! ¡Este fue el único!\" <<He>> frota la ropa por todas partes de su cara. \"Me encanta cómo este se veía en ti... Mi <<charles>>, ¿lo usarías de nuevo para mí?\"",
+"p": "Sewers Morgan"
+},
+{
+"en": "pussy for the first time.",
+"es": "pussy for the first time.",
+"p": "Widgets Underground Robin"
+},
+{
+"en": "\"The machine knocks Robin's breath out of <<nnpc_him \\\"Robin\\\">>, and <<nnpc_he \\\"Robin\\\">> struggles to breathe for a few seconds.\"",
+"es": "\"La máquina saca el aire de <<nnpc_lo \\\"Robin\\\">>, y <<nnpc_el \\\"Robin\\\">> lucha por respirar durante unos segundos.\"",
+"p": "Underground Robin Machine"
+},
+{
+"en": "\"Robin sobs, <<nnpc_his \\\"Robin\\\">> voice interrupted by the thrusts of the machine.\"",
+"es": "\"Robin sobs, su voice interrupted by the thrusts of the machine.\"",
+"p": "Underground Robin Machine"
+},
+{
+"en": "\"You hear a low hiss carried on the wind.\",",
+"es": "\"You hear a low hiss carried on the wind.\",",
+"p": "Widgets Fishing Moor Cat"
+},
+{
+"en": "\"Grass rustles near the rocky outcropping behind you.\",",
+"es": "\"Grass rustles near the rocky outcropping behind you.\",",
+"p": "Widgets Fishing Moor Cat"
+},
+{
+"en": "\"You hear muffled voices in the distance, carrying across the wetland.\",",
+"es": "\"You hear muffled voices in the distance, carrying across the wetland.\",",
+"p": "Widgets Fishing Moor Event Hikers"
+},
+{
+"en": "\"You think you hear chittering from the reeds around you.\",",
+"es": "\"You think you hear chittering from the reeds around you.\",",
+"p": "Widgets Fishing Moor Event Lurkers"
+},
+{
+"en": "\"Something splashes in the shallows.\",",
+"es": "\"Something splashes in the shallows.\",",
+"p": "Widgets Fishing Moor Event Lurkers"
+},
+{
+"en": "\"You hear skittering in the grass.\",",
+"es": "\"You hear skittering in the grass.\",",
+"p": "Widgets Fishing Moor Event Lurkers"
+},
+{
+"en": "\"You hear a wet hiss carry across the moor.\",",
+"es": "\"You hear a wet hiss carry across the moor.\",",
+"p": "Widgets Fishing Moor Event Lurkers"
+},
+{
+"en": "The <<person>> glances over, caught off guard. <<He>> looks between Whitney and <<nnpc_his \"Whitney\">> friends, then at <<his>> rod. After a moment <<he>> starts packing up without a word, shaking <<his>> head as <<he>> leaves the pier.",
+"es": "<<El>> <<person>> mira hacia arriba, pillado con la guardia baja. <<He>> mira entre Whitney y los amigos de <<nnpc_his",
+"p": "Fishing Pier Whitney Bully Fisher"
+},
+{
+"en": "${sperm}, lewd fluids and milk",
+"es": "${sperm}, fluidos lewd y leche",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "DEPTH=${depth} cards can be placed in front of the deck from a deck of ${deckCount} cards in ${deckCount}c${depth} = ${totalEvents} ways.",
+"es": "DEPTH=${depth} cartas pueden colocarse frente al mazo de ${deckCount} cartas en ${deckCount}c${depth} = ${totalEvents} formas.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "Helps you succeed at housekeeping skill checks.",
+"es": "Te ayuda a tener éxito en las pruebas de habilidad de limpieza del hogar.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "<span class=\"blue\">Foreign school clothes</span> <span class=\"gold\">are now available at the forest shop!</span><br><br>",
+"es": "<span class=\"blue\">Foreign school clothes</span> <span class=\"gold\">¡ya están disponibles en la tienda del bosque!</span><br><br>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "<span class=\"lewd\">The belly dancer's set and harem set</span> <span class=\"gold\">are now available at the forest shop!</span><br><br>",
+"es": "<span class=\"lewd\">The belly dancer's set and harem set</span> <span class=\"gold\">¡ya están disponibles en la tienda del bosque!</span><br><br>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "t-shirt and shorts",
+"es": "camiseta y shorts",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "shirt and shorts",
+"es": "camisa y shorts",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You find yourself craving more sweet nectar. You've gained the \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" and",
+"es": "Te sientes con ganas de más néctar dulce. Ganaste el \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" y",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "The cravings for nectar finally subside. You've lost the \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" and",
+"es": "Los antojos de néctar finalmente cesan. Perdiste el \"${V.submissive <= 850 ? \"Dendrophile\" : \"Plant Lover\"}\" y",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "A new parasite forms around your ${V.player.breastsize >= 1 ? \"breasts\" : \"chest\"}",
+"es": "A new parasite forms around your ${V.player.breastsize >= 1 ? \"pechos\" : \"pecho\"}",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "A new parasite forms around the base of your penis",
+"es": "A new parasite forms around the base of your pene",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "Your lower back itches.",
+"es": "Te pica la parte baja de la espalda.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "Expected values include \"upper\", \"lower\", \"under_upper\" and \"under_lower\"",
+"es": "Los valores esperados incluyen \"upper\", \"lower\", \"under_upper\" y \"under_lower\"",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "Your ${V.worn.genitals.name} is in the way.",
+"es": "Tu ${V.worn.genitals.name} está en el camino.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "Is that all ${V.masturbationAudience > 1 ? ",
+"es": "Is that all ${V.masturbationAudience > 1 ?",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull down your ${V.worn.over_upper.name}, <span class=\"lewd\">exposing your <<breastsaside>>.</span>",
+"es": "Bajas tu ${V.worn.over_upper.name}, <span class=\"lewd\">exponiendo tus <<breastsaside>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull up your ${V.worn.over_upper.name}, <span class=\"lewd\">exposing your <<breastsaside>>.</span>",
+"es": "Subes tu ${V.worn.over_upper.name}, <span class=\"lewd\">exponiendo tus <<breastsaside>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull up your ${V.worn.upper.name}, <span class=\"lewd\">exposing your <<breastsaside>>.</span>",
+"es": "Subes tu ${V.worn.upper.name}, <span class=\"lewd\">exponiendo tus <<breastsaside>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull down your ${V.worn.under_upper.name} <span class=\"lewd\">and your <<breasts>> flop out.</span>",
+"es": "Bajas tu ${V.worn.under_upper.name} <span class=\"lewd\">y tus <<breasts>> se caen.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull down your ${V.worn.under_upper.name}, <span class=\"lewd\">exposing your <<breasts>>.</span>",
+"es": "Bajas tu ${V.worn.under_upper.name}, <span class=\"lewd\">exponiendo tus <<breasts>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull up your ${V.worn.under_upper.name} <span class=\"lewd\">and your <<breasts>> flop out.</span>",
+"es": "Subes tu ${V.worn.under_upper.name} <span class=\"lewd\">y tus <<breasts>> se caen.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull up your ${V.worn.under_upper.name}, <span class=\"lewd\">exposing your <<breasts>>.</span>",
+"es": "Subes tu ${V.worn.under_upper.name}, <span class=\"lewd\">exponiendo tus <<breasts>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You lift up your ${V.worn.over_lower.name}, <span class=\"lewd\">exposing your <<exposedlower>>.</span>",
+"es": "Subes tu ${V.worn.over_lower.name}, <span class=\"lewd\">exponiendo tus <<exposedlower>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull down your ${V.worn.over_lower.name}, <span class=\"lewd\">exposing your <<exposedlower>>.</span>",
+"es": "Bajas tu ${V.worn.over_lower.name}, <span class=\"lewd\">exponiendo tus <<exposedlower>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You lift up your ${V.worn.lower.name}, <span class=\"lewd\">exposing your <<undies>>.</span>",
+"es": "Subes tu ${V.worn.lower.name}, <span class=\"lewd\">exponiendo tus <<undies>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull down your ${V.worn.lower.name}, <span class=\"lewd\">exposing your <<undies>>.</span>",
+"es": "Bajas tu ${V.worn.lower.name}, <span class=\"lewd\">exponiendo tus <<undies>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pull down your ${V.worn.under_lower.name}, <span class=\"lewd\">exposing your <<genitals>>.</span>",
+"es": "Bajas tu ${V.worn.under_lower.name}, <span class=\"lewd\">exponiendo tus <<genitals>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You pinch the ${V.parasite.nipples.name} attached to your nipple${handsOn > 1 ? \"s\" : \"\"} as much as you can stand.",
+"es": "Pinchas el ${V.parasite.nipples.name} unido a tu pezón${handsOn > 1 ? \"s\" : \"\"} tanto como puedes soportar.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You lightly pinch the ${V.parasite.nipples.name} attached to your nipple${handsOn > 1 ? \"s\" : \"\"}.",
+"es": "Pinchas suavemente el ${V.parasite.nipples.name} unido a tu pezón${handsOn > 1 ? \"s\" : \"\"}.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You try to dig your fingers beneath your ${V.worn.genitals.name}, but to no avail. Your ${altText.target} aches for your touch, but there's nothing you can do.<<gstress>>",
+"es": "Intentas meter los dedos debajo de tu ${V.worn.genitals.name}, pero sin éxito. Tu ${altText.target} anhelaba tu toque, pero no hay nada que puedas hacer.<<gstress>>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You squeeze the parasite, squeezing your ${V.player.virginity.penile === true ? \"virgin penis\" : \"penis\"} at the same time.",
+"es": "Apretas al parásito, apretando también tu ${V.player.virginity.penile === true ? \"virgin pene\" : \"pene\"} al mismo tiempo.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You gently squeeze the parasite, feeling your ${V.player.virginity.penile === true ? \"virgin penis\" : \"penis\"} through it's walls.",
+"es": "Acaricias suavemente al parásito, sintiendo tu ${V.player.virginity.penile === true ? \"virgin pene\" : \"pene\"} a través de sus paredes.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "<span class=\"blue\">You press your ${altText.toyDisplay} against the ${V.parasite.clit.name} on your <<clit>> through your <<exposedlower>>, enjoying the way it reacts by sucking on you more.</span>",
+"es": "<span class=\"blue\">Presionas tu ${altText.toyDisplay} contra el ${V.parasite.clit.name} en tu <<clit>> a través de tu <<exposedlower>>, disfrutando de la forma en que reacciona succionándote más.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You squeeze the ${V.parasite.clit.name} on your clit, feeling your arousal build as it more aggressively pleasures you.",
+"es": "Aprietas el ${V.parasite.clit.name} en tu clítoris, sintiendo cómo aumenta tu excitación mientras te deleita con más agresividad.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You tease the ${V.parasite.clit.name} on your clit with your ${altText.fingers}.",
+"es": "Molesteas el ${V.parasite.clit.name} en tu clítoris con tus ${altText.fingers}.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You rub the ${V.parasite.clit.name} with your ${altText.fingers}, developing a lewd feeling as it responds in kind.",
+"es": "Frotas el ${V.parasite.clit.name} con tus ${altText.fingers}, desarrollando una sensación lúbrica mientras responde de igual forma.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "<span class=\"purple\">You move your ${arm} hand away from your <<bottom>>.</span>",
+"es": "<span class=\"purple\">Mueves tu mano de <<bottom>>.</span>",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "It's tough to swallow all of it, but you barely manage to get it down.",
+"es": "Es difícil tragártelo todo, pero apenas logras tragártelo.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You shiver in anticipation as you suck and gently rub the ${V.parasite.clit.name} on your clit against your teeth, enjoying how it sucks on you in response.",
+"es": "Tiemblas de anticipación mientras chupas y frota suavemente la ${V.parasite.clit.name} sobre tu clítoris contra tus dientes, disfrutando de cómo te succiona en respuesta.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You lick and suck on the ${V.parasite.clit.name} on your clit, enjoying how it pleasures you in kind.",
+"es": "Lamech y chupas la ${V.parasite.clit.name} en tu clítoris, disfrutando de cómo te deleita a cambio.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "You lick the ${V.parasite.clit.name} on your clit.",
+"es": "Lames la ${V.parasite.clit.name} en tu clítoris.",
+"p": "[JavaScript del juego]"
+},
+{
+"en": "\"Do you feel full enough with both of us inside?\"",
+"es": "¿Te sientes lo suficientemente lleno con ambos dentro de ti?\"",
+"p": "Widgets Ejaculation"
+},
+{
+"en": "s time for some ",
+"es": "s time for some",
+"p": "Widgets"
+},
+{
+"en": ".\",\"Remember what you said about ",
+"es": ".\",\"Remember what you said about",
+"p": "Widgets"
+},
+{
+"en": "|Gwylan Promenade Walk Love Interest]]>><<set $phase to ",
+"es": "|Gwylan Promenade Walk Love Interest]]>><<set $phase to",
+"p": "Gwylan Promenade Walk Chat 2"
+},
+{
+"en": "to lick the ",
+"es": "to lick the",
+"p": "Gwylan Widgets"
+},
+{
+"en": " directly off of Gwylan's <<npcGenitals 0>>",
+"es": "directly off of Gwylan's <<npcGenitals 0>>",
+"p": "Gwylan Widgets"
+},
+{
+"en": "You would be nothing.",
+"es": "Serías nada.",
+"p": "Widgets Wraith"
+},
+{
+"en": "ll get back to you on that\", \"Y-you won",
+"es": "\"Volveré a contactarte sobre eso\", \"Y... no ganaste",
+"p": "Farm Alex Admin Oral"
+},
+{
+"en": "to give a \\'reward\\'",
+"es": "'una recompensa'",
+"p": "Moor Widgets"
+},
+{
+"en": " Freak!\\\" <<He>> storms out of the store.",
+"es": "¡Freak! <<He>> sale corriendo de la tienda.",
+"p": "Adult Shop Dildo Lesson Seduction"
+},
+{
+"en": "glares and rolls <<his>> eyes",
+"es": "te mira con furia y gira sus ojos",
+"p": "Adult Shop Widgets"
+},
+{
+"en": " : Time.season is ",
+"es": ": Time.season es",
+"p": "Balloon Partner"
+},
+{
+"en": "hangs <<his head as you lay into <<him>>. When you're finished, <<he>> looks up",
+"es": "cuelga <<his head as you lay into <<him>>. When you're finished, <<he>> looks up",
+"p": "Balloon Robin Check-In 2"
+},
+{
+"en": "\\\"Excuse me,\\\" you say.",
+"es": "\\\"Perdón,\\\" dices.",
+"p": "Widgets Beach"
+},
+{
+"en": "\\\"Need a ride somewhere? No need to walk, \\\"",
+"es": "¿Necesas un viaje a algún lugar? No hace falta caminar, \\\"",
+"p": "Street Car Sex Pay"
+},
+{
+"en": "\\\"I'm happy to have you if you need to go somewhere, \\\"",
+"es": "Estoy feliz de tenerte si necesitas ir a algún lado, \\\"",
+"p": "Street Car Sex Pay"
+},
+{
+"en": "tell you all about",
+"es": "contártelo todo",
+"p": "Avery Helicopter Gossip"
+},
+{
+"en": " ? `science fair` : $avery_ask is ",
+"es": "? `science fair` : $avery_ask es",
+"p": "Mansion Talk Ask"
+},
+{
+"en": " ? `mine ought to be the only one you're 'studying,'",
+"es": "? `mine ought to be the only one you're 'studying,'",
+"p": "Mansion Talk Ask"
+},
+{
+"en": ") and $hairlength gte 400 ? `neater than this when I get home—and shorter, too` : $hairtype isnot ",
+"es": ") and $hairlength gte 400 ? `neater than this when I get home—and shorter, too` : $hairtype isnot",
+"p": "Mansion Talk Chat 2"
+},
+{
+"en": " ? `prepared a different dish than the one I'd expected` : `weren't here for dinner`>>.",
+"es": "? `prepared a different dish than the one I'd expected` : `weren't here for dinner`>>.",
+"p": "Mansion Talk Chat 2"
+},
+{
+"en": "re so lewd,\",\"I can make that happen,\",\"I think I can make that happen,\",\"You what?\",\"That",
+"es": "re so lewd,\"I can make that happen\",\"I think I can make that happen\",\"You what?\",\"That",
+"p": "Kylar Tease"
+},
+{
+"en": "\"thrust your <<pussy>> just shy of <<hers>>,\",",
+"es": "«empuja tu <<pussy>> apenas a punto de <<hers>>,»",
+"p": ""
+},
+{
+"en": "`\"There we are.\" <<He>> <<laughs>> quietly. \"Let it all out, <<pcpetname \"Avery\">>.\"`,",
+"es": "`\"Allí lo tenemos.\" <<He>> <<laughs>> en silencio. \"Déjalo salir todo, <<pcpetname \"Avery\">>.\"`",
+"p": ""
+},
+{
+"en": "`<<He>> breaks into a smile while <<his>> cheeks and ears reddens.`,",
+"es": "`<<He>> irrumpe en una sonrisa mientras sus mejillas y orejas se ponen rojizas.`",
+"p": ""
+},
+{
+"en": "`\"Fucking <<bitch>>, I'm gonna fuck you like you're a ${($player.sex is 'm' ? \"girl\" : \"boy\")} anyway.\"`,",
+"es": "`\"Maldita <<bitch>>, voy a cogerte como si fueras una ${($player.sex is 'm' ? \"chica\" : \"chico\")} de todos modos.\"`,",
+"p": ""
+},
+{
+"en": "<span class=\"green\"><<nnpc_His \"Bailey\">> thugs aren't after you yet.</span>",
+"es": "<span class=\"green\">Sus thugs aren't after you yet.</span>",
+"p": ""
+},
+{
+"en": "\"Some NPCs become more assertive as their <span class=\\\"lewd\\\">lust</span> increases.\",",
+"es": "\"Some NPCs become more assertive as their <span class=\\\"lewd\\\">lujuria</span> increases.\",",
+"p": ""
+},
+{
+"en": "You throw your head back and howl into the canopy. The <<if $phase is 1>><<beastNEWinit 2 wolf>><<beastsplural>> join<<else>><<beastNEWinit 1 wolf>><<beasttype>> joins<</if>> in, and you're answered by others in the distance. After a couple of minutes the howling dies down. The <<if $phase is 1>><<beastsplural>> depart.<<else>><<beasttype>> departs.<</if>>",
+"es": "Tiras la cabeza hacia atrás y aúllas en el dosel. El <<if $phase is 1>><<beastNEWinit 2 wolf>><<beastsplural>> unirse<<else>><<beastNEWinit 1 wolf>><<beasttype>> se une<</if>> entra, y eres contestado por otros en la distancia. Después de un par de minutos el aullido se apaga. El <<if $phase is 1>><<beastsplural>> partir.<<else>><<beasttype>> se marcha.<</if>>",
+"p": ""
+},
+{
+"en": "<<bHis>> tail puffs out and <<bhis>> back arches as <<bhe>> takes an aggressive stance. The snake lunges. The <<beasttype>> sidesteps and counters, but is caught by the snake's tail and knocked over.",
+"es": "<<blo>> cola se hincha y <<blo>> espalda arquea mientras <<blo>> adopta una postura agresiva. La serpiente se lanza. El <<beasttype>> te desvías y contragolpeas, pero eres atrapado por la cola de la serpiente y derribado.",
+"p": ""
+},
+{
+"en": "<span class=\"green\">But you're too fast.</span> You dive, catching <<bhim>> and rolling until <<bhes>> pinned under you.",
+"es": "<span class=\"green\">Pero eres demasiado rápido.</span> Te lanzas, atrapas <<blo>> y rodas hasta que <<blo>> queda clavado debajo de ti.",
+"p": ""
+},
+{
+"en": "Gwylan glances between the two of you, <<nnpc_his \"Gwylan\">> expression a mix of worry and fear, before rising to <<nnpc_his \"Gwylan\">> feet.",
+"es": "Gwylan mira entre ustedes dos, su expresión: una mezcla de preocupación y miedo, antes de elevarse a sus pies.",
+"p": ""
+},
+{
+"en": "<<His>> hand gently wraps around your <<penis>>. <<His>> fingers slowly run up the shaft.",
+"es": "Su hand gently wraps around your <<penis>>. Sus los dedos corren lentamente por el pene.",
+"p": ""
+},
+{
+"en": "<<nnpc_His \"Gwylan\">> hand reaches out to cup your face, before a <<beasttype>> steps between you, obscuring your view of each other.",
+"es": "Su la mano se extiende para ahuecar tu rostro, antes de que <<beasttype>> pasos entre ustedes, oscureciendo su vista el uno del otro.",
+"p": ""
+},
+{
+"en": "You run as fast as your legs will allow, <span class=\"red\">but you're overtaken by the <<beasttype>></span>. <<bHe>> tackles you down onto the floor.",
+"es": "Corres tan rápido como tus piernas te lo permiten, <span class=\"red\">pero eres alcanzado por el <<beasttype>></span>. <<blo>> te tira al suelo.",
+"p": ""
+},
+{
+"en": "\"This my half-<<nnpc_brother \"Black Wolf\">>'s pack,\" <<bhe>> says. \"Not welcome here. Not welcome anywhere. I have nowhere else.\"",
+"es": "\"Esta es mi manada, mitad-<<nnpc_brother \"Black Wolf\">>'s,\" <<blo>> dice. \"No eres bienvenido aquí. No eres bienvenido en ningún lugar. No tengo ningún otro lugar.\"",
+"p": ""
+},
+{
+"en": "<<bHe 1>> lets out a shriek, but not like the ones you've heard before. This one sounds like a warning, or perhaps a challenge. <<bHe>> gets an answer immediately, as you hear another screech nearby. It rapidly gets closer, and you spot something hurtling through the air towards you!",
+"es": "<<blo 1>> deja escapar un chillido, pero no como los que has oído antes. Este suena como una advertencia, o tal vez un desafío. <<blo>> recibe una respuesta de inmediato, ya que escuchas otro chillido cercano. ¡Se acerca rápidamente y ves algo precipitándose por el aire hacia ti!",
+"p": ""
+},
+{
+"en": "<<your_bird_text \"cap\">> finally catches up, but the other <<beasttype>> is ready for <<bhim 1>>. You realise too late that you're not <<bhis 0>> real target. <<bHe 0>> releases you, and the two <<beastsplural>> begin to fight viciously in the air. You only just manage to right yourself before hitting the ground. <<stress 12>><<ggstress>>",
+"es": "<<your_bird_text \"cap\">> por fin llega, pero el otro <<beasttype>> está listo para <<blo 1>>. Te das cuenta demasiado tarde de que no eres su objetivo real. <<blo 0>> te suelta, y los dos <<beastsplural>> comienzan a luchar ferozmente en el aire. Apenas logras enderezarte antes de golpear el suelo. <<stress 12>><<ggstress>>",
+"p": ""
+},
+{
+"en": "\"I've run all the tests,\" Harper says. \"There's not a single health problem. Have you two thought of <<pluralise $alexBabiesCount \"a name\" \"their names\">>?\"",
+"es": "\"He realizado todas las pruebas\", dice Harper. \"No hay un solo problema de salud. ¿Han pensado ustedes dos en <<pluralise $alexBabiesCount \"a name\" \"their names\">>?\"",
+"p": ""
+},
+{
+"en": "\"I've run all the tests,\" Harper says. \"There's not a single health problem. Have you two thought of <<pluralise $pcBabyCount \"a name\" \"their names\">>?\"",
+"es": "\"He realizado todas las pruebas\", dice Harper. \"No hay un solo problema de salud. ¿Han pensado ustedes dos en <<pluralise $pcBabyCount \"a name\" \"their names\">>?\"",
+"p": ""
+},
+{
+"en": "Harper continues as if nothing were amiss. Others follow suit, and you're soon surrounded by masturbating <<people>>.",
+"es": "Harper continúa como si nada estuviera mal. Otros siguen su ejemplo, y pronto estás rodeado de personas masturbando <<people>>.",
+"p": ""
+},
+{
+"en": "\"Whatever, you're no fun,\" <<bhe>> says.",
+"es": "\"Lo que sea, no eres divertido.\" <<bhe>> dice.",
+"p": ""
+},
+{
+"en": "You're not in the clear yet. <<if $exposed gte 2>>You're still naked, for one thing.<<elseif $exposed gte 1>>You're still indecently dressed, for one thing.<</if>> Still, you feel hopeful as you creep down the hill. You find a path running into the forest.",
+"es": "Aún no estás a salvo todavía. <<if $exposed gte 2>>Todavía estás desnudo, por una cosa.<<elseif $exposed gte 1>>Todavía estás vestido indecentemente, por una cosa.<</if>> Aún así, te sientes esperanzado mientras te arrastras cuesta abajo. Encuentras un camino que corre hacia el bosque.",
+"p": ""
+},
+{
+"en": "The captain is the first to break the spell. \"Aye, that be the pretty thing. Why don't you come aboard, and hand it over. There'll be a solid reward in it for ye.\" <<His>> crew throw a rope ladder over the edge. It tumbles down and rests beside you. \"And it's not like ye be having any choice.\"",
+"es": "El capitán es el primero en romper el hechizo. \"Sí, eso es lo bonito. ¿Por qué no suben a bordo y lo entregan? Habrá una recompensa sólida para ustedes.\" Su La tripulación tira una escalera de cuerda por el borde. Se cae y se queda descansando al lado tuyo. \"Y no es como si tuvieras otra opción.\"",
+"p": ""
+},
+{
+"en": "<<bHe>> spends the next several minutes adding more and more trinkets to you. <<bHe>>'ll grab something from the pile, put it on you, sit and stare, then do it again. By the time <<bhes>> done, you're adorned with too many trinkets to count - a handful of necklaces, some gaudy fabric draped over your arms, and a fancy bowl on your head to name a few. Every time you drop your arms from the pose <<bhe>> put you in, <<bhe>> lets out a warning growl.<<stress 6>><<gstress>>",
+"es": "<<blo>> pasa los siguientes minutos añadiendo más y más baratijas a ti. <<blo>> cogerá algo de la pila, lo pondrá sobre ti, se sentará y te mirará fijamente, luego lo hará de nuevo. Para cuando <<bhes>> haya terminado, estarás adornado con demasiadas baratijas para contar: un puñado de collares, un poco de tela llamativa sobre tus brazos y un tazón elegante en tu cabeza, por nombrar algunos. Cada vez que bajas los brazos desde la pose en la que <<blo>> te puso, <<blo>> deja escapar un gruñido de advertencia.<<stress 6>><<gstress>>",
+"p": ""
+},
+{
+"en": "\"<<EnumeratedGroup>> sit to one side, chatting. One of them, a <<person1>><<person>>, watches you without breaking conversation.\",",
+"es": "\"<<EnumeratedGroup>> se sienta a un lado, charlando. Uno de ellos, <<person1>><<un>> <<person>>, te observa sin interrumpir la conversación.\"",
+"p": ""
+},
+{
+"en": "You reach behind you and cover your <<bottom>> while you work, but this makes it hard to operate the shears, and does nothing to cover your front. You hope the bushes are enough.",
+"es": "Te estiras hacia atrás y cubres tu <<bottom>> mientras trabajas, pero esto hace difícil operar las tijeras y no cubre nada de tu frente. Esperas que los arbustos sean suficientes.",
+"p": ""
+},
+{
+"en": "\"If you don't want your <<undies 2>> photographed, don't break the law.\",",
+"es": "\"Si no quieres que te tomen foto de tus <<undies 2>>, no rompas la ley.\"",
+"p": ""
+},
+{
+"en": "\"So I hear,\" Landry says. \"Avery and those friends of <<nnpc_his Avery>> will think twice before stirring up more trouble. I'm under no illusions, though. The war is far from over, but this is the first significant blow we've struck. I'm sorry about the unforeseen complications. You weren't meant to be that close when they went off.\"",
+"es": "\"Así que he oído,\" dice Landry. \"Avery y esos amigos de su se lo pensará dos veces antes de provocar más problemas. Sin embargo, no me hago ilusiones. La guerra está lejos de terminar, pero este es el primer golpe significativo que hemos dado. Lamento las complicaciones imprevistas. No estabas destinado a estar tan cerca cuando se fueron.\"",
+"p": ""
+},
+{
+"en": "Sirris looks at you while you stand there. \"What are you staring into space for? You can't just be wearing nothing under that coat, can you?\" You don't say anything, and Sirris lowers <<his>> voice. \"The head might have a spare uniform if you need one.\"",
+"es": "Sirris te mira mientras estás parado allí. \"¿Qué estás mirando al espacio? No puedes estar usando nada debajo de ese abrigo, ¿verdad?\" No dices nada, y Sirris baja su voz. \"La cabeza podría tener un uniforme de repuesto si lo necesitas.\"",
+"p": ""
+},
+{
+"en": "You expect Leighton to reprimand the <<person>>, but instead <<nnpc_he \"Leighton\">> holds <<nnpc_his \"Leighton\">> arm out, eyebrow raised as <<nnpc_he \"Leighton\">> offers the tube. \"If you're so eager, perhaps you'd like to help us out?\" <<nnpc_he \"Leighton\">> asks. \"For a little... extra credit?\"",
+"es": "Esperas que Leighton reprenda al <<person>>, pero en su lugar <<nnpc_he \"Leighton\">> sostiene su brazo hacia afuera, ceja levantada mientras <<nnpc_he \"Leighton\">> ofrece el tubo. \"Si estás tan ansioso, ¿quizás te gustaría ayudarnos?\" <<nnpc_he \"Leighton\">> pregunta. \"Por un poco... ¿crédito extra?\"",
+"p": ""
+},
+{
+"en": "You sneer at the request, but you know you're outnumbered. You reluctantly",
+"es": "Te burlas de la solicitud, pero sabes que estás superado en número. A regañadientes,",
+"p": ""
+},
+{
+"en": "You doze off to the sound of River's voice. <<His>> voice breaks through your slumber at odd intervals, narrating your dreams. Your eyes open minutes later. You lift your head and stifle a yawn. Despite the nap, the complex diagrams on the board make sense. You actually learned something while you slept. <<ltiredness>><<gmaths>><<mathsskill>>",
+"es": "Te quedas dormido con el sonido de la voz de River. Su voz irrumpe en tu sueño a intervalos extraños, narrando tus sueños. Abres los ojos unos minutos después. Levantas la cabeza y te ahogas un bostezo. A pesar de la siesta, los diagramas complejos del tablero tienen sentido. En realidad aprendiste algo mientras dormías. <<ltiredness>><<gmaths>><<mathsskill>>",
+"p": ""
+},
+{
+"en": "\"I was imagining someone was watching you abuse me,\" the <<person>> says. \"Watching me bruised and naked on the floor, while you two animals degraded me and filled <<if $pronoun is \"m\">>my ass<<else>>me<</if>>. It was hot. Can we do it somewhere more public next time?\"",
+"es": "\"Me imaginaba que alguien estaba viendo cómo abusabas de mí\", dijo <<el>> <<person>>. \"Viéndome magullad<<o>> y desnud<<o>> en el suelo, mientras ustedes dos animales me degradaban y me llenaban <<if $pronoun is \"m\">>mi culo<<else>>me<</if>>. Era caliente. ¿Podemos hacerlo en algún lugar más público la próxima vez?\"",
+"p": ""
+},
+{
+"en": "\"Record that a suspicious slimy substance with a strong acrid smell was found all around the suspect's crotch,\" the <<person2>><<person>> states. \"Possibly illegal drugs being smuggled internally.\"",
+"es": "&quot;Registra que se encontró una sustancia viscosa sospechosa con un fuerte olor acre alrededor de la entrepierna del sospechoso&quot;, dice <<person2>><<el>> <<person>>. &quot;Posiblemente drogas ilegales sean contrabandeadas internamente.&quot;",
+"p": ""
+},
+{
+"en": "Less than a third of you remain. The <<person2>><<person>> clutches <<his>> crucifix, and the <<person3>><<person>> mouths another prayer. Sydney gives you a nudge, wordlessly trying to confirm that you're still there. You nudge <<person6>><<him>> back.",
+"es": "Menos de un tercio de ustedes permanecen. <<person2>><<El>> <<person>> aprieta su crucifijo y <<person3>><<el>> <<person>> susurra otra oración. Sydney te da un empujón, tratando de confirmar sin palabras que todavía estás allí. Das un codazo a <<person6>><<lo>> atrás.",
+"p": ""
+},
+{
+"en": "You feel <<his>> hands on your <<bottom>>. You try to escape, <span class=\"red\">but you're stuck.</span>",
+"es": "Sientes sus manos sobre tu <<bottom>>. Tratas de huir, <span class=\"red\">pero estás atascado.</span>",
+"p": ""
+},
+{
+"en": "<<link [[Destroy Avery's mansion|Danube Street]]>><<set $avery_mansion_fire_time to 3>><<if !$wardrobe_residential_alleys>><<set $wardrobe_residential_alleys to 1>><</if>><<avery_antiques_end>><<set $avery_fate to \"fallen\">><<dismissAvery \"hard\">><</link>> (This action is irreversible)",
+"es": "<<link [[Destruye la mansión de Avery|Danube Street]]>><<set $avery_mansion_fire_time to 3>><<if !$wardrobe_residential_alleys>><<set $wardrobe_residential_alleys to 1>><</if>><<avery_antiques_end>><<set $avery_fate to \"fallen\">><<dismissAvery \"hard\">><</link>> (This action is irreversible)",
+"p": ""
+},
+{
+"en": "\"You're both from the orphanage, right? I can see why you'd see 'em like that. You know, I never had any siblings myself. I think if I did, I would want one like Robin! I guess Robin's a bit too young to be my sibling. I wouldn't mind being an <<uncle>> to the two of you, though.\"",
+"es": "\"Ambos son del orfanato, ¿verdad? Puedo ver por qué los verías así. Sabes, nunca tuve hermanos. Creo que si lo hiciera, me gustaría uno como Robin! Supongo que Robin es un poco demasiado joven para ser mi hermano. No me importaría ser un <<uncle>> a los dos de ustedes, sin embargo.\"",
+"p": ""
+},
+{
+"en": "Sydney opens <<his>> eyes and faces you. \"So, what are you praying for?\"",
+"es": "Sydney abre sus ojos y te mira a ti. \"Entonces, ¿por qué estás orando?\"",
+"p": ""
+},
+{
+"en": "<<= Time.dayState is \"night\" ? \"Fireflies\" : \"Butterflies\">> dance around you and Sydney. The <<= Time.dayState is \"night\" ? \"moonlit\" : \"sunlit\">> garden seems to have been expecting you two.",
+"es": "<<= Time.dayState is \"night\" ? \"Fireflies\" : \"Butterflies\">> bailan a tu alrededor y Sydney. El <<= Time.dayState is \"night\" ? \"moonlit\" : \"sunlit\">> parece que el jardín los estaba esperando a ustedes dos.",
+"p": ""
+},
+{
+"en": "Grabbed by the rear, you're picked up and spun around. Whitney settles you back in <<person1>><<his>> lap, where you're greeted with a smirk.",
+"es": "Agarrado por la parte trasera, eres levantado y girado. Whitney te acomoda de nuevo en <<person1>>su regazo, donde te recibe con una sonrisa.",
+"p": ""
+},
+{
+"en": "\"This one's gonna fuck you up,\" <<he>> says. \"But you're used to that.\"",
+"es": "\"Este te va a joder\", <<he>> dice. \"Pero estás acostumbrado a eso.\"",
+"p": ""
+},
+{
+"en": "You remain silent. \"I didn't think you'd end up with a shy one.\" Whitney's <<uncle>> says, looking at <<his>> <<person1>><<niece>>. <<person2>><<His>> voice is deep, rumbling like a distant sea.",
+"es": "Te quedas callado. \"No pensé que terminarías con una tímida\". La voz de Whitney es profunda, retumba como un océano distante. <<uncle>> dice, mirando su <<person1>><<niece>>. <<person2>>Su la voz es profunda, retumba como un mar lejano.",
+"p": ""
+},
+{
+"en": "<span class=\"red\"><<His>> hold is too strong,</span> however, <span class=\"lewd\">and you're soaked from the waist up.</span>",
+"es": "<span class=\"red\">Su es demasiado fuerte,</span> sin embargo, <span class=\"lewd\">y estás empapado de la cintura para arriba.</span>",
+"p": ""
+},
+{
+"en": "You take a deep breath as a cool night breeze caresses your skin, whisking you off your feet in a gust of pride. You're almost disappointed that the only ones around are Whitney and <<his>> friends.",
+"es": "Respiras profundamente mientras una brisa fresca de la noche acaricia tu piel, llevándote a volar en una ráfaga de orgullo. Estás casi decepcionado de que los únicos alrededor sean Whitney y sus amigos.",
+"p": ""
+},
+{
+"en": "Once your pulse settles, you realise you're laid in the street, completely nude and in a compromising position. A crowd of <<people>> gather around you. Some look horrified. Most don't. <<embarrassment>>",
+"es": "Una vez que tu pulso se asienta, te das cuenta de que estás acostado en la calle, completamente desnudo y en una posición comprometedora. Una multitud de <<people>> se reúne a su alrededor. Algunos parecen horrorizados. La mayoría no. <<embarrassment>>",
+"p": ""
+},
+{
+"en": "Once your pulse settles, you realise you're stood stock-still in the middle of the street, completely nude. A crowd of <<people>> gather around you. Some look horrified. Most don't. <<embarrassment>>",
+"es": "Una vez que tu pulso se calma, te das cuenta de que estás parado inmóvil en medio de la calle, completamente desnudo. Una multitud de <<people>> se reúne a su alrededor. Algunos parecen horrorizados. La mayoría no. <<embarrassment>>",
+"p": ""
+},
+{
+"en": "\"I don't need your bastard friends, anyway,\" <<he>> spits. \"You're a big enough slut for the whole lot of you.\" <<His>> friends laugh as they leave the alley.",
+"es": "\"No necesito a tus amigos bastardos, de todos modos\", <<he>> escupe. \"Eres una puta lo suficientemente grande para todos ustedes.\" Sus amigos ríen mientras salen del callejón.",
+"p": ""
+},
+{
+"en": "\"These are so cute,\" <<he>> whispers as <<he>> fondles and teases.",
+"es": "\"Estos son tan lindos,\" <<he>> susurra mientras <<lo>> acaricia y se burla.",
+"p": ""
+}
+]

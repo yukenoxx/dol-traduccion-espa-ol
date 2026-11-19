@@ -1,0 +1,2480 @@
+[
+{
+"en": "Rest",
+"exprs": [],
+"n": 84
+},
+{
+"en": "Stop",
+"exprs": [],
+"n": 33
+},
+{
+"en": "Rub",
+"exprs": [],
+"n": 32
+},
+{
+"en": "Pull away",
+"exprs": [],
+"n": 30
+},
+{
+"en": "Drop your {0}",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 26
+},
+{
+"en": "Cooperate",
+"exprs": [],
+"n": 25
+},
+{
+"en": "Struggle",
+"exprs": [],
+"n": 20
+},
+{
+"en": "Fold",
+"exprs": [],
+"n": 18
+},
+{
+"en": "Grip",
+"exprs": [],
+"n": 18
+},
+{
+"en": "Displace your {0}",
+"exprs": [
+"$worn.over_upper.name"
+],
+"n": 18
+},
+{
+"en": "Take it",
+"exprs": [],
+"n": 17
+},
+{
+"en": "Protect",
+"exprs": [],
+"n": 16
+},
+{
+"en": "Poke yourself",
+"exprs": [],
+"n": 14
+},
+{
+"en": "Keep your arms out of the way",
+"exprs": [],
+"n": 14
+},
+{
+"en": "Fix your {0}",
+"exprs": [
+"$worn.lower.name"
+],
+"n": 12
+},
+{
+"en": "Keep covering",
+"exprs": [],
+"n": 12
+},
+{
+"en": "Edge {0}",
+"exprs": [
+"$NPCList[$anustarget].pronouns.him"
+],
+"n": 9
+},
+{
+"en": "Edge",
+"exprs": [],
+"n": 9
+},
+{
+"en": "Cover your {0}",
+"exprs": [
+"_penis"
+],
+"n": 8
+},
+{
+"en": "Fuck",
+"exprs": [],
+"n": 7
+},
+{
+"en": "Bite",
+"exprs": [],
+"n": 7
+},
+{
+"en": "Envelop {0} {1}",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his",
+"_penis"
+],
+"n": 6
+},
+{
+"en": "Swim to safety",
+"exprs": [],
+"n": 6
+},
+{
+"en": "Grab the",
+"exprs": [],
+"n": 6
+},
+{
+"en": "See through dummy",
+"exprs": [],
+"n": 6
+},
+{
+"en": "Offer your anus instead",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Tease {0}",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 5
+},
+{
+"en": "Hold it still",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Free your right arm",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Pull on the chains",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Milk it",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Guide to your penis",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Guide to your pussy",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Guide to your ass",
+"exprs": [],
+"n": 5
+},
+{
+"en": "Straddle {0} {1}",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his",
+"$NPCList[$anustarget].chastity.penis"
+],
+"n": 4
+},
+{
+"en": "Offer your pussy instead",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Straddle {0}'s {1}",
+"exprs": [
+"$NPCList[$anusdoubletarget].fullDescription",
+"$NPCList[$anusdoubletarget].penisdesc"
+],
+"n": 4
+},
+{
+"en": "Straddle the {0}'s {1}",
+"exprs": [
+"$NPCList[$anusdoubletarget].fullDescription",
+"$NPCList[$anusdoubletarget].penisdesc"
+],
+"n": 4
+},
+{
+"en": "Edge them",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Stroke",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Punch",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Umbrella",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Block",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Counter",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Feint",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Hook Punch",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Hold behind back",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Cover your face",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Pose for camera",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Steal",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Whack the writing tool away",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Whack the hypnotic instrument away",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Whack the {0} away",
+"exprs": [
+"$NPCList[$lefttarget].lefttool"
+],
+"n": 4
+},
+{
+"en": "Keep playing with your pussy",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Keep covering your pussy",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Cover your pussy",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Keep playing with your {0}",
+"exprs": [
+"_penis"
+],
+"n": 4
+},
+{
+"en": "Keep covering your {0}",
+"exprs": [
+"_penis"
+],
+"n": 4
+},
+{
+"en": "Keep playing with your ass",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Keep covering your ass",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Cover your ass",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Play with your pussy",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Play with your anus",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Move your {0} to {1} anus",
+"exprs": [
+"$currentSexToyLeft.name",
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 4
+},
+{
+"en": "Move your {0} to your pussy",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 4
+},
+{
+"en": "Move your {0} to your anus",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 4
+},
+{
+"en": "Push your {0} in",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 4
+},
+{
+"en": "Suck",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Offer double anal instead",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Keep behind",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Accept it",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Fuck {0} pussy with your {1}",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his",
+"$currentSexToyLeft.name"
+],
+"n": 4
+},
+{
+"en": "Fuck {0} ass with your {1}",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his",
+"$currentSexToyLeft.name"
+],
+"n": 4
+},
+{
+"en": "Fuck {0} penis with your {1}",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his",
+"$currentSexToyLeft.name"
+],
+"n": 4
+},
+{
+"en": "Cover your butt",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Cover your chest",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Strike the",
+"exprs": [],
+"n": 4
+},
+{
+"en": "({0} / {1}) Banish the",
+"exprs": [
+"$angelBanish",
+"$angelBanishMax"
+],
+"n": 4
+},
+{
+"en": "Mrs Teddy",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Mr Teddy",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Green race toy car",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Blue race toy car",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Squeaky Sheep",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Chew Ball",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Nothing",
+"exprs": [],
+"n": 4
+},
+{
+"en": "Rub against {0} face",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his"
+],
+"n": 3
+},
+{
+"en": "Rub against {0} lips",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his"
+],
+"n": 3
+},
+{
+"en": "Hump",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Offer double vaginal instead",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Tease the tip",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Tease",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Grab {0} {1}",
+"exprs": [
+"$NPCList[$feettarget].pronouns.his",
+"$_penis"
+],
+"n": 3
+},
+{
+"en": "Dodge",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Plant",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Kiss",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Lick",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Try to keep it away with your thighs",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Pull out",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Let it out",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Push the phallic machine away",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Push the small phallic machine away",
+"exprs": [],
+"n": 3
+},
+{
+"en": "{0} one of the {1}",
+"exprs": [
+"_swarmsteady",
+"_swarmname"
+],
+"n": 3
+},
+{
+"en": "Let go",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Guide to your strap-on",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Guide to your thighs",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Lull",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Default Genders",
+"exprs": [],
+"n": 3
+},
+{
+"en": "All Male",
+"exprs": [],
+"n": 3
+},
+{
+"en": "All Female",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Don't dye",
+"exprs": [],
+"n": 3
+},
+{
+"en": "Envelop both their penises",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Force Impregnation",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Release",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Take {0} hand off your penis",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Take {0} hand off your pussy",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Take {0} hand off your ass",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Tease {0} {1} through {2} {3}",
+"exprs": [
+"$_target.pronouns.his",
+"$_penis",
+"$_target.pronouns.his",
+"$_target.chastity.penis"
+],
+"n": 2
+},
+{
+"en": "Stroke {0} {1} through {2} {3}",
+"exprs": [
+"$_target.pronouns.his",
+"$_penis",
+"$_target.pronouns.his",
+"$_target.chastity.penis"
+],
+"n": 2
+},
+{
+"en": "Stroke {0} {1}",
+"exprs": [
+"$_target.pronouns.his",
+"$_penis"
+],
+"n": 2
+},
+{
+"en": "Play with {0} pussy through {1} {2}",
+"exprs": [
+"$_target.pronouns.his",
+"$_target.pronouns.his",
+"$_target.chastity.vagina"
+],
+"n": 2
+},
+{
+"en": "Play with {0} pussy",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Pull your {0} to the side",
+"exprs": [
+"$worn.under_lower.name"
+],
+"n": 2
+},
+{
+"en": "Pepper spray",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Take {0} belongings",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Commit to stealing",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Whack away the shackles",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Pull up your {0}",
+"exprs": [
+"$worn.under_lower.name"
+],
+"n": 2
+},
+{
+"en": "Cover your crotch with your {0}",
+"exprs": [
+"$worn.lower.name"
+],
+"n": 2
+},
+{
+"en": "Press {0} hand to your neck",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Take {0} hand off your neck",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Pull {0} hand off your neck",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Put on a condom ({0} left)",
+"exprs": [
+"$condoms"
+],
+"n": 2
+},
+{
+"en": "Remove your condom",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Remove {0} condom",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Give {0} a condom ({1} left)",
+"exprs": [
+"$_target.pronouns.him",
+"$condoms"
+],
+"n": 2
+},
+{
+"en": "Undress:",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Hold {0} hand",
+"exprs": [
+"$NPCList[$righttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Guide {0} to",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.him"
+],
+"n": 2
+},
+{
+"en": "Remove your {0}",
+"exprs": [
+"$worn.butt_plug.name"
+],
+"n": 2
+},
+{
+"en": "Stroke your penis",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Lubricate your pussy",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Lubricate your anus",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Move your {0} to {1} pussy",
+"exprs": [
+"$currentSexToyLeft.name",
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Move your {0} to {1} penis",
+"exprs": [
+"$currentSexToyLeft.name",
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Move your {0} to your penis",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 2
+},
+{
+"en": "Tease your pussy",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Tease your anus",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Penetrate your {0}",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 2
+},
+{
+"en": "Tease your penis",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Move your head to {0} {1}",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his",
+"$NPCList[$mouthtarget].chastity.penis"
+],
+"n": 2
+},
+{
+"en": "Keep your mouth closed",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Move towards {0} anus",
+"exprs": [
+"$NPCList[$penistarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Press your thigh against {0} mouth",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Damage Condom",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Growl",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Clench",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Keep holding",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Work {0} shaft",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Move towards your mouth",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Move towards your chest",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Rub {0} clit",
+"exprs": [
+"$NPCList[$lefttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Fuck your pussy with your {0}",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 2
+},
+{
+"en": "Fuck your penis with your {0}",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 2
+},
+{
+"en": "Tease {0} pussy",
+"exprs": [
+"$NPCList[$righttarget].pronouns.his"
+],
+"n": 2
+},
+{
+"en": "Hold still",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Curl toes",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Stifle",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Clamp your mouth shut",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Whack the tattoo gun",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Whack the phallic machine",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Whack the small phallic machine",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Grab",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Hurl net",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Guard",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Strengthen your grip",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Pull",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Grasp{0}",
+"exprs": [
+"$_desc"
+],
+"n": 2
+},
+{
+"en": "Spray{0}",
+"exprs": [
+"$_desc"
+],
+"n": 2
+},
+{
+"en": "Stroke{0}",
+"exprs": [
+"$_desc"
+],
+"n": 2
+},
+{
+"en": "Pull the {0} from your {1}",
+"exprs": [
+"$swarm[\"type\"]",
+"_text_output"
+],
+"n": 2
+},
+{
+"en": "Keep the {0} away from your {1}",
+"exprs": [
+"$swarm[\"type\"]",
+"_text_output"
+],
+"n": 2
+},
+{
+"en": "Pull the {0} out of your anus",
+"exprs": [
+"$swarm[\"type\"]"
+],
+"n": 2
+},
+{
+"en": "Keep the {0} away from your butt",
+"exprs": [
+"$swarm[\"type\"]"
+],
+"n": 2
+},
+{
+"en": "Clear the {0} off of your chest",
+"exprs": [
+"$swarm[\"type\"]"
+],
+"n": 2
+},
+{
+"en": "Wriggle free",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Guide to your mouth",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Kick the",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Lick it",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Kiss it",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Escape the {0}",
+"exprs": [
+"$vorecreature"
+],
+"n": 2
+},
+{
+"en": "Hold on to the {0}",
+"exprs": [
+"$vorecreature"
+],
+"n": 2
+},
+{
+"en": "Pick up item:",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Pull their hand off your neck",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Pull their face off your crotch",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Press their hand to your neck",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Take their hand off your neck",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Take their face off your crotch",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Stroke their penis",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Grab their penis",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Work their shaft",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Play with their pussy",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Rub their clit",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Play with your penis",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Remove your buttplug",
+"exprs": [],
+"n": 2
+},
+{
+"en": "side thicktail",
+"exprs": [],
+"n": 2
+},
+{
+"en": "swept left",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Baby Doll",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Green Robot",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Red Robot",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Chew Bone",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Squeaky Chicken",
+"exprs": [],
+"n": 2
+},
+{
+"en": "White dummy",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Teddy bear",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Limousine toy car",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Stop holding behind",
+"exprs": [],
+"n": 2
+},
+{
+"en": "75% Male",
+"exprs": [],
+"n": 2
+},
+{
+"en": "75% Female",
+"exprs": [],
+"n": 2
+},
+{
+"en": "All Opposite Gender",
+"exprs": [],
+"n": 2
+},
+{
+"en": "90% Opposite Gender",
+"exprs": [],
+"n": 2
+},
+{
+"en": "75% Opposite Gender",
+"exprs": [],
+"n": 2
+},
+{
+"en": "All Same Gender",
+"exprs": [],
+"n": 2
+},
+{
+"en": "90% Same Gender",
+"exprs": [],
+"n": 2
+},
+{
+"en": "75% Same Gender",
+"exprs": [],
+"n": 2
+},
+{
+"en": "Press your butt against {0} mouth",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Clench your buttcheeks against {0} hand",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Rub your butthole against {0} fingers",
+"exprs": [
+"$NPCList[$anustarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Keep it away with your cheeks",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Envelop the second penis",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Press your foot on {0} {1}",
+"exprs": [
+"$NPCList[$feettarget].pronouns.his",
+"$NPCList[$feettarget].chastity.penis"
+],
+"n": 1
+},
+{
+"en": "Press your feet against {0} {1}",
+"exprs": [
+"$NPCList[$feettarget].pronouns.his",
+"$NPCList[$feettarget].chastity.vagina"
+],
+"n": 1
+},
+{
+"en": "Press your feet against {0} pussy",
+"exprs": [
+"$NPCList[$feettarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Kick",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Rub {0} crotch",
+"exprs": [
+"$NPCList[$feettarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Kick off your shoes",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kick off your legwear",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Peel down your legwear",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Leg lock {0}",
+"exprs": [
+"$NPCList[$feettarget].pronouns.him"
+],
+"n": 1
+},
+{
+"en": "Push back against {0}",
+"exprs": [
+"$NPCList[$feettarget].pronouns.him"
+],
+"n": 1
+},
+{
+"en": "Maintain the leg lock",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Keep pushing back",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Submit",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Free your face",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Lubricate your {0}",
+"exprs": [
+"$_penis"
+],
+"n": 1
+},
+{
+"en": "Lubricate your penis",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Move your lips to {0} strap-on",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Move your lips to {0} penis",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Move your mouth to {0} pussy",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Move your lips to {0} chest",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Take {0} {1} into your mouth",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his",
+"$_pp"
+],
+"n": 1
+},
+{
+"en": "Grab between breasts",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Swallow",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Spit",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Lick ass",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kiss ass",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Press against {0} {1}",
+"exprs": [
+"$_target.pronouns.his",
+"$_target.chastity.vagina"
+],
+"n": 1
+},
+{
+"en": "Press against {0} pussy",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Push your strap-on against {0} {1}",
+"exprs": [
+"$_target.pronouns.his",
+"_pp"
+],
+"n": 1
+},
+{
+"en": "Push your {0} against {1} {2}",
+"exprs": [
+"$worn.genitals.name",
+"$_target.pronouns.his",
+"_pp"
+],
+"n": 1
+},
+{
+"en": "Push your penis against {0} {1}",
+"exprs": [
+"$_target.pronouns.his",
+"_pp"
+],
+"n": 1
+},
+{
+"en": "Frot {0} {1}",
+"exprs": [
+"$_target.pronouns.his",
+"$_target.chastity.penis"
+],
+"n": 1
+},
+{
+"en": "Frot {0} strap-on",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Frot {0} penis",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Rub against {0} {1}",
+"exprs": [
+"$_target.pronouns.his",
+"$_target.chastity.anus"
+],
+"n": 1
+},
+{
+"en": "Press against {0} ass",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Penetrate {0} pussy",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Penetrate {0} ass",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Frot against the clit",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Frot against the ass",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Move towards {0} vagina",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Move towards {0} penis",
+"exprs": [
+"$_target.pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Scream",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Plead",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Forgive",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Retribution",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Seduce",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Disparage",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Demand",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Moan",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Stifle moans",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Pay Bailey",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Tell Bailey you can't afford it",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Ask {0}",
+"exprs": [
+"_pron"
+],
+"n": 1
+},
+{
+"en": "Mock {0}",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Apologise",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Straddle {0} strap-on",
+"exprs": [
+"$NPCList[$vaginatarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Straddle {0} penis",
+"exprs": [
+"$NPCList[$vaginatarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Straddle {0} pussy",
+"exprs": [
+"$NPCList[$vaginatarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Push your pussy against {0}",
+"exprs": [
+"$NPCList[$vaginatarget].pronouns.hers"
+],
+"n": 1
+},
+{
+"en": "Force impregnation",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Fuck your ass with your {0}",
+"exprs": [
+"$currentSexToyLeft.name"
+],
+"n": 1
+},
+{
+"en": "Fuck your ass",
+"exprs": [],
+"n": 1
+},
+{
+"en": "No escape!",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kiss tip",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kiss {0} skin",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.his"
+],
+"n": 1
+},
+{
+"en": "Move your lips to {0}",
+"exprs": [
+"$NPCList[$mouthtarget].pronouns.hers"
+],
+"n": 1
+},
+{
+"en": "Headbutt",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Try to speak",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Make soft noises",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kick the tattoo gun",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kick the phallic machine",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kick the small phallic machine",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Pull against the chains",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Walk",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Strut",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Chase",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Run",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Stand still",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hobble",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hide",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Ambush",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Confront",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Look behind you",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Look at the ground",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Keep your chin up",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Taunt",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Wiggle",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Keep left arm still",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Keep right arm still",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Keep still",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Keep closed",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Open",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Free your left arm",
+"exprs": [],
+"n": 1
+},
+{
+"en": "bores coax",
+"exprs": [],
+"n": 1
+},
+{
+"en": "mud climb",
+"exprs": [],
+"n": 1
+},
+{
+"en": "stalagmites climb",
+"exprs": [],
+"n": 1
+},
+{
+"en": "ridge climb",
+"exprs": [],
+"n": 1
+},
+{
+"en": "bores climb",
+"exprs": [],
+"n": 1
+},
+{
+"en": "smuggler's pub",
+"exprs": [],
+"n": 1
+},
+{
+"en": "left fishtail braid",
+"exprs": [],
+"n": 1
+},
+{
+"en": "right fishtail braid",
+"exprs": [],
+"n": 1
+},
+{
+"en": "side tail left",
+"exprs": [],
+"n": 1
+},
+{
+"en": "side tail right",
+"exprs": [],
+"n": 1
+},
+{
+"en": "curly pigtails",
+"exprs": [],
+"n": 1
+},
+{
+"en": "half up twintail",
+"exprs": [],
+"n": 1
+},
+{
+"en": "left fishtail",
+"exprs": [],
+"n": 1
+},
+{
+"en": "right fishtail",
+"exprs": [],
+"n": 1
+},
+{
+"en": "blunt sidelocks",
+"exprs": [],
+"n": 1
+},
+{
+"en": "french bob",
+"exprs": [],
+"n": 1
+},
+{
+"en": "short air vents",
+"exprs": [],
+"n": 1
+},
+{
+"en": "dread bun",
+"exprs": [],
+"n": 1
+},
+{
+"en": "None",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Micro",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Mini",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Tiny",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Small",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Normal",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Large",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Enormous",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Red",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Crimson",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Wine",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Jet Black",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Black",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Ebony",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Dark brown",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Brown",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Copper Brown",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Soft Brown",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Light Brown",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Burnt Orange",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Ginger",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Strawberry Blond",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Blood Orange",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Blond",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Soft Blond",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Platinum Blond",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Ashy blond",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Golden",
+"exprs": [],
+"n": 1
+},
+{
+"en": "White",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Snow White",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Grey",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Blue",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Deep Blue",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Neon Blue",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Frost Blue",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Green",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Dark Lime",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Toxic Green",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Teal",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Aquamarine",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Pink",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Bright Pink",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hotpink",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Softpink",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Rosegold",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Purple",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Medium Purple",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Bright Purple",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kiss Back",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kiss skin",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Offer your ass instead",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Above",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Below",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Contain",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Cute boy",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Cute girl",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Orphan",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Female Waif",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Male Waif",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hermaphrodite Waif",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Vrelnir PC",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Crossdresser",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Tough Guy",
+"exprs": [],
+"n": 1
+},
+{
+"en": "When Hallucinating",
+"exprs": [],
+"n": 1
+},
+{
+"en": "No Monsters",
+"exprs": [],
+"n": 1
+},
+{
+"en": "All Monsters",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Reasonably Debauched",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Vanilla",
+"exprs": [],
+"n": 1
+},
+{
+"en": "No Beasts",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Everything Goes",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Normal ",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Soft (No Feats)",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hard",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hard (Ironman)",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Masochist",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Soft with Cheats (No Feats)",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Normal with Cheats (No Feats)",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Hard with Cheats (No Feats)",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Masochist with Cheats (No Feats)",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Default",
+"exprs": [],
+"n": 1
+},
+{
+"en": "High Quality",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Low Quality",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Performance Mode",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Disable images",
+"exprs": [],
+"n": 1
+},
+{
+"en": "PC, Tips",
+"exprs": [],
+"n": 1
+},
+{
+"en": "PC, no Tips",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Mobile, Tips",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Mobile, no Tips",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Physique",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Willpower",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Dance",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Swimming",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Athletics",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Tending",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Housekeeping",
+"exprs": [],
+"n": 1
+},
+{
+"en": "English",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Sex fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Prostitution fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Rape fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Bestiality fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Exhibitionism fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Combat fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Kindness fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Business fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Socialite fame",
+"exprs": [],
+"n": 1
+},
+{
+"en": "Pimp fame",
+"exprs": [],
+"n": 1
+}
+]
