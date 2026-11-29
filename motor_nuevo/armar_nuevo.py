@@ -71,6 +71,10 @@ def main():
     # etiquetas de botones/notas/diálogos cortos que el diccionario no tenía (traducidas a mano)
     ETQ = json.load(open(M / 'etiquetas_es.json', encoding='utf-8'))
     MANUAL = json.load(open(M / 'lineas_manual.json', encoding='utf-8')) if (M / 'lineas_manual.json').exists() else {}
+    # otro juego o mod: líneas propias fuera de motor_nuevo para que no lleguen al repositorio del vanilla
+    import os
+    if os.environ.get('DOL_LINEAS_EXTRA') and Path(os.environ['DOL_LINEAS_EXTRA']).exists():
+        MANUAL.update({k: v for k, v in json.load(open(os.environ['DOL_LINEAS_EXTRA'], encoding='utf-8')).items() if not k.startswith('_')})
     PLIT = {k: v for k, v in json.load(open(M / 'pasaje_literales.json', encoding='utf-8')).items() if not k.startswith('_')} if (M / 'pasaje_literales.json').exists() else {}
     import pulido_es as PU
     FINALES = {k: v for k, v in json.load(open(M / 'finales_es.json', encoding='utf-8')).items() if k != '_nota'} if (M / 'finales_es.json').exists() else {}
